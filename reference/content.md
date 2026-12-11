@@ -576,6 +576,7 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 
 ## Videos
 - `ONwzG9uqJNU` — "Take a Virtual Tour" (linked from /membership) — hero candidate
+- More IDs (verified 2026-12-11): see `reference/videos.md`
 
 ## Brand assets (`reference/brand/`)
 - **Logo:** no SVG exists on the site (all .svg probes 404). Highest-res originals are
@@ -601,3 +602,65 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 - **PDFs** (`pdfs/`): class schedule (Fall 2026), member guide (PDF current; `.docx` is an
   older edition — don't use), spa menu (11.25), café menu 2025, catering menu, tailgate
   catering menu, PT / Pilates / FST brochures.
+
+### Media sources (harvest 2026-12)
+Harvested 2026-12-11. Site photos are the HubSpot originals (`https://47960829.fs1.hubspotusercontent-na1.net/hub/47960829/hubfs/...`, path shown below),
+found on the page noted. "Google owner photo" = Google Maps listing → Photos → *By owner*.
+All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermarks.
+
+| public/images file | Source | Subject |
+|---|---|---|
+| tennis-hard-courts-sunset.jpg | site /tennis · `Website Assets/Tennis-PB/011510_Tennis_HardCourts_Overview.jpg` | Empty hard courts and light towers at sunset, clubhouse beyond |
+| tennis-hard-court-rally.jpg | site /tennis · `Website Assets/Tennis-PB/011510_Tennis_HardCourts_Match.jpg` | Player mid-forehand on a hard court, pines behind |
+| tennis-courts-promenade-elevated.jpg | site /tennis · `Website Assets/Tennis-PB/CBIStoneCreekClub&Spa_330_COLOR.jpg` | Elevated view down the landscaped walkway between court banks, shade cabanas |
+| jr-tennis-girl-ready-position.jpg | site /jr-tennis · `Stone Creek Photos 1286.jpg` | Young girl in ready position at the net, coach behind |
+| jr-tennis-player-portrait.jpg | site /jr-tennis · `Stone Creek Photos 2251.jpg` | Teen player in visor, side profile, soft green background |
+| jr-tennis-boy-forehand-clay.jpg | site /tennis · `Website Assets/Tennis-PB/042512_Tennis_ClayCourts_Kids.jpg` | Boy hitting a forehand on clay, Stone Creek windscreen |
+| tennis-adult-forehand-evening.jpg | site /adult-tennis · `Stone Creek Photos 1626.jpg` | Woman hitting forehand under court lights at dusk |
+| tennis-tournament-forehand-signage.jpg | site /tennis · `ustagrandslam25-11.jpg` | USTA Grand Slam event: player forehand in front of "Stone Creek & Spa" windscreen |
+| tennis-doubles-handshake.jpg | site /tennis · `ustagrandslam25-10.jpg` | Doubles players shaking hands at the net |
+| jr-tennis-camp-group.jpg | site /jr-tennis · `IMG_2386.png` | Two pros with junior campers, thumbs up on court (phone photo, 1083px) |
+| spa-courtyard-mimosa-toast.jpg | site /spa · `131.jpg` | Couple in robes toasting mimosas in the spa courtyard |
+| spa-courtyard-fountain.jpg | site /spa · `Website Assets/Spa/032416_Spa_Courtyard_Fountain.jpg` (also a Google owner photo) | Spa courtyard: bronze fountain, lounge chairs, gardens |
+| spa-hot-stone-massage.jpg | site /spa · `Website Assets/Spa/042512_Spa_Service_HotStones.jpg` | Hot stone massage, candles, soft focus |
+| spa-plunge-pool-robes.jpg | Google owner photo | Two guests in robes, feet in a small mosaic-tiled plunge pool (likely the cold plunge — confirm with club) |
+| spa-vanity-robes-mirror.jpg | Google owner photo | Guests in robes and towel turbans reflected in the locker-room vanity mirror |
+| mens-locker-room.jpg | Google owner photo | Men's locker room: wood lockers, member with gym bag |
+| fitness-floor-pine-ceilings.jpg | site /fitness · `Fitness/weightfloor2025-19.jpg` | Wide shot of strength floor, pine ceilings, two-story windows (2025) |
+| fitness-cardio-floor.jpg | Google owner photo | Cardio rows under pine ceilings and industrial ducts |
+| fitness-strength-equipment.jpg | Google owner photo | Selectorized strength machines and racks by the windows |
+| fitness-floor-windows-vertical.jpg | Google owner photo | Vertical view down the fitness floor along floor-to-ceiling windows |
+| fitness-basketball-court.jpg | site /fitness · `Website Assets/Amenities/011510_Fitness_BasketballCourt_Ball.jpg` | Low-angle indoor basketball court with ball in foreground |
+| group-fitness-bootcamp.jpg | site /group-fitness · `Website Assets/Fitness/2717.jpg` | Studio class with heavy bags and dumbbells (987px) |
+| group-fitness-barbell-closeup.jpg | site /group-fitness · `Website Assets/Fitness/2799.jpg` | Close-up of hands pressing a loaded barbell (1000px) |
+| group-fitness-studio-lunge.jpg | site /group-fitness · `Website Assets/Fitness/2982.jpg` | Class in a lunge with arms raised, wood-floor studio (987px) |
+| pickleball-doubles-play.jpg | Google owner photo | Doubles pickleball on blue courts, Stone Creek windscreen |
+| pickleball-tournament-play.jpg | Google owner photo | Tournament play with spectators under shade cabanas |
+| clubhouse-lap-pool-exterior.jpg | Google owner photo | Clubhouse exterior and outdoor lap pool, blue sky |
+| clubhouse-entrance.jpg | Google owner photo | Front entrance drive with landscaped beds and topiaries |
+| pool-deck-umbrellas-clubhouse.jpg | Google owner photo | Pool deck umbrellas and clubhouse seen across the wetland grasses (1000px) |
+| grounds-pond-fountain.jpg | Google owner photo | Wetland pond with fountain, light towers beyond |
+| cafe-terrace-buffet.jpg | site /cafe-catering · `094.jpg` | Chafing dishes and plated salmon on the terrace rail |
+| catering-garden-display.jpg | site /catering · `catering 4.jpeg` | Catering spread outdoors against a hedge wall (1632px) |
+| cafe-club-sandwich-overhead.jpg | site /cafe-catering · `Website Assets/Cafe/0669.jpg` | Overhead club sandwich and fruit on a yellow plate |
+| cafe-sandwich-fruit-plate.jpg | site /cafe-catering · `Website Assets/Cafe/0716.jpg` | Sandwich and berries, warm side light |
+| cafe-iced-coffee.jpg | site /cafe-catering · `Website Assets/Cafe/0784.jpg` | Hand holding a PJ's iced coffee |
+| pebble-creek-playground.jpg | site /kids-programs · `Website Assets/Childcare-Youth/011510_PebbleCreek_PlayGround_KidPlaying.jpg` | Boy at the playground activity panel |
+| pebble-creek-playhouse-toddler.jpg | site /kids-programs · `Website Assets/Childcare-Youth/0210.jpg` | Toddler peeking from a playhouse window |
+| pebble-creek-boy-outdoors.jpg | site /kids-programs · `Website Assets/Childcare-Youth/0261.jpg` | Boy walking in the sun outside (vertical) |
+| pebble-creek-slide.jpg | site /kids-programs · `Website Assets/Childcare-Youth/0301.jpg` | Little girl climbing a slide (vertical) |
+| pebble-creek-classroom.jpg | site /kids-programs · `Website Assets/Childcare-Youth/0312.jpg` | Bright Pebble Creek classroom, kids' art on the wall |
+| pebble-creek-playroom.jpg | site /kids-programs · `Website Assets/Childcare-Youth/0362.jpg` | Children playing in the Pebble Creek room |
+| pebble-creek-crafts.jpg | site /kids-programs · `crafts 1.jpg` | Kids painting at a craft table with a staff member (1440px) |
+| event-lawn-bounce-house.jpg | site /birthday-parties · `Website Assets/Childcare-Youth/IMG_7394.jpeg` | Event lawn set for a party: bounce house, yard games, child running |
+| pickleball-players-courtside.jpg | reference/brand | Pickleball medalists posed courtside |
+| strength-floor-dumbbells.jpg | reference/brand | Member at the dumbbell rack (967px) |
+| pro-shop-retail.jpg | reference/brand | Pro shop apparel and gear |
+| conference-room.jpg | reference/brand | Conference room with long table and window |
+
+**Video loops** (`public/videos/`, from the live site's Mux-hosted page-header videos, 1200×674, silent loops):
+- `site-home-header-loop.mp4` — home header, 30s, 9.5MB (whirlpool, cycling studio, Pebble Creek slide, iWall room)
+- `site-fitness-header-loop.mp4` — /fitness header, 47s, 13MB (fitness floor, lifting, cycling)
+- `site-tennis-header-loop.mp4` — /tennis header, 18s, 6.6MB (pickleball overhead, women's tennis)
+- `site-spa-header-loop.mp4` — /spa header, 23s, 6.8MB (spa lounge, treatment room, courtyard)
+- Not copied (94MB, 3 min): membership walkthrough `https://47960829.fs1.hubspotusercontent-na1.net/hub/47960829/hubfs/Facility - Landscape/stone creek edit done ..mp4` (4K) and its 1080p `video_assets/.../web_optimized.mp4`.
