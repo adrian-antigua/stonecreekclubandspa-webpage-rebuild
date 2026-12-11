@@ -6,6 +6,7 @@ import type { CardData } from "@/components/ui/Card";
 import { Card } from "@/components/ui/Card";
 import { CardRail } from "@/components/ui/CardRail";
 import { DemoForm, type FormField } from "@/components/ui/DemoForm";
+import { NumberedList } from "@/components/ui/NumberedList";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { HoursTable } from "@/components/ui/HoursTable";
 import { ImageTextSection } from "@/components/ui/ImageTextSection";
@@ -194,10 +195,13 @@ export default function StyleguidePage() {
           <div className="flex flex-col gap-6">
             <Eyebrow>Plain eyebrow</Eyebrow>
             <Eyebrow rule>Eyebrow with rule</Eyebrow>
+            <Eyebrow number="01">Numbered eyebrow</Eyebrow>
           </div>
           <SectionHeading
+            number="02"
             eyebrow="Membership"
-            title="Everyday Getaway"
+            title="Everyday"
+            emphasis="Getaway."
             intro="Enjoy Northshore living as it was meant to be at Stone Creek Club & Spa. Our spacious natural surroundings, genuine hospitality and limited enrollment allow our members the personal service, attention and space they deserve."
           />
         </div>
@@ -206,6 +210,31 @@ export default function StyleguidePage() {
           align="center"
           eyebrow="Fitness and Beyond"
           title="Unlimited Classes – Unlimited Results"
+        />
+      </GuideSection>
+
+      <GuideSection id="tones" index="05b" title="Tones & NumberedList" note="Each section declares a tone; children use semantic colors (text-fg, text-fg-muted, text-em, border-line) so the same component reads on any ground.">
+        <div className="grid gap-px md:grid-cols-2">
+          {(["stone", "sand", "slate", "slate-2"] as const).map((t) => (
+            <div key={t} className={`tone-${t} p-8`}>
+              <Eyebrow number="01">tone-{t}</Eyebrow>
+              <p className="mt-4 font-display text-h3 text-fg">
+                Where tennis <em className="headline-em">thrives.</em>
+              </p>
+              <p className="mt-2 text-small text-fg-muted">Muted body text on this ground.</p>
+              <div className="mt-6 flex flex-wrap gap-4">
+                <Button href="#tones">Solid</Button>
+                <Button href="#tones" variant="outline">Outline</Button>
+              </div>
+            </div>
+          ))}
+        </div>
+        <NumberedList
+          className="mt-16"
+          items={[
+            { title: "Tennis & Pickleball", description: "Hairline rows, number, serif title, one muted line.", href: "/tennis" },
+            { title: "The Spa at Stone Creek", description: "Hover lifts the row to the emphasis color.", href: "/spa" },
+          ]}
         />
       </GuideSection>
 
@@ -259,6 +288,31 @@ export default function StyleguidePage() {
         <CardRail cards={amenityCards} label="Amenities" />
       </GuideSection>
 
+      <GuideSection id="tones" index="05b" title="Tones & NumberedList" note="Each section declares a tone; children use semantic colors (text-fg, text-fg-muted, text-em, border-line) so the same component reads on any ground.">
+        <div className="grid gap-px md:grid-cols-2">
+          {(["stone", "sand", "slate", "slate-2"] as const).map((t) => (
+            <div key={t} className={`tone-${t} p-8`}>
+              <Eyebrow number="01">tone-{t}</Eyebrow>
+              <p className="mt-4 font-display text-h3 text-fg">
+                Where tennis <em className="headline-em">thrives.</em>
+              </p>
+              <p className="mt-2 text-small text-fg-muted">Muted body text on this ground.</p>
+              <div className="mt-6 flex flex-wrap gap-4">
+                <Button href="#tones">Solid</Button>
+                <Button href="#tones" variant="outline">Outline</Button>
+              </div>
+            </div>
+          ))}
+        </div>
+        <NumberedList
+          className="mt-16"
+          items={[
+            { title: "Tennis & Pickleball", description: "Hairline rows, number, serif title, one muted line.", href: "/tennis" },
+            { title: "The Spa at Stone Creek", description: "Hover lifts the row to the emphasis color.", href: "/spa" },
+          ]}
+        />
+      </GuideSection>
+
       <div className="border-t border-stone-300">
         <div className="container-site pt-16 md:pt-24">
           <h2 className="flex items-baseline gap-4 font-display text-h3 font-medium">
@@ -269,6 +323,31 @@ export default function StyleguidePage() {
           <StatBand stats={stats} />
         </div>
       </div>
+
+      <GuideSection id="tones" index="05b" title="Tones & NumberedList" note="Each section declares a tone; children use semantic colors (text-fg, text-fg-muted, text-em, border-line) so the same component reads on any ground.">
+        <div className="grid gap-px md:grid-cols-2">
+          {(["stone", "sand", "slate", "slate-2"] as const).map((t) => (
+            <div key={t} className={`tone-${t} p-8`}>
+              <Eyebrow number="01">tone-{t}</Eyebrow>
+              <p className="mt-4 font-display text-h3 text-fg">
+                Where tennis <em className="headline-em">thrives.</em>
+              </p>
+              <p className="mt-2 text-small text-fg-muted">Muted body text on this ground.</p>
+              <div className="mt-6 flex flex-wrap gap-4">
+                <Button href="#tones">Solid</Button>
+                <Button href="#tones" variant="outline">Outline</Button>
+              </div>
+            </div>
+          ))}
+        </div>
+        <NumberedList
+          className="mt-16"
+          items={[
+            { title: "Tennis & Pickleball", description: "Hairline rows, number, serif title, one muted line.", href: "/tennis" },
+            { title: "The Spa at Stone Creek", description: "Hover lifts the row to the emphasis color.", href: "/spa" },
+          ]}
+        />
+      </GuideSection>
 
       <div className="border-t border-stone-300">
         <div className="container-site pt-16 md:pt-24">
