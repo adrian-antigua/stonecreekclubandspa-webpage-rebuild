@@ -35,8 +35,8 @@ export default function AboutPage() {
         title="The Northshore"
         emphasis="Sports Resort."
         poster={{
-          src: "/images/tennis-mixed-doubles-play.jpg",
-          alt: "Mixed doubles players at the net on a Stone Creek court framed by pines",
+          src: "/images/clubhouse-entrance.jpg",
+          alt: "The front entrance drive of the clubhouse, with landscaped beds and topiaries",
         }}
         cta={{ label: "Our Story", href: "#story" }}
       />

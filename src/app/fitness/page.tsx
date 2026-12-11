@@ -4,6 +4,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { ImageTextSection } from "@/components/ui/ImageTextSection";
 import { RateTable } from "@/components/ui/RateTable";
+import { PhotoBand } from "@/components/ui/PhotoBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { ScheduleTable } from "@/components/ui/ScheduleTable";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -47,6 +48,7 @@ export default function FitnessPage() {
           src: "/images/group-fitness-barbell-class.jpg",
           alt: "A packed group strength class lifting barbells in a studio with floor-to-ceiling windows",
         }}
+        videoSrc="/videos/site-fitness-header-loop.mp4"
         cta={{ label: "See the Schedule", href: "#schedule" }}
       />
 
@@ -100,6 +102,14 @@ export default function FitnessPage() {
           </ul>
         </div>
       </section>
+
+      <PhotoBand
+        short
+        image={{
+          src: "/images/fitness-floor-pine-ceilings.jpg",
+          alt: "The strength floor under pine ceilings, with two-story windows along one side",
+        }}
+      />
 
       {/* Adult-only hours */}
       <section className="tone-slate py-14 md:py-16" aria-labelledby="adult-hours-title">

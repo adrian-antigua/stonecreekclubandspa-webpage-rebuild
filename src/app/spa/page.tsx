@@ -6,6 +6,7 @@ import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
 import { ImageTextSection } from "@/components/ui/ImageTextSection";
 import { Placeholder } from "@/components/ui/Placeholder";
+import { FilmBlock } from "@/components/ui/FilmBlock";
 import { Reveal } from "@/components/ui/Reveal";
 import { hours, site } from "@/content/site";
 import { spaAmenities, spaInstagram, spaMenu, spaPackages, spaReviews } from "@/content/spa";
@@ -46,6 +47,7 @@ export default function SpaPage() {
           src: "/images/spa-relaxation-lounge.jpg",
           alt: "Guests in robes resting on loungers in the spa relaxation lounge",
         }}
+        videoSrc="/videos/site-spa-header-loop.mp4"
         cta={{ label: "Book an Appointment", href: "#book" }}
       />
 
@@ -226,6 +228,22 @@ export default function SpaPage() {
               </Reveal>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* Film */}
+      <section className="tone-slate section-y" aria-label="The Spa at Stone Creek film">
+        <div className="container-site">
+          <Reveal>
+            <FilmBlock
+              id="OjdnYDQkyE0"
+              title="The Spa at Stone Creek"
+              poster={{
+                src: "/images/spa-courtyard-fountain.jpg",
+                alt: "The spa courtyard with its bronze fountain, lounge chairs and gardens",
+              }}
+            />
+          </Reveal>
         </div>
       </section>
 

@@ -120,8 +120,11 @@ export const spaAmenities = [
   {
     name: "Cold Plunge",
     detail: "In both the men’s and women’s adult locker rooms.",
-    image: null,
-    placeholder: "A guest stepping into the tiled cold plunge pool in the adult locker room",
+    image: {
+      src: "/images/spa-plunge-pool-robes.jpg",
+      alt: "Two guests in white robes sitting with their feet in the tiled plunge pool",
+    },
+    placeholder: null,
   },
   {
     name: "Wet Sauna",

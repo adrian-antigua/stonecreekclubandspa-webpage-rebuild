@@ -52,6 +52,7 @@ export default function TennisPage() {
           src: "/images/tennis-hard-courts-aerial.jpg",
           alt: "Blue and green hard courts lined with Stone Creek windscreens, light poles and tall pines",
         }}
+        videoSrc="/videos/site-tennis-header-loop.mp4"
         cta={{ label: "Reserve a Court", href: "#reserve" }}
       />
 
@@ -90,8 +91,8 @@ export default function TennisPage() {
         title="Casual or"
         emphasis="Competitive"
         image={{
-          src: "/images/tennis-courts-dusk-walkway.jpg",
-          alt: "Adults playing under the lights on Stone Creek's courts at dusk",
+          src: "/images/tennis-adult-forehand-evening.jpg",
+          alt: "A woman hitting a forehand under the court lights at dusk",
         }}
         cta={{ label: "See the 2026 Schedule", href: "#events" }}
       >
@@ -114,8 +115,8 @@ export default function TennisPage() {
         title="Built for Every"
         emphasis="Stage"
         image={{
-          src: "/images/junior-player-on-court.jpg",
-          alt: "A young player in a white cap swinging on a Stone Creek court",
+          src: "/images/jr-tennis-boy-forehand-clay.jpg",
+          alt: "A junior player hitting a forehand on a clay Hydro-Court in front of a Stone Creek windscreen",
         }}
         cta={{ label: "USTA Youth Tennis Progression", href: usaYouthProgressionUrl }}
       >
@@ -146,8 +147,8 @@ export default function TennisPage() {
         title="Easy to Learn, Fun to"
         emphasis="Play"
         image={{
-          src: "/images/pickleball-tournament-group.jpg",
-          alt: "Pickleball tournament medalists posing with paddles on a Stone Creek court",
+          src: "/images/pickleball-doubles-play.jpg",
+          alt: "A doubles pickleball match on the blue courts, Stone Creek windscreen behind",
         }}
         cta={{ label: "Reserve a Court", href: "#reserve" }}
       >

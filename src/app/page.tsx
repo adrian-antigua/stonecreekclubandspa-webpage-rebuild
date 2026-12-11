@@ -28,10 +28,10 @@ import {
 const VISIT_HREF = "/membership#visit";
 
 const strip = [
-  { src: "/images/tennis-courts-dusk-walkway.jpg", alt: "Lit tennis courts at dusk beside the walkway to the clubhouse" },
-  { src: "/images/group-fitness-studio-class.jpg", alt: "A group fitness class lifting weighted balls overhead in a sunlit studio" },
-  { src: "/images/resort-pool-splash-zone.jpg", alt: "Resort pool splash zone under blue umbrellas and tall pines" },
-  { src: "/images/spa-relaxation-lounge.jpg", alt: "Guests in robes resting on loungers in the spa relaxation lounge" },
+  { src: "/images/tennis-courts-promenade-elevated.jpg", alt: "The landscaped walkway between the banks of tennis courts, seen from above" },
+  { src: "/images/fitness-floor-windows-vertical.jpg", alt: "The fitness floor running along floor-to-ceiling windows" },
+  { src: "/images/clubhouse-lap-pool-exterior.jpg", alt: "The clubhouse and outdoor lap pool under a blue sky" },
+  { src: "/images/spa-courtyard-mimosa-toast.jpg", alt: "A couple in robes toasting with mimosas in the spa courtyard" },
 ];
 
 const experience = [

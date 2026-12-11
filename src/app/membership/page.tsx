@@ -5,6 +5,7 @@ import { DemoForm } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { MembershipRates } from "@/components/ui/MembershipRates";
+import { FilmBlock } from "@/components/ui/FilmBlock";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { visitFormFields } from "@/content/forms";
@@ -60,8 +61,8 @@ export default function MembershipPage() {
         title="Become a"
         emphasis="Member."
         poster={{
-          src: "/images/pool-deck-wetland-pond.jpg",
-          alt: "The pool deck and its blue umbrellas seen across a wetland pond",
+          src: "/images/clubhouse-lap-pool-exterior.jpg",
+          alt: "The clubhouse and outdoor lap pool under a clear blue sky",
         }}
         cta={{ label: "Schedule a Visit", href: "#visit" }}
       />
@@ -92,6 +93,22 @@ export default function MembershipPage() {
                 Take a Virtual Tour
               </Button>
             </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Film */}
+      <section className="tone-stone pb-24 sm:pb-32" aria-label="Your Everyday Getaway film">
+        <div className="container-site">
+          <Reveal>
+            <FilmBlock
+              id="IyZPOZp-AyI"
+              title="Stone Creek Club and Spa — Your Everyday Getaway"
+              poster={{
+                src: "/images/tennis-courts-promenade-elevated.jpg",
+                alt: "Looking down the landscaped walkway between the banks of tennis courts",
+              }}
+            />
           </Reveal>
         </div>
       </section>

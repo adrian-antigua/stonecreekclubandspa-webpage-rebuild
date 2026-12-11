@@ -54,7 +54,7 @@ const programs: Program[] = [
     title: "Birthday Parties",
     line: "Four party packages, all held after the club closes.",
     href: "#birthday-parties",
-    placeholder: "Children gathered around a birthday cake in Pebble Creek",
+    image: { src: "/images/event-lawn-bounce-house.jpg", alt: "The event lawn set for a party with a bounce house and yard games" },
   },
   {
     label: "Youth Fitness",
@@ -68,7 +68,7 @@ const programs: Program[] = [
     title: "Junior Tennis",
     line: "From Quickstart to the Elite Tournament Program.",
     href: "/tennis#junior",
-    image: { src: "/images/junior-player-on-court.jpg", alt: "A young player in a white cap swinging on a Stone Creek court" },
+    image: { src: "/images/jr-tennis-girl-ready-position.jpg", alt: "A young girl in ready position at the net, her coach behind her" },
   },
   {
     label: "Aquatics",
