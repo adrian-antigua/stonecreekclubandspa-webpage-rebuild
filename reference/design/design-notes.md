@@ -4,6 +4,14 @@ Same three references as Spa 23 (Mr. C Residences, Tengile MalaMala, Life Time).
 screenshots over from the Spa 23 repo's reference/design/ folder — no need to retake them.
 Everything in the Spa 23 design-notes still applies. What's different for Stone Creek:
 
+## Structural reference (Dec 2026): Peak Sports Club rebuild
+https://peak-sports-club-webpage-rebuild.vercel.app/ — adopted for **layout and rhythm only**:
+alternating dark/light section tones, `01 ——— Label` numbered eyebrows, headlines with an
+italic closing phrase, square tracked buttons, hairline numbered link lists, full-bleed photo
+bands, a numbered full-screen menu, a closing band above the footer, and a hairline scroll
+cue. Its black/steel palette and Anton/Montserrat type were *not* adopted — Stone Creek keeps
+slate/stone/sky and Cormorant Garamond + DM Sans. See CLAUDE.md "Layout system".
+
 ## Closest reference: Tengile MalaMala
 Stone Creek is literally a resort on wetlands with pines. Tengile's deep-green anchor,
 cream neutral, nature photography, and "property + experiences" structure map almost 1:1.

@@ -64,6 +64,23 @@ luxury-hospitality system as the references, tuned for a Louisiana resort:
 10. **Dark footer** — logo, address, phone, hours (club / spa / Pebble Creek / café),
     nav columns, social, awards line, legal.
 
+### Layout system (adopted Dec 2026 from peak-sports-club-webpage-rebuild.vercel.app — structure only, Stone Creek palette/type kept)
+- **Tones, not color bands.** Every section declares one tone class — `tone-stone`, `tone-sand`
+  (light) or `tone-slate`, `tone-slate-2` (dark). Children use semantic utilities only:
+  `text-fg`, `text-fg-muted`, `text-em`, `bg-accent`/`text-on-accent`, `border-line`, `bg-rule`,
+  `bg-surface`. Never raw palette classes inside a section. Alternate light/dark down the page.
+- **Numbered eyebrows**: `01 ——— Label` (`<Eyebrow number="01">`, `SectionHeading number=`).
+  Number sections in page order; `00` for the home intro.
+- **Headlines**: plain line + italic emphasized closing phrase in `--t-em`
+  (`<Headline emphasis="thrives.">Where tennis</Headline>`, `title` + `emphasis` props).
+- **Buttons**: square, tracked uppercase; solid = accent, outline = `border-fg/40`; text links
+  use `link-grow` and end in "→".
+- Primitives: `NumberedList` (hairline rows), `PhotoBand` (full-bleed photo, text bottom-left),
+  `FilmBlock` (poster + round play button → video dialog), `ClosingBand` (above every footer),
+  `Hero` (bottom-anchored, eyebrow, emphasis, subline, CTA + secondary link, hairline scroll cue).
+- Nav: logo, six links at xl, Member Login, "Schedule a Visit", and a **Menu** button that opens
+  a numbered full-screen menu (`menuGroups` in `src/content/site.ts`) at every breakpoint.
+
 What NOT to do: icon bento grids, gradient buttons, SaaS pricing tables, emoji, stock
 dumbbell photos, HubSpot-style stacked full-width color bands.
 
