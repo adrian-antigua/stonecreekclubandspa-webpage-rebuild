@@ -297,6 +297,9 @@
   .animate-scroll-cue {
     animation: none;
   }
+  .hero-loop {
+    display: none;
+  }
 }
 
 /* Hide scrollbar on card rails while keeping them scrollable */

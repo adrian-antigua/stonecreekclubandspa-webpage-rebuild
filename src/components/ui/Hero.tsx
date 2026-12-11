@@ -59,7 +59,18 @@ export function Hero({
       {videoId ? (
         <HeroVideo id={videoId} title={videoTitle ?? "Background video"} />
       ) : (
-        videoSrc && <HeroLoop src={videoSrc} />
+        videoSrc && (
+          <>
+            <HeroLoop src={videoSrc} />
+            {/* Slow the loop from the first frame, before React hydrates. */}
+            <script
+              dangerouslySetInnerHTML={{
+                __html:
+                  "document.querySelectorAll('video.hero-loop[data-rate]').forEach(function(v){var r=+v.dataset.rate;v.defaultPlaybackRate=r;v.playbackRate=r;});",
+              }}
+            />
+          </>
+        )
       )}
       <div
         aria-hidden
