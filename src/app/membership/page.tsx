@@ -57,7 +57,8 @@ export default function MembershipPage() {
       <Hero
         size="page"
         eyebrow="Membership"
-        title="Become a Member"
+        title="Become a"
+        emphasis="Member."
         poster={{
           src: "/images/pool-deck-wetland-pond.jpg",
           alt: "The pool deck and its blue umbrellas seen across a wetland pond",
@@ -66,13 +67,15 @@ export default function MembershipPage() {
       />
 
       {/* Intro */}
-      <section className="section-lg bg-stone-50">
+      <section className="tone-stone section-y">
         <div className="container-site grid gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="flex flex-col gap-6 lg:col-span-5">
-            <Eyebrow rule>Membership</Eyebrow>
-            <h2 className="font-display text-display-lg font-light">Everyday Getaway</h2>
+            <Eyebrow number="01">Membership</Eyebrow>
+            <h2 className="font-display text-display-lg font-light">
+              Everyday <em className="headline-em">Getaway.</em>
+            </h2>
           </Reveal>
-          <Reveal delay={120} className="flex flex-col gap-6 text-body-lg text-warmgray-700 lg:col-span-7 lg:pt-12">
+          <Reveal delay={120} className="flex flex-col gap-6 text-body-lg text-fg-muted lg:col-span-7 lg:pt-12">
             <p>
               Enjoy Northshore living as it was meant to be at Stone Creek Club &amp; Spa. Our spacious natural
               surroundings, genuine hospitality and limited enrollment allow our members the personal service, attention
@@ -94,28 +97,28 @@ export default function MembershipPage() {
       </section>
 
       {/* Rates */}
-      <section className="section bg-stone-100" aria-labelledby="rates-title">
+      <section id="rates" className="tone-sand section-y scroll-mt-20" aria-labelledby="rates-title">
         <div className="container-site flex flex-col gap-14">
           <div className="flex flex-col gap-6">
-            <Eyebrow rule>Membership Types &amp; Rates</Eyebrow>
-            <h2 id="rates-title" className="max-w-2xl font-display text-h2 text-balance">
-              Individual, Couple &amp; Family
+            <Eyebrow number="02">Membership Types &amp; Rates</Eyebrow>
+            <h2 id="rates-title" className="max-w-2xl font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
+              Individual, Couple &amp; <em className="headline-em">Family</em>
             </h2>
           </div>
           <MembershipRates memberships={memberships} />
 
-          <div className="grid gap-10 border-t border-stone-300 pt-12 md:grid-cols-12 md:gap-10">
+          <div className="grid gap-10 border-t border-line pt-12 md:grid-cols-12 md:gap-10">
             <h3 className="font-display text-h3 font-medium md:col-span-4">A Little More About Our Memberships</h3>
-            <div className="grid gap-8 text-body text-warmgray-700 sm:grid-cols-2 md:col-span-8">
+            <div className="grid gap-8 text-body text-fg-muted sm:grid-cols-2 md:col-span-8">
               <div className="flex flex-col gap-3">
-                <p className="eyebrow text-slate-600">Month-to-month</p>
+                <p className="eyebrow text-fg-muted">Month-to-month</p>
                 <p>
                   All Stone Creek Memberships are handled on a month-by-month basis, so there is no requirement that members
                   join for any particular length of time.
                 </p>
               </div>
               <div className="flex flex-col gap-3">
-                <p className="eyebrow text-slate-600">Fair pricing</p>
+                <p className="eyebrow text-fg-muted">Fair pricing</p>
                 <p>
                   It is our goal to protect the value of our memberships and treat our members with respect by ensuring fair
                   and consistent pricing across our membership base.
@@ -131,32 +134,34 @@ export default function MembershipPage() {
       </section>
 
       {/* New Member Benefits */}
-      <section className="tone-dark section bg-slate-950" aria-labelledby="benefits-title">
+      <section id="benefits" className="tone-slate section-y scroll-mt-20" aria-labelledby="benefits-title">
         <div className="container-site flex flex-col gap-14">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <SectionHeading
+            <SectionHeading number="03"
              
               eyebrow="Welcome"
-              title={<span id="benefits-title">New Member Benefits</span>}
+              id="benefits-title"
+              title="New Member"
+              emphasis="Benefits"
               intro="New members will enjoy various New Member Benefits, including an array of complimentary and discounted club services."
             />
-            <p className="max-w-xs text-small text-stone-100">
+            <p className="max-w-xs text-small text-fg-muted">
               The service package is doubled for Couple and Family memberships. Benefits expire — use them within 60 days
               of joining.
             </p>
           </div>
-          <ol className="grid border-t border-slate-800 sm:grid-cols-2 lg:grid-cols-5">
+          <ol className="grid border-t border-line sm:grid-cols-2 lg:grid-cols-5">
             {newMemberBenefits.map((benefit, i) => (
               <Reveal
                 as="li"
                 key={benefit}
                 delay={i * 80}
-                className="flex flex-col gap-4 border-b border-slate-800 py-8 sm:pr-8 lg:border-b-0 lg:pl-6 lg:[&:not(:first-child)]:border-l lg:first:pl-0"
+                className="flex flex-col gap-4 border-b border-line py-8 sm:pr-8 lg:border-b-0 lg:pl-6 lg:[&:not(:first-child)]:border-l lg:first:pl-0"
               >
-                <span aria-hidden className="font-display text-h2 font-light text-sky-300">
+                <span aria-hidden className="font-display text-h2 font-light text-em">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="text-body text-stone-50">{benefit}</span>
+                <span className="text-body text-fg">{benefit}</span>
               </Reveal>
             ))}
           </ol>
@@ -164,29 +169,29 @@ export default function MembershipPage() {
       </section>
 
       {/* Policies */}
-      <section className="section bg-stone-50" aria-labelledby="policies-title">
+      <section className="tone-stone section-y" aria-labelledby="policies-title">
         <div className="container-site flex flex-col gap-12">
           <div className="flex flex-col gap-6">
-            <Eyebrow rule>From the Member Guide</Eyebrow>
-            <h2 id="policies-title" className="font-display text-h2">
-              Good to Know
+            <Eyebrow number="04">From the Member Guide</Eyebrow>
+            <h2 id="policies-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+              Good to <em className="headline-em">Know</em>
             </h2>
           </div>
           <div className="grid gap-12 md:grid-cols-2 md:gap-10 xl:grid-cols-4">
             {policyNotes.map((note, i) => (
-              <Reveal key={note.title} delay={i * 100} className="flex flex-col gap-4 border-t border-slate-950 pt-6">
+              <Reveal key={note.title} delay={i * 100} className="flex flex-col gap-4 border-t border-fg pt-6">
                 <h3 className="font-display text-h3 font-medium">{note.title}</h3>
                 {note.body.map((p) => (
-                  <p key={p} className="text-body text-warmgray-700">
+                  <p key={p} className="text-body text-fg-muted">
                     {p}
                   </p>
                 ))}
               </Reveal>
             ))}
           </div>
-          <p className="text-small text-warmgray-700">
+          <p className="text-small text-fg-muted">
             Questions about any policy? Member Services can help —{" "}
-            <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-sky-700 underline underline-offset-4">
+            <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-em underline underline-offset-4">
               {site.phones.membership.display}
             </a>
             .
@@ -195,23 +200,23 @@ export default function MembershipPage() {
       </section>
 
       {/* Team */}
-      <section className="section bg-stone-100" aria-labelledby="team-title">
+      <section id="team" className="tone-sand section-y scroll-mt-20" aria-labelledby="team-title">
         <div className="container-site flex flex-col gap-12">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div className="flex flex-col gap-6">
-              <Eyebrow rule>Member Services</Eyebrow>
-              <h2 id="team-title" className="font-display text-h2">
-                Meet Our Team
-              </h2>
+              <Eyebrow number="05">Member Services</Eyebrow>
+              <h2 id="team-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+              Meet Our <em className="headline-em">Team</em>
+            </h2>
             </div>
-            <p className="max-w-md text-body text-warmgray-700">
+            <p className="max-w-md text-body text-fg-muted">
               Meet with our Member Services team to have all your questions answered.
             </p>
           </div>
           <ul className="grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3 md:gap-x-8 lg:grid-cols-6 lg:gap-x-6">
             {memberServicesTeam.map((person, i) => (
               <Reveal as="li" key={person.email} delay={(i % 6) * 80} className="flex flex-col gap-4">
-                <div className="relative aspect-[4/5] overflow-hidden bg-stone-300">
+                <div className="relative aspect-[4/5] overflow-hidden bg-surface">
                   <Image
                     src={person.photo}
                     alt={`Portrait of ${person.name}`}
@@ -222,10 +227,10 @@ export default function MembershipPage() {
                 </div>
                 <div className="flex flex-col gap-1">
                   <h3 className="font-display text-h3 font-medium leading-tight">{person.name}</h3>
-                  <p className="text-small text-slate-600">{person.title}</p>
+                  <p className="text-small text-fg-muted">{person.title}</p>
                   <a
                     href={`mailto:${person.email}`}
-                    className="mt-2 w-fit text-small text-sky-700 underline underline-offset-4 hover:text-slate-950"
+                    className="mt-2 w-fit text-small text-em underline underline-offset-4 hover:text-fg"
                   >
                     Contact {person.name.split(" ")[0]}
                   </a>
@@ -237,20 +242,20 @@ export default function MembershipPage() {
       </section>
 
       {/* Visit */}
-      <section id="visit" className="section scroll-mt-20 bg-stone-50" aria-labelledby="visit-title">
+      <section id="visit" className="tone-stone section-y scroll-mt-20" aria-labelledby="visit-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="flex flex-col gap-6 lg:col-span-4">
-            <Eyebrow rule>Schedule a Visit</Eyebrow>
-            <h2 id="visit-title" className="font-display text-h2 text-balance">
-              Stop By for a Tour
+            <Eyebrow number="06">Schedule a Visit</Eyebrow>
+            <h2 id="visit-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
+              Stop By for a <em className="headline-em">Tour</em>
             </h2>
-            <p className="text-body-lg text-warmgray-700">
+            <p className="text-body-lg text-fg-muted">
               We invite you to visit Stone Creek for a tour! Meet with our Member Services team to have all your
               questions answered.
             </p>
-            <p className="text-body text-warmgray-700">
+            <p className="text-body text-fg-muted">
               Prefer to call?{" "}
-              <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-sky-700 underline underline-offset-4">
+              <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-em underline underline-offset-4">
                 {site.phones.membership.display}
               </a>
             </p>
