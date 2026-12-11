@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const CATEGORIES = ["Strength", "Cardio", "Cycling", "Mind Body", "Aquatics"];
 
-const linkClass = "text-sky-700 underline underline-offset-4 hover:text-slate-950";
+const linkClass = "text-em underline underline-offset-4 hover:text-fg";
 
 export default function FitnessPage() {
   return (
@@ -41,7 +41,8 @@ export default function FitnessPage() {
       <Hero
         size="page"
         eyebrow="Fitness"
-        title="Fitness and Beyond"
+        title="Fitness and"
+        emphasis="Beyond."
         poster={{
           src: "/images/group-fitness-barbell-class.jpg",
           alt: "A packed group strength class lifting barbells in a studio with floor-to-ceiling windows",
@@ -50,14 +51,14 @@ export default function FitnessPage() {
       />
 
       {/* Intro + floors */}
-      <section className="section-lg bg-stone-50">
+      <section className="tone-stone section-y">
         <div className="container-site flex flex-col gap-20">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <Reveal className="flex flex-col gap-6 lg:col-span-5">
-              <Eyebrow rule>The Fitness Floor</Eyebrow>
+              <Eyebrow number="01">The Fitness Floor</Eyebrow>
               <h2 className="font-display text-display-lg font-light text-balance">Experience Fitness at Its Best</h2>
             </Reveal>
-            <Reveal delay={120} className="flex flex-col gap-6 text-body-lg text-warmgray-700 lg:col-span-7 lg:pt-12">
+            <Reveal delay={120} className="flex flex-col gap-6 text-body-lg text-fg-muted lg:col-span-7 lg:pt-12">
               <p>
                 Abundant natural light, two-story windows, tall pine ceilings and beautiful views. Stone Creek combines the
                 intimate, personalized feel of boutique studios with the expansive variety and amenities of a premier
@@ -70,23 +71,23 @@ export default function FitnessPage() {
             </Reveal>
           </div>
 
-          <ul className="grid border-t border-slate-950 md:grid-cols-2">
+          <ul className="grid border-t border-fg md:grid-cols-2">
             {floors.map((floor, i) => (
               <Reveal
                 as="li"
                 key={floor.level}
                 delay={i * 120}
-                className="flex flex-col gap-6 border-b border-stone-300 py-10 md:border-b-0 md:px-10 md:first:pl-0 md:last:border-l md:last:pr-0"
+                className="flex flex-col gap-6 border-b border-line py-10 md:border-b-0 md:px-10 md:first:pl-0 md:last:border-l md:last:pr-0"
               >
                 <div className="flex items-baseline justify-between gap-6">
                   <h3 className="font-display text-h2 font-light">{floor.title}</h3>
-                  <p className="eyebrow text-slate-600">{floor.level}</p>
+                  <p className="eyebrow text-fg-muted">{floor.level}</p>
                 </div>
-                <ul className="flex flex-wrap gap-x-3 gap-y-2 text-body text-warmgray-700">
+                <ul className="flex flex-wrap gap-x-3 gap-y-2 text-body text-fg-muted">
                   {floor.items.map((item, j) => (
                     <li key={item} className="flex items-center gap-3">
                       {j > 0 && (
-                        <span aria-hidden className="text-sky-500">
+                        <span aria-hidden className="text-em">
                           ·
                         </span>
                       )}
@@ -101,65 +102,67 @@ export default function FitnessPage() {
       </section>
 
       {/* Adult-only hours */}
-      <section className="tone-dark bg-slate-950 py-14 md:py-16" aria-labelledby="adult-hours-title">
+      <section className="tone-slate py-14 md:py-16" aria-labelledby="adult-hours-title">
         <div className="container-site flex flex-col gap-4 md:flex-row md:items-center md:justify-between md:gap-16">
-          <h2 id="adult-hours-title" className="eyebrow shrink-0 text-sky-300">
+          <h2 id="adult-hours-title" className="eyebrow shrink-0 text-em">
             Adult-only hours (18+)
           </h2>
-          <p className="font-display text-h3 font-light text-stone-50 md:text-right">
+          <p className="font-display text-h3 font-light text-fg md:text-right">
             Fitness floor, cardio deck &amp; basketball court — {adultOnlyHours}
           </p>
         </div>
       </section>
 
       {/* Group fitness */}
-      <section id="group-fitness" className="section scroll-mt-20 bg-stone-100" aria-labelledby="gf-title">
+      <section id="group-fitness" className="tone-sand section-y scroll-mt-20" aria-labelledby="gf-title">
         <div className="container-site flex flex-col gap-16">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
-            <SectionHeading
+            <SectionHeading number="02"
               className="lg:col-span-6"
               eyebrow="Group Fitness"
-              title={<span id="gf-title">Unlimited Classes – Unlimited Results</span>}
+              id="gf-title"
+              title="Unlimited Classes – Unlimited"
+              emphasis="Results"
               intro="75+ complimentary classes each week across four studios — complimentary for members 14 and older."
             />
             <dl className="grid gap-6 sm:grid-cols-2 lg:col-span-6 lg:pt-10">
-              <div className="flex flex-col gap-3 border-t border-slate-950 pt-5">
-                <dt className="eyebrow text-slate-600">Four studios</dt>
+              <div className="flex flex-col gap-3 border-t border-fg pt-5">
+                <dt className="eyebrow text-fg-muted">Four studios</dt>
                 <dd>
-                  <ul className="flex flex-col gap-1 text-body text-slate-950">
+                  <ul className="flex flex-col gap-1 text-body text-fg">
                     {studios.map((s) => (
                       <li key={s}>{s}</li>
                     ))}
                   </ul>
                 </dd>
               </div>
-              <div className="flex flex-col gap-3 border-t border-slate-950 pt-5">
-                <dt className="eyebrow text-slate-600">Heated yoga program</dt>
-                <dd className="flex flex-col gap-3 text-small text-warmgray-700">
+              <div className="flex flex-col gap-3 border-t border-fg pt-5">
+                <dt className="eyebrow text-fg-muted">Heated yoga program</dt>
+                <dd className="flex flex-col gap-3 text-small text-fg-muted">
                   <p>
                     Infrared heat: hot classes run 95–105°, warm classes 83–93°. Bring a mat.
                   </p>
-                  <p className="text-slate-950">{heatedClasses.join(" · ")}</p>
+                  <p className="text-fg">{heatedClasses.join(" · ")}</p>
                 </dd>
               </div>
             </dl>
           </div>
 
           <div className="flex flex-col gap-5">
-            <h3 className="eyebrow text-slate-600">Class formats</h3>
-            <ul className="flex flex-wrap gap-x-6 gap-y-3 font-display text-h3 font-light text-slate-950">
+            <h3 className="eyebrow text-fg-muted">Class formats</h3>
+            <ul className="flex flex-wrap gap-x-6 gap-y-3 font-display text-h3 font-light text-fg">
               {classFormats.map((c) => (
                 <li key={c}>{c}</li>
               ))}
             </ul>
-            <p className="text-small text-warmgray-700">
+            <p className="text-small text-fg-muted">
               Peak Performance is a HYROX-style class and requires registration.
             </p>
           </div>
 
-          <aside className="flex flex-col gap-3 border-l-2 border-sky-500 bg-stone-50 px-6 py-5 md:flex-row md:items-baseline md:gap-8">
-            <p className="eyebrow shrink-0 text-sky-700">New — SHIFT Studio</p>
-            <p className="text-body text-warmgray-700">
+          <aside className="flex flex-col gap-3 border-l-2 border-rule bg-surface px-6 py-5 md:flex-row md:items-baseline md:gap-8">
+            <p className="eyebrow shrink-0 text-em">New — SHIFT Studio</p>
+            <p className="text-body text-fg-muted">
               A dual-purpose cycling and small group training studio with enhanced audio, updated lighting and a refreshed
               layout. Closed for construction from Monday, October 26, with a target reopening the week of November 2.
               Bikes are reserved in the Stages Studio+ app, opening 1 hour before class.
@@ -169,8 +172,8 @@ export default function FitnessPage() {
           <div id="schedule" className="flex scroll-mt-28 flex-col gap-8">
             <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <h3 className="font-display text-h2 font-light">Class Schedule</h3>
-              <p className="max-w-md text-small text-warmgray-700">
-                <span className="eyebrow mr-2 bg-slate-950 px-2 py-1 text-stone-50">Sample data</span>
+              <p className="max-w-md text-small text-fg-muted">
+                <span className="eyebrow mr-2 bg-fg px-2 py-1 text-bg">Sample data</span>
                 Real class names and studios, illustrative times. The club’s Fall 2026 Group Fitness Schedule took effect
                 August 3, 2026.
               </p>
@@ -181,10 +184,11 @@ export default function FitnessPage() {
       </section>
 
       {/* FITCORE / Pilates */}
-      <ImageTextSection
+      <ImageTextSection number="03"
         id="pilates"
         eyebrow="FITCORE & Pilates"
-        title="The Reformer Studio"
+        title="The Reformer"
+        emphasis="Studio"
         image={{
           src: "/images/pilates-reformer-studio.jpg",
           alt: "Three women working out on Pilates reformers by tall windows",
@@ -213,12 +217,13 @@ export default function FitnessPage() {
       </ImageTextSection>
 
       {/* FST */}
-      <ImageTextSection
+      <ImageTextSection number="04"
         id="fst"
         reverse
         tone="sand"
         eyebrow="Fascial Stretch Therapy"
-        title="The Art of Manual Therapy and Movement, Merged with Science"
+        title="The Art of Manual Therapy and Movement, Merged with"
+        emphasis="Science"
         image={{
           src: "/images/fst-stretch-studio.jpg",
           alt: "Stretch therapy tables in a bright studio with floor-to-ceiling windows overlooking the pines",
@@ -243,17 +248,19 @@ export default function FitnessPage() {
       </ImageTextSection>
 
       {/* Personal training */}
-      <section id="training" className="tone-dark section scroll-mt-20 bg-slate-950" aria-labelledby="pt-title">
+      <section id="training" className="tone-slate section-y scroll-mt-20" aria-labelledby="pt-title">
         <div className="container-site flex flex-col gap-16">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="flex flex-col gap-8 lg:col-span-6">
-              <SectionHeading
+              <SectionHeading number="05"
                
                 eyebrow="Personal Training"
-                title={<span id="pt-title">Meet Our Lifestyle Professional Trainers</span>}
+                id="pt-title"
+              title="Meet Our Lifestyle Professional"
+              emphasis="Trainers"
                 intro="Each of our trainers holds at least one nationally accredited certification, completes yearly continuing education and is experienced in developing safe & effective workout programs."
               />
-              <ul className="flex flex-wrap gap-x-6 gap-y-2 font-display text-h3 font-light italic text-sky-300">
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 font-display text-h3 font-light italic text-em">
                 {trainingPillars.map((p) => (
                   <li key={p}>{p}</li>
                 ))}
@@ -266,19 +273,19 @@ export default function FitnessPage() {
                 columns={["60 min", "30 min & semi-private"]}
                 rows={trainingRates.map((r) => ({ label: r.level, values: [r.sixty, r.thirty] }))}
               />
-              <p className="text-small text-stone-100">
+              <p className="text-small text-fg-muted">
                 24-hour cancellation policy on personal training and Pilates Reformer; late cancellations and no-shows are
                 charged in full.
               </p>
             </div>
           </div>
 
-          <ul className="grid border-t border-slate-800 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-12">
+          <ul className="grid border-t border-line sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-12">
             {trainers.map((t, i) => (
-              <Reveal as="li" key={t.name} delay={(i % 3) * 80} className="flex flex-col gap-2 border-b border-slate-800 py-7">
-                <h3 className="font-display text-h3 font-medium text-stone-50">{t.name}</h3>
-                <p className="text-small text-stone-100">{t.credentials}</p>
-                <p className="eyebrow mt-1 text-sky-300">{t.focus}</p>
+              <Reveal as="li" key={t.name} delay={(i % 3) * 80} className="flex flex-col gap-2 border-b border-line py-7">
+                <h3 className="font-display text-h3 font-medium text-fg">{t.name}</h3>
+                <p className="text-small text-fg-muted">{t.credentials}</p>
+                <p className="eyebrow mt-1 text-em">{t.focus}</p>
               </Reveal>
             ))}
           </ul>
@@ -286,14 +293,14 @@ export default function FitnessPage() {
       </section>
 
       {/* Contact */}
-      <section className="section bg-stone-50" aria-labelledby="fitness-contact-title">
+      <section className="tone-stone section-y" aria-labelledby="fitness-contact-title">
         <div className="container-site flex flex-col items-start gap-8 md:flex-row md:items-end md:justify-between">
           <div className="flex flex-col gap-6">
-            <Eyebrow rule>Get Started</Eyebrow>
-            <h2 id="fitness-contact-title" className="max-w-2xl font-display text-h2 text-balance">
-              New members receive two one-hour personal training sessions or a FITCORE class.
+            <Eyebrow number="06">Get Started</Eyebrow>
+            <h2 id="fitness-contact-title" className="max-w-2xl font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
+              New members receive two one-hour personal training sessions or a FITCORE <em className="headline-em">class.</em>
             </h2>
-            <p className="text-body text-warmgray-700">
+            <p className="text-body text-fg-muted">
               {fitnessDirector.name}, {fitnessDirector.title} —{" "}
               <a href={`mailto:${fitnessDirector.email}`} className={linkClass}>
                 {fitnessDirector.email}
