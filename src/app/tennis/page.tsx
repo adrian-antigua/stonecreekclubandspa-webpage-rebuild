@@ -46,7 +46,8 @@ export default function TennisPage() {
       <Hero
         size="page"
         eyebrow="Tennis & Pickleball"
-        title="Where Tennis Thrives"
+        title="Where Tennis"
+        emphasis="Thrives."
         poster={{
           src: "/images/tennis-hard-courts-aerial.jpg",
           alt: "Blue and green hard courts lined with Stone Creek windscreens, light poles and tall pines",
@@ -55,16 +56,16 @@ export default function TennisPage() {
       />
 
       {/* Intro */}
-      <section className="section-lg bg-stone-50">
+      <section className="tone-stone section-y">
         <div className="container-site grid gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-4">
-            <Eyebrow rule>The Heart of Tennis</Eyebrow>
+            <Eyebrow number="01">The Heart of Tennis</Eyebrow>
           </Reveal>
           <Reveal delay={120} className="flex flex-col gap-8 lg:col-span-8">
-            <h2 className="font-display text-h2 font-light text-balance">
-              The Stone Creek tennis campus is one of the finest in the state.
+            <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] font-light text-balance">
+              The Stone Creek tennis campus is one of the finest in the <em className="headline-em">state.</em>
             </h2>
-            <div className="grid gap-6 text-body text-warmgray-700 md:grid-cols-2 md:gap-10">
+            <div className="grid gap-6 text-body text-fg-muted md:grid-cols-2 md:gap-10">
               <p>
                 Whether you play tennis socially or competitively, Stone Creek has the facilities and programming you’ve
                 been looking for — with spacious viewing areas and courts brilliantly lit for a professional-quality
@@ -83,10 +84,11 @@ export default function TennisPage() {
       <StatBand stats={courtStats} title="The courts" />
 
       {/* Programs */}
-      <ImageTextSection
+      <ImageTextSection number="02"
         id="adult"
         eyebrow="Adult Tennis"
-        title="Casual or Competitive"
+        title="Casual or"
+        emphasis="Competitive"
         image={{
           src: "/images/tennis-courts-dusk-walkway.jpg",
           alt: "Adults playing under the lights on Stone Creek's courts at dusk",
@@ -104,12 +106,13 @@ export default function TennisPage() {
         </p>
       </ImageTextSection>
 
-      <ImageTextSection
+      <ImageTextSection number="03"
         id="junior"
         reverse
         tone="sand"
         eyebrow="Junior Tennis"
-        title="Built for Every Stage"
+        title="Built for Every"
+        emphasis="Stage"
         image={{
           src: "/images/junior-player-on-court.jpg",
           alt: "A young player in a white cap swinging on a Stone Creek court",
@@ -120,27 +123,28 @@ export default function TennisPage() {
           Stone Creek’s Junior Tennis Programs aim to provide students with the highest level of instruction available
           in a healthy &amp; positive environment that will contribute to your child’s athletic and personal development.
         </p>
-        <dl className="flex flex-col divide-y divide-stone-300 border-y border-stone-300">
+        <dl className="flex flex-col divide-y divide-line border-y border-line">
           {juniorPrograms.map((program) => (
             <div key={program.name} className="flex flex-col gap-1 py-4">
-              <dt className="font-medium text-slate-950">{program.name}</dt>
+              <dt className="font-medium text-fg">{program.name}</dt>
               <dd className="text-small">{program.description}</dd>
             </div>
           ))}
         </dl>
         <p className="text-small">
           For class schedules, rates &amp; times, please call{" "}
-          <a href={`tel:${site.phones.main.tel}`} className="tabular-nums text-sky-700 underline underline-offset-4">
+          <a href={`tel:${site.phones.main.tel}`} className="tabular-nums text-em underline underline-offset-4">
             {site.phones.main.display}
           </a>
           .
         </p>
       </ImageTextSection>
 
-      <ImageTextSection
+      <ImageTextSection number="04"
         id="pickleball"
         eyebrow="Pickleball"
-        title="Easy to Learn, Fun to Play"
+        title="Easy to Learn, Fun to"
+        emphasis="Play"
         image={{
           src: "/images/pickleball-tournament-group.jpg",
           alt: "Pickleball tournament medalists posing with paddles on a Stone Creek court",
@@ -155,13 +159,13 @@ export default function TennisPage() {
           Reserving a pickleball court is as easy as reserving a tennis court. Court reservations are 2 hours long and can
           be made 3 days in advance.
         </p>
-        <div className="border-y border-stone-300 py-5">
-          <p className="eyebrow mb-3 text-slate-600">Open Play — all skill levels, no sign-up needed</p>
+        <div className="border-y border-line py-5">
+          <p className="eyebrow mb-3 text-fg-muted">Open Play — all skill levels, no sign-up needed</p>
           <ul className="flex flex-col gap-1">
             {pickleballOpenPlay.map((slot) => (
-              <li key={slot.day} className="flex justify-between gap-4 text-slate-950">
+              <li key={slot.day} className="flex justify-between gap-4 text-fg">
                 <span>{slot.day}</span>
-                <span className="tabular-nums text-warmgray-700">{slot.time}</span>
+                <span className="tabular-nums text-fg-muted">{slot.time}</span>
               </li>
             ))}
           </ul>
@@ -169,20 +173,20 @@ export default function TennisPage() {
       </ImageTextSection>
 
       {/* Pros */}
-      <section id="pros" className="section bg-stone-100" aria-labelledby="pros-title">
+      <section id="pros" className="tone-sand section-y" aria-labelledby="pros-title">
         <div className="container-site flex flex-col gap-12">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div className="flex flex-col gap-6">
-              <Eyebrow rule>Meet Our Pros</Eyebrow>
-              <h2 id="pros-title" className="font-display text-h2">
-                Tennis Professionals
-              </h2>
+              <Eyebrow number="05">Meet Our Pros</Eyebrow>
+              <h2 id="pros-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+              Tennis <em className="headline-em">Professionals</em>
+            </h2>
             </div>
           </div>
           <ul className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
             {pros.map((pro, i) => (
               <Reveal as="li" key={pro.email} delay={i * 100} className="flex flex-col gap-5">
-                <div className="relative aspect-[4/5] overflow-hidden bg-stone-300">
+                <div className="relative aspect-[4/5] overflow-hidden bg-surface">
                   <Image
                     src={pro.photo}
                     alt={`Portrait of ${pro.name}`}
@@ -192,13 +196,13 @@ export default function TennisPage() {
                   />
                 </div>
                 <div className="flex flex-col gap-1">
-                  <p className="eyebrow text-slate-600">{pro.title}</p>
+                  <p className="eyebrow text-fg-muted">{pro.title}</p>
                   <h3 className="font-display text-h3 font-medium">{pro.name}</h3>
                 </div>
-                <p className="text-small text-warmgray-700">{pro.bio}</p>
+                <p className="text-small text-fg-muted">{pro.bio}</p>
                 <a
                   href={`mailto:${pro.email}`}
-                  className="mt-auto w-fit text-small text-sky-700 underline underline-offset-4 hover:text-slate-950"
+                  className="mt-auto w-fit text-small text-em underline underline-offset-4 hover:text-fg"
                 >
                   Email {pro.name.split(" ")[0]}
                 </a>
@@ -209,24 +213,24 @@ export default function TennisPage() {
       </section>
 
       {/* Events */}
-      <section id="events" className="section scroll-mt-20 bg-stone-50" aria-labelledby="events-title">
+      <section id="events" className="tone-stone section-y scroll-mt-20" aria-labelledby="events-title">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-6 lg:col-span-4">
-            <Eyebrow rule>Calendar</Eyebrow>
-            <h2 id="events-title" className="font-display text-h2 text-balance">
-              2026 Tennis &amp; Pickleball Schedule
+            <Eyebrow number="06">Calendar</Eyebrow>
+            <h2 id="events-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
+              2026 Tennis &amp; Pickleball <em className="headline-em">Schedule</em>
             </h2>
-            <p className="text-body text-warmgray-700">
+            <p className="text-body text-fg-muted">
               Proud host of The Mauti, supporting the Mauti Cancer Fund, and of Hogwatch’s Pickle &amp; Pork Tournament.
             </p>
           </div>
-          <ol className="grid border-t border-slate-950 sm:grid-cols-2 sm:gap-x-10 lg:col-span-8">
+          <ol className="grid border-t border-fg sm:grid-cols-2 sm:gap-x-10 lg:col-span-8">
             {tennisEvents2026.map((event) => (
-              <li key={event.name} className="flex items-baseline gap-6 border-b border-stone-300 py-4">
-                <span className="w-36 shrink-0 whitespace-nowrap font-display text-[1.375rem] font-light tabular-nums text-slate-950">
+              <li key={event.name} className="flex items-baseline gap-6 border-b border-line py-4">
+                <span className="w-36 shrink-0 whitespace-nowrap font-display text-[1.375rem] font-light tabular-nums text-fg">
                   {event.date}
                 </span>
-                <span className="text-body text-warmgray-700">{event.name}</span>
+                <span className="text-body text-fg-muted">{event.name}</span>
               </li>
             ))}
           </ol>
@@ -234,16 +238,16 @@ export default function TennisPage() {
       </section>
 
       {/* Awards */}
-      <section className="tone-dark bg-slate-950 py-16 md:py-20" aria-labelledby="awards-title">
+      <section className="tone-slate py-16 md:py-20" aria-labelledby="awards-title">
         <div className="container-site flex flex-col items-center gap-10 text-center md:flex-row md:justify-between md:text-left">
-          <h2 id="awards-title" className="eyebrow text-sky-300">
+          <h2 id="awards-title" className="eyebrow text-em">
             Award Winning Courts
           </h2>
           <ul className="flex flex-col gap-8 md:flex-row md:gap-16">
             {courtAwards.map((award) => (
               <li key={award.source} className="flex flex-col gap-1">
-                <span className="font-display text-h3 font-light italic text-stone-50">{award.title}</span>
-                <span className="eyebrow text-stone-100">{award.source}</span>
+                <span className="font-display text-h3 font-light italic text-fg">{award.title}</span>
+                <span className="eyebrow text-fg-muted">{award.source}</span>
               </li>
             ))}
           </ul>
@@ -251,22 +255,22 @@ export default function TennisPage() {
       </section>
 
       {/* Reserve */}
-      <section id="reserve" className="section scroll-mt-20 bg-stone-100" aria-labelledby="reserve-title">
+      <section id="reserve" className="tone-sand section-y scroll-mt-20" aria-labelledby="reserve-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="flex flex-col gap-6 lg:col-span-4">
-            <Eyebrow rule>Reserve a Court</Eyebrow>
-            <h2 id="reserve-title" className="font-display text-h2 text-balance">
-              Book Your Court Time
+            <Eyebrow number="07">Reserve a Court</Eyebrow>
+            <h2 id="reserve-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
+              Book Your Court <em className="headline-em">Time</em>
             </h2>
-            <p className="text-body text-warmgray-700">
+            <p className="text-body text-fg-muted">
               Members reserve courts through Club Automation — online through the Member Portal, in the Stone Creek Member
               App, or by calling the club at{" "}
-              <a href={`tel:${site.phones.main.tel}`} className="tabular-nums text-sky-700 underline underline-offset-4">
+              <a href={`tel:${site.phones.main.tel}`} className="tabular-nums text-em underline underline-offset-4">
                 {site.phones.main.display}
               </a>
               . Reservations are complimentary for members.
             </p>
-            <p className="text-small text-warmgray-700">
+            <p className="text-small text-fg-muted">
               Prime time: Monday–Thursday 9 AM–12 PM &amp; 5–8 PM · Friday–Saturday 9 AM–12 PM.
             </p>
             <div>
