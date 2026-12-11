@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DemoForm, type FormField } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
+import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
 import { MapEmbed } from "@/components/ui/MapEmbed";
 import { Reveal } from "@/components/ui/Reveal";
@@ -42,28 +43,40 @@ const contactFields: FormField[] = [
 export default function ContactPage() {
   return (
     <>
-      {/* Header */}
-      <section className="bg-stone-50 pb-16 pt-16 md:pb-24 md:pt-28">
+      <Hero
+        size="page"
+        eyebrow="Contact"
+        title="Plan your"
+        emphasis="visit."
+        subtitle="Stop by for a tour and receive a complimentary guest pass."
+        poster={{
+          src: "/images/entrance-monument-sign.jpg",
+          alt: "The Stone Creek Club & Spa monument sign at the entrance on Ochsner Boulevard",
+        }}
+        cta={{ label: "Schedule a Visit", href: "#visit" }}
+      />
+
+      {/* Address */}
+      <section className="tone-stone pb-16 pt-20 md:pb-20 md:pt-28">
         <div className="container-site grid gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="flex flex-col gap-6 lg:col-span-7">
-            <Eyebrow rule>Contact</Eyebrow>
-            <h1 className="font-display text-display-lg font-light uppercase tracking-[0.04em]">Contact Us</h1>
-            <p className="font-display text-h3 font-light italic text-warmgray-700">
-              Stop by for a tour and receive a complimentary guest pass.
-            </p>
+            <Eyebrow number="01">Find Us</Eyebrow>
+            <h2 className="font-display text-[2.25rem] font-normal leading-[1.05] sm:text-[3.125rem] lg:text-[3.75rem]">
+              Covington, <em className="headline-em">on the Northshore.</em>
+            </h2>
           </Reveal>
           <Reveal delay={120} className="flex flex-col gap-6 lg:col-span-4 lg:col-start-9 lg:self-end">
-            <address className="flex flex-col gap-1 text-body-lg not-italic text-slate-950">
+            <address className="flex flex-col gap-1 text-body-lg not-italic text-fg">
               <span>{site.address.street}</span>
               <span>
                 {site.address.city}, {site.address.state} {site.address.zip}
               </span>
             </address>
             <p className="flex flex-col gap-2 text-body">
-              <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="w-fit text-sky-700 underline underline-offset-4 hover:text-slate-950">
+              <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="w-fit text-em underline underline-offset-4 hover:text-fg">
                 Get directions<span className="sr-only"> (opens in a new tab)</span>
               </a>
-              <a href={`mailto:${site.email}`} className="w-fit text-sky-700 underline underline-offset-4 hover:text-slate-950">
+              <a href={`mailto:${site.email}`} className="w-fit text-em underline underline-offset-4 hover:text-fg">
                 {site.email}
               </a>
             </p>
@@ -72,23 +85,25 @@ export default function ContactPage() {
       </section>
 
       {/* Map */}
-      <section aria-label={`Map of ${fullAddress}`} className="bg-stone-50">
+      <section aria-label={`Map of ${fullAddress}`} className="tone-stone">
         <div className="container-site">
           <MapEmbed className="aspect-[4/3] md:aspect-[21/9]" />
         </div>
       </section>
 
       {/* Directory */}
-      <section className="section bg-stone-50" aria-labelledby="directory-title">
+      <section className="tone-stone section-y" aria-labelledby="directory-title">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
-            <SectionHeading eyebrow="Call Us" title={<span id="directory-title">Phone Directory</span>} />
+            <SectionHeading number="02" eyebrow="Call Us" id="directory-title"
+              title="Phone"
+              emphasis="Directory" />
           </div>
-          <ul className="grid border-t border-slate-950 sm:grid-cols-2 sm:gap-x-10 lg:col-span-8">
+          <ul className="grid border-t border-fg sm:grid-cols-2 sm:gap-x-10 lg:col-span-8">
             {directory.map((d) => (
-              <li key={d.label} className="flex items-baseline justify-between gap-4 border-b border-stone-300 py-4">
-                <span className="text-body text-slate-950">{d.label}</span>
-                <a href={`tel:${d.tel}`} className="shrink-0 font-display text-[1.375rem] tabular-nums text-sky-700 hover:text-slate-950">
+              <li key={d.label} className="flex items-baseline justify-between gap-4 border-b border-line py-4">
+                <span className="text-body text-fg">{d.label}</span>
+                <a href={`tel:${d.tel}`} className="shrink-0 font-display text-[1.375rem] tabular-nums text-em hover:text-fg">
                   {d.display}
                 </a>
               </li>
@@ -98,33 +113,39 @@ export default function ContactPage() {
       </section>
 
       {/* Hours */}
-      <section className="section bg-stone-100" aria-labelledby="contact-hours-title">
+      <section className="tone-sand section-y" aria-labelledby="contact-hours-title">
         <div className="container-site flex flex-col gap-14">
-          <SectionHeading eyebrow="Hours" title={<span id="contact-hours-title">When We’re Open</span>} />
+          <SectionHeading number="03" eyebrow="Hours" id="contact-hours-title"
+              title="When We’re"
+              emphasis="Open" />
           <HoursTable schedules={hours} />
-          <p className="text-small text-warmgray-700">
+          <p className="text-small text-fg-muted">
             Closed Easter Sunday and Christmas Day; modified holiday hours are posted at least two weeks in advance.
           </p>
         </div>
       </section>
 
       {/* Forms */}
-      <section className="section bg-stone-50" aria-label="Contact forms">
+      <section className="tone-stone section-y" aria-label="Contact forms">
         <div className="container-site grid gap-20 lg:grid-cols-2 lg:gap-16">
           <div id="message" className="flex scroll-mt-28 flex-col gap-10">
             <div className="flex flex-col gap-6">
-              <Eyebrow rule>Send a Message</Eyebrow>
-              <h2 className="font-display text-h2">General Inquiries</h2>
+              <Eyebrow>Send a Message</Eyebrow>
+              <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+              General <em className="headline-em">Inquiries</em>
+            </h2>
             </div>
             <DemoForm title="General inquiry" fields={contactFields} submitLabel="Send Message" />
           </div>
-          <div id="visit" className="flex scroll-mt-28 flex-col gap-10 lg:border-l lg:border-stone-300 lg:pl-16">
+          <div id="visit" className="flex scroll-mt-28 flex-col gap-10 lg:border-l lg:border-line lg:pl-16">
             <div className="flex flex-col gap-6">
-              <Eyebrow rule>Schedule a Visit</Eyebrow>
-              <h2 className="font-display text-h2">Tour the Club</h2>
-              <p className="text-body text-warmgray-700">
+              <Eyebrow>Schedule a Visit</Eyebrow>
+              <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+              Tour the <em className="headline-em">Club</em>
+            </h2>
+              <p className="text-body text-fg-muted">
                 Meet with our Member Services team to have all your questions answered — or call{" "}
-                <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-sky-700 underline underline-offset-4">
+                <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-em underline underline-offset-4">
                   {site.phones.membership.display}
                 </a>
                 .
