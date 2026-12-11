@@ -31,7 +31,7 @@ export function VideoEmbed({ id, title, poster }: VideoEmbedProps) {
         <button
           type="button"
           onClick={() => setPlaying(true)}
-          className="tone-dark group absolute inset-0 size-full"
+          className="tone-slate group absolute inset-0 size-full"
           aria-label={`Play video: ${title}`}
         >
           <Image src={poster!.src} alt={poster!.alt} fill sizes="(min-width: 1024px) 80vw, 100vw" className="object-cover" />

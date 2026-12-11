@@ -145,7 +145,7 @@ export default function CafePage() {
 
       {/* Tower Bar */}
       <ImageTextSection
-        tone="muted"
+        tone="sand"
         eyebrow="Tower Bar"
         title="Poolside, Between the Pools and the Courts"
         image={{
@@ -166,7 +166,7 @@ export default function CafePage() {
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-8 lg:col-span-5">
             <SectionHeading
-              tone="dark"
+             
               eyebrow="Catering"
               title={<span id="catering-title">Let Stone Creek Make Your Next Meal Effortless</span>}
               intro="Business meetings, holiday meals, birthday parties, showers, tailgates, tennis leagues and parade packages — plus PJ’s Coffee “Joe To Go.”"

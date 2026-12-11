@@ -23,7 +23,7 @@ type DemoFormProps = {
 };
 
 const inputClass =
-  "w-full rounded-[2px] border border-stone-300 bg-stone-50 px-4 py-3 text-body text-slate-950 transition-colors placeholder:text-warmgray-500 hover:border-warmgray-500 focus-visible:border-sky-700 aria-[invalid=true]:border-error";
+  "w-full rounded-[2px] border border-line bg-bg px-4 py-3 text-body text-fg transition-colors placeholder:text-fg-muted/70 hover:border-fg/50 focus-visible:border-em aria-[invalid=true]:border-error";
 
 export function DemoForm({ fields, submitLabel, title, className }: DemoFormProps) {
   const { showToast } = useToast();
@@ -72,10 +72,10 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
         };
         return (
           <div key={field.name} className={cn("flex flex-col gap-2", !field.half && "sm:col-span-2")}>
-            <label htmlFor={id} className="eyebrow text-slate-600">
+            <label htmlFor={id} className="eyebrow text-fg-muted">
               {field.label}
               {field.required && (
-                <span aria-hidden className="text-sky-700">
+                <span aria-hidden className="text-em">
                   {" "}*
                 </span>
               )}
@@ -83,7 +83,7 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
             {field.type === "textarea" ? (
               <textarea {...shared} rows={field.rows ?? 4} className={inputClass} />
             ) : field.type === "select" ? (
-              <select {...shared} defaultValue="" className={cn(inputClass, "appearance-none bg-[length:12px] bg-[right_1rem_center] bg-no-repeat pr-10")} style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231f2c36' stroke-width='1.5'/%3E%3C/svg%3E\")" }}>
+              <select {...shared} defaultValue="" className={cn(inputClass, "appearance-none bg-[length:12px] bg-[right_1rem_center] bg-no-repeat pr-10")} style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238c857b' stroke-width='1.5'/%3E%3C/svg%3E\")" }}>
                 <option value="" disabled>
                   Select one
                 </option>
@@ -105,7 +105,7 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
         );
       })}
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-small text-warmgray-700">Demo site — submissions aren’t sent anywhere.</p>
+        <p className="text-small text-fg-muted">Demo site — submissions aren’t sent anywhere.</p>
         <Button type="submit" disabled={submitting}>
           {submitting ? "Sending…" : submitLabel}
         </Button>

@@ -135,7 +135,7 @@ export default function MembershipPage() {
         <div className="container-site flex flex-col gap-14">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
-              tone="dark"
+             
               eyebrow="Welcome"
               title={<span id="benefits-title">New Member Benefits</span>}
               intro="New members will enjoy various New Member Benefits, including an array of complimentary and discounted club services."

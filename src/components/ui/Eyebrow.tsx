@@ -3,26 +3,22 @@ import { cn } from "@/lib/cn";
 
 type EyebrowProps = {
   children: ReactNode;
-  /** Short leading hairline in the accent color. */
+  /** Two-digit section number shown before the rule, e.g. "01". */
+  number?: string;
+  /** Short hairline between the number and the label. On by default when numbered. */
   rule?: boolean;
-  tone?: "light" | "dark";
-  as?: "p" | "span" | "div";
+  as?: "p" | "span" | "div" | "h2" | "h3";
   className?: string;
 };
 
-export function Eyebrow({ children, rule = false, tone = "light", as: Tag = "p", className }: EyebrowProps) {
+/** Tracked uppercase label: `01 ——— Label`. Reads its colors from the section tone. */
+export function Eyebrow({ children, number, rule, as: Tag = "p", className }: EyebrowProps) {
+  const showRule = rule ?? Boolean(number);
   return (
-    <Tag
-      className={cn(
-        "eyebrow flex items-center gap-4",
-        tone === "dark" ? "text-stone-100" : "text-slate-600",
-        className,
-      )}
-    >
-      {rule && (
-        <span aria-hidden className={cn("h-px w-10 shrink-0", tone === "dark" ? "bg-sky-300" : "bg-sky-500")} />
-      )}
-      {children}
+    <Tag className={cn("eyebrow flex items-center gap-4 text-fg-muted", className)}>
+      {number && <span className="tabular-nums text-fg">{number}</span>}
+      {showRule && <span aria-hidden className="h-px w-10 shrink-0 bg-rule" />}
+      <span>{children}</span>
     </Tag>
   );
 }

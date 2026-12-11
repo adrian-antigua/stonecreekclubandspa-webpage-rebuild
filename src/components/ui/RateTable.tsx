@@ -10,19 +10,18 @@ type RateTableProps = {
 };
 
 /** Compact label → price table for brochure rates. */
-export function RateTable({ caption, columns, rows, tone = "light", className }: RateTableProps) {
-  const dark = tone === "dark";
+export function RateTable({ caption, columns, rows, className }: RateTableProps) {
   return (
     <table className={cn("w-full border-collapse text-left", className)}>
-      <caption className={cn("eyebrow mb-3 text-left", dark ? "text-sky-300" : "text-slate-600")}>{caption}</caption>
+      <caption className={cn("eyebrow mb-3 text-left", "text-fg-muted")}>{caption}</caption>
       <thead>
-        <tr className={cn("border-b", dark ? "border-stone-100" : "border-slate-950")}>
+        <tr className={cn("border-b", "border-fg")}>
           <td className="py-2" />
           {columns.map((c) => (
             <th
               key={c}
               scope="col"
-              className={cn("py-2 pl-4 text-right text-small font-medium", dark ? "text-stone-100" : "text-slate-600")}
+              className={cn("py-2 pl-4 text-right text-small font-medium", "text-fg-muted")}
             >
               {c}
             </th>
@@ -31,14 +30,14 @@ export function RateTable({ caption, columns, rows, tone = "light", className }:
       </thead>
       <tbody>
         {rows.map((row) => (
-          <tr key={row.label} className={cn("border-b text-small sm:text-body", dark ? "border-slate-800" : "border-stone-300")}>
-            <th scope="row" className={cn("py-3 pr-4 font-normal", dark ? "text-stone-50" : "text-slate-950")}>
+          <tr key={row.label} className={cn("border-b text-small sm:text-body", "border-line")}>
+            <th scope="row" className={cn("py-3 pr-4 font-normal", "text-fg")}>
               {row.label}
             </th>
             {row.values.map((v, i) => (
               <td
                 key={columns[i]}
-                className={cn("whitespace-nowrap py-3 pl-4 text-right tabular-nums", dark ? "text-stone-100" : "text-warmgray-700")}
+                className={cn("whitespace-nowrap py-3 pl-4 text-right tabular-nums", "text-fg-muted")}
               >
                 {v ?? "—"}
               </td>

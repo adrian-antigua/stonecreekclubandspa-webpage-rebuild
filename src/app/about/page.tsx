@@ -54,7 +54,7 @@ export default function AboutPage() {
       {/* Story */}
       <ImageTextSection
         id="story"
-        tone="muted"
+        tone="sand"
         eyebrow="Our Story"
         title="An Idea That Evolved"
         image={{
@@ -167,7 +167,7 @@ export default function AboutPage() {
       {/* Setting */}
       <ImageTextSection
         reverse
-        tone="muted"
+        tone="sand"
         eyebrow="The Property"
         title="Closer to Nature"
         image={{

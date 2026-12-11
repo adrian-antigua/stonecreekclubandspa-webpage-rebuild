@@ -41,7 +41,7 @@ export function CardRail({ cards, label }: CardRailProps) {
   };
 
   const arrow =
-    "flex size-12 items-center justify-center border border-slate-950 text-slate-950 transition-colors hover:bg-slate-950 hover:text-stone-50 disabled:pointer-events-none disabled:opacity-30";
+    "flex size-12 items-center justify-center border border-fg/40 text-fg transition-colors duration-500 hover:bg-fg hover:text-bg disabled:pointer-events-none disabled:opacity-30";
 
   return (
     <div className="relative">

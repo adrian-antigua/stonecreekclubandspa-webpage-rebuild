@@ -80,7 +80,7 @@ export default function TennisPage() {
       </section>
 
       {/* Courts */}
-      <StatBand stats={courtStats} title="The courts" stacked />
+      <StatBand stats={courtStats} title="The courts" />
 
       {/* Programs */}
       <ImageTextSection
@@ -107,7 +107,7 @@ export default function TennisPage() {
       <ImageTextSection
         id="junior"
         reverse
-        tone="muted"
+        tone="sand"
         eyebrow="Junior Tennis"
         title="Built for Every Stage"
         image={{

@@ -74,7 +74,7 @@ export function HeroVideo({ id, title }: { id: string; title: string }) {
 
   return (
     <>
-      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-20 overflow-hidden">
         <iframe
           ref={frameRef}
           src={`${YT_ORIGIN}/embed/${id}?${params}`}
@@ -93,7 +93,7 @@ export function HeroVideo({ id, title }: { id: string; title: string }) {
         <button
           type="button"
           onClick={togglePlayback}
-          className="eyebrow absolute bottom-6 right-5 z-10 flex items-center gap-2 text-stone-100 transition-colors hover:text-sky-300 md:right-10 xl:right-16"
+          className="eyebrow absolute bottom-8 right-14 z-10 flex items-center gap-2 text-fg/80 transition-colors hover:text-fg sm:right-20 lg:right-24"
         >
           <span aria-hidden className="text-base leading-none">
             {paused ? "▶" : "❚❚"}

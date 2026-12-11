@@ -31,6 +31,21 @@
   /* Functional — form validation only */
   --color-error: #9b3b2f;
 
+  /*
+   * Semantic tone colors. Every section declares one tone class (.tone-slate,
+   * .tone-slate-2, .tone-stone, .tone-sand) and children use these instead of raw
+   * palette colors, so a component reads correctly on any ground.
+   */
+  --color-bg: var(--t-bg);
+  --color-surface: var(--t-surface);
+  --color-fg: var(--t-fg);
+  --color-fg-muted: var(--t-muted);
+  --color-em: var(--t-em);
+  --color-accent: var(--t-accent);
+  --color-on-accent: var(--t-on-accent);
+  --color-line: var(--t-line);
+  --color-rule: var(--t-rule);
+
   /* Type families (set by next/font in layout.tsx) */
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
   --font-sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
@@ -59,7 +74,28 @@
 
   /* Motion */
   --ease-gentle: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-luxe: cubic-bezier(0.2, 0.7, 0.2, 1);
   --animate-slow-zoom: slow-zoom 20s ease-out both;
+  --animate-scroll-cue: scroll-cue 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+
+  @keyframes scroll-cue {
+    0% {
+      transform-origin: top;
+      transform: scaleY(0);
+    }
+    45% {
+      transform-origin: top;
+      transform: scaleY(1);
+    }
+    55% {
+      transform-origin: bottom;
+      transform: scaleY(1);
+    }
+    to {
+      transform-origin: bottom;
+      transform: scaleY(0);
+    }
+  }
 
   @keyframes slow-zoom {
     from {
@@ -71,7 +107,69 @@
   }
 }
 
+/*
+ * Tones. Light grounds: stone (cream) and sand. Dark grounds: slate and slate-2.
+ * Contrast (AA): fg-muted and em clear 4.5:1 on their own ground.
+ */
 @layer base {
+  :root,
+  .tone-stone {
+    --t-bg: var(--color-stone-50);
+    --t-surface: var(--color-stone-100);
+    --t-fg: var(--color-slate-950);
+    --t-muted: var(--color-warmgray-700);
+    --t-em: var(--color-sky-700);
+    --t-accent: var(--color-slate-950);
+    --t-on-accent: var(--color-stone-50);
+    --t-line: rgb(31 44 54 / 0.16);
+    --t-rule: var(--color-sky-500);
+    --t-focus: var(--color-sky-700);
+  }
+  .tone-sand {
+    --t-bg: var(--color-stone-100);
+    --t-surface: var(--color-stone-50);
+    --t-fg: var(--color-slate-950);
+    --t-muted: var(--color-warmgray-700);
+    --t-em: var(--color-sky-700);
+    --t-accent: var(--color-slate-950);
+    --t-on-accent: var(--color-stone-50);
+    --t-line: rgb(31 44 54 / 0.18);
+    --t-rule: var(--color-sky-500);
+    --t-focus: var(--color-sky-700);
+  }
+  .tone-slate,
+  .tone-dark {
+    --t-bg: var(--color-slate-950);
+    --t-surface: var(--color-slate-800);
+    --t-fg: var(--color-stone-50);
+    --t-muted: var(--color-stone-300);
+    --t-em: var(--color-sky-300);
+    --t-accent: var(--color-stone-50);
+    --t-on-accent: var(--color-slate-950);
+    --t-line: rgb(244 239 231 / 0.16);
+    --t-rule: var(--color-sky-300);
+    --t-focus: var(--color-sky-300);
+  }
+  .tone-slate-2 {
+    --t-bg: var(--color-slate-800);
+    --t-surface: var(--color-slate-950);
+    --t-fg: var(--color-stone-50);
+    --t-muted: var(--color-stone-300);
+    --t-em: var(--color-sky-300);
+    --t-accent: var(--color-stone-50);
+    --t-on-accent: var(--color-slate-950);
+    --t-line: rgb(244 239 231 / 0.18);
+    --t-rule: var(--color-sky-300);
+    --t-focus: var(--color-sky-300);
+  }
+  .tone-stone,
+  .tone-sand,
+  .tone-slate,
+  .tone-slate-2 {
+    background-color: var(--t-bg);
+    color: var(--t-fg);
+  }
+
   html {
     scroll-behavior: smooth;
   }
@@ -86,13 +184,8 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-sky-700);
+    outline: 2px solid var(--t-focus);
     outline-offset: 3px;
-  }
-
-  .tone-dark :focus-visible,
-  .tone-dark:focus-visible {
-    outline-color: var(--color-sky-300);
   }
 
   ::selection {
@@ -122,6 +215,17 @@
   }
 }
 
+/* Peak-style section rhythm: 96 / 128 / 160px */
+@utility section-y {
+  padding-block: 6rem;
+  @media (width >= 40rem) {
+    padding-block: 8rem;
+  }
+  @media (width >= 64rem) {
+    padding-block: 10rem;
+  }
+}
+
 @utility section-lg {
   padding-block: 6rem;
   @media (width >= 48rem) {
@@ -137,6 +241,37 @@
   letter-spacing: var(--text-eyebrow--letter-spacing);
   font-weight: 500;
   text-transform: uppercase;
+}
+
+/* Headline: plain line, then the last phrase set off in italic */
+@utility headline-em {
+  font-style: italic;
+  color: var(--t-em);
+}
+
+/* Underline that draws in on hover (text links) */
+@utility link-grow {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  padding-bottom: 2px;
+  transition: background-size 500ms var(--ease-luxe);
+  &:hover,
+  .group:hover & {
+    background-size: 100% 1px;
+  }
+}
+
+/* Slow photo zoom on hover */
+@utility zoom-img {
+  & img {
+    transition: transform 1400ms var(--ease-luxe);
+  }
+  &:hover img,
+  .group:hover & img {
+    transform: scale(1.04);
+  }
 }
 
 /* Scroll reveal — only hides content when JS can reveal it again */
@@ -158,7 +293,8 @@
   html {
     scroll-behavior: auto;
   }
-  .animate-slow-zoom {
+  .animate-slow-zoom,
+  .animate-scroll-cue {
     animation: none;
   }
 }

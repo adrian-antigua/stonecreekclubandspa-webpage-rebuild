@@ -113,7 +113,7 @@ export default function KidsPage() {
       {/* Pebble Creek */}
       <ImageTextSection
         id="pebble-creek"
-        tone="muted"
+        tone="sand"
         eyebrow="Pebble Creek Childcare"
         title="Ages 6 Weeks to 13 Years"
         image={{
@@ -216,7 +216,7 @@ export default function KidsPage() {
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-6 lg:col-span-5">
             <SectionHeading
-              tone="dark"
+             
               eyebrow="Parent’s Night Out"
               title={<span id="pno-title">Enjoy an Adult Evening</span>}
               intro="Sign up for a Parents’ Night Out to enjoy a much-deserved adult evening while we entertain the kids!"

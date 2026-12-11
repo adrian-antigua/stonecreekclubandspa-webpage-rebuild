@@ -216,7 +216,7 @@ export default function FitnessPage() {
       <ImageTextSection
         id="fst"
         reverse
-        tone="muted"
+        tone="sand"
         eyebrow="Fascial Stretch Therapy"
         title="The Art of Manual Therapy and Movement, Merged with Science"
         image={{
@@ -248,7 +248,7 @@ export default function FitnessPage() {
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="flex flex-col gap-8 lg:col-span-6">
               <SectionHeading
-                tone="dark"
+               
                 eyebrow="Personal Training"
                 title={<span id="pt-title">Meet Our Lifestyle Professional Trainers</span>}
                 intro="Each of our trainers holds at least one nationally accredited certification, completes yearly continuing education and is experienced in developing safe & effective workout programs."
@@ -261,7 +261,7 @@ export default function FitnessPage() {
             </div>
             <div className="flex flex-col gap-4 lg:col-span-5 lg:col-start-8 lg:pt-10">
               <RateTable
-                tone="dark"
+               
                 caption="Session rates"
                 columns={["60 min", "30 min & semi-private"]}
                 rows={trainingRates.map((r) => ({ label: r.level, values: [r.sixty, r.thirty] }))}

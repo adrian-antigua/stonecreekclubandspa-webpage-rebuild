@@ -231,3 +231,68 @@ export const trainAwayCopy =
   "Stone Creek members may enjoy discounted guest privileges when traveling out of town, thanks to our partnership with the Health & Fitness Association Passport Program & TrainAway. Simply download the free TrainAway app, enter your invitation code (provided by Member Services), search for a club in the town you're visiting, and purchase your discounted pass(es).";
 
 export const virtualTourUrl = "https://www.youtube.com/watch?v=ONwzG9uqJNU";
+
+export type MenuGroup = { label: string; href: string; links: NavLink[] };
+
+/** Full-screen menu: six numbered groups. Sub-links point at section anchors on each page. */
+export const menuGroups: MenuGroup[] = [
+  {
+    label: "Membership",
+    href: "/membership",
+    links: [
+      { label: "Rates & Enrollment", href: "/membership#rates" },
+      { label: "New Member Benefits", href: "/membership#benefits" },
+      { label: "Member Services", href: "/membership#team" },
+      { label: "Schedule a Visit", href: "/membership#visit" },
+    ],
+  },
+  {
+    label: "Fitness",
+    href: "/fitness",
+    links: [
+      { label: "Group Fitness", href: "/fitness#group-fitness" },
+      { label: "Class Schedule", href: "/fitness#schedule" },
+      { label: "Pilates & FITCORE", href: "/fitness#pilates" },
+      { label: "Personal Training", href: "/fitness#training" },
+    ],
+  },
+  {
+    label: "Tennis & Pickleball",
+    href: "/tennis",
+    links: [
+      { label: "Adult Tennis", href: "/tennis#adult" },
+      { label: "Junior Tennis", href: "/tennis#junior" },
+      { label: "Pickleball", href: "/tennis#pickleball" },
+      { label: "Meet Our Pros", href: "/tennis#pros" },
+    ],
+  },
+  {
+    label: "The Spa",
+    href: "/spa",
+    links: [
+      { label: "Spa Menu", href: "/spa#menu" },
+      { label: "Spa Amenities", href: "/spa#amenities" },
+      { label: "Book a Treatment", href: "/spa#book" },
+    ],
+  },
+  {
+    label: "Kids & Family",
+    href: "/kids",
+    links: [
+      { label: "Pebble Creek Childcare", href: "/kids#pebble-creek" },
+      { label: "Parent’s Night Out", href: "/kids#parents-night-out" },
+      { label: "Birthday Parties", href: "/kids#birthday-parties" },
+      { label: "Swim Lessons", href: "/kids#swim" },
+    ],
+  },
+  {
+    label: "The Club",
+    href: "/about",
+    links: [
+      { label: "The Café", href: "/cafe" },
+      { label: "Our Story", href: "/about" },
+      { label: "Hours", href: "/about#hours" },
+      { label: "Contact", href: "/contact" },
+    ],
+  },
+];

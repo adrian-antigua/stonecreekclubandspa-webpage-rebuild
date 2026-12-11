@@ -4,23 +4,23 @@ import { Reveal } from "./Reveal";
 type PullQuoteProps = {
   quote: string;
   attribution: string;
-  tone?: "light" | "dark";
+  tone?: "stone" | "sand" | "slate" | "slate-2";
 };
 
-export function PullQuote({ quote, attribution, tone = "light" }: PullQuoteProps) {
-  const dark = tone === "dark";
+export function PullQuote({ quote, attribution, tone = "stone" }: PullQuoteProps) {
   return (
-    <section className={cn("section-lg", dark ? "tone-dark bg-slate-950" : "bg-stone-50")}>
+    <section className={cn(`tone-${tone}`, "section-y")}>
       <Reveal as="figure" className="container-site mx-auto flex max-w-5xl flex-col items-center gap-10 text-center">
-        <span aria-hidden className={cn("font-display text-[5rem] leading-none", dark ? "text-sky-300" : "text-sky-500")}>
+        <span aria-hidden className="font-display text-[5rem] leading-none text-em">
           “
         </span>
-        <blockquote
-          className={cn("-mt-10 font-display text-quote italic text-balance", dark ? "text-stone-50" : "text-slate-950")}
-        >
+        <blockquote className="-mt-10 font-display text-quote font-light italic text-balance text-fg">
           <p>{quote}</p>
         </blockquote>
-        <figcaption className={cn("eyebrow", dark ? "text-stone-100" : "text-slate-600")}>— {attribution}</figcaption>
+        <figcaption className="eyebrow flex items-center gap-4 text-fg-muted">
+          <span aria-hidden className="h-px w-10 bg-rule" />
+          {attribution}
+        </figcaption>
       </Reveal>
     </section>
   );

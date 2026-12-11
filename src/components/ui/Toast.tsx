@@ -45,7 +45,7 @@ function Toast({ item, onDismiss }: { item: ToastItem; onDismiss: (id: number) =
   }, [item.id, onDismiss]);
 
   return (
-    <div className="tone-dark pointer-events-auto flex w-full max-w-md items-start gap-4 border-l-2 border-sky-300 bg-slate-950 px-6 py-5 text-stone-50 shadow-[0_20px_40px_-20px_rgb(31_44_54/0.6)]">
+    <div className="tone-slate pointer-events-auto flex w-full max-w-md items-start gap-4 border-l-2 border-sky-300 bg-slate-950 px-6 py-5 text-stone-50 shadow-[0_20px_40px_-20px_rgb(31_44_54/0.6)]">
       <p className="flex-1 text-small">{item.message}</p>
       <button
         type="button"

@@ -97,9 +97,9 @@ export default function StyleguidePage() {
         />
         <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/50 to-slate-950/45" />
         <div className="container-site relative flex flex-col items-center gap-8 pb-16 text-center md:pb-24">
-          <Eyebrow tone="dark">Styleguide · {site.positioning}</Eyebrow>
+          <Eyebrow>Styleguide · {site.positioning}</Eyebrow>
           <h1 className="font-display text-display-xl font-light uppercase text-balance">{site.tagline}</h1>
-          <Button href="#visit" tone="dark">
+          <Button href="#visit">
             Schedule a Visit
           </Button>
           <a href="#colors" className="eyebrow mt-6 flex flex-col items-center gap-3 text-stone-100">
@@ -182,9 +182,9 @@ export default function StyleguidePage() {
             <Button href="#tennis" variant="text">Explore Tennis</Button>
           </div>
           <div className="tone-dark flex flex-wrap items-center gap-6 bg-slate-950 p-8 md:p-12">
-            <Button href="#visit" tone="dark">Schedule a Visit</Button>
-            <Button href="#visit" variant="outline" tone="dark">Membership Rates</Button>
-            <Button href="#spa" variant="text" tone="dark">Escape to The Spa</Button>
+            <Button href="#visit">Schedule a Visit</Button>
+            <Button href="#visit" variant="outline">Membership Rates</Button>
+            <Button href="#spa" variant="text">Escape to The Spa</Button>
           </div>
         </div>
       </GuideSection>
@@ -235,7 +235,7 @@ export default function StyleguidePage() {
         <ImageTextSection
           id="spa"
           reverse
-          tone="muted"
+          tone="sand"
           eyebrow="The Spa"
           title="Escape to The Spa at Stone Creek"
           headingLevel="h3"
@@ -277,7 +277,7 @@ export default function StyleguidePage() {
           </h2>
         </div>
         <PullQuote quote={testimonials.carla.quote} attribution={testimonials.carla.attribution} />
-        <PullQuote tone="dark" quote={testimonials.spaReviews[0].quote} attribution={testimonials.spaReviews[0].attribution} />
+        <PullQuote tone="slate" quote={testimonials.spaReviews[0].quote} attribution={testimonials.spaReviews[0].attribution} />
       </div>
 
       <GuideSection id="video" index="10" title="VideoEmbed" note="YouTube by ID. With a poster, the iframe only loads after play is pressed.">
@@ -294,7 +294,7 @@ export default function StyleguidePage() {
       <GuideSection id="hours" index="11" title="HoursTable" note="Full on Contact and About; condensed in the footer.">
         <HoursTable schedules={hours} />
         <div className="tone-dark mt-16 bg-slate-950 p-8 md:max-w-md md:p-10">
-          <HoursTable schedules={hours} variant="condensed" tone="dark" />
+          <HoursTable schedules={hours} variant="condensed" />
         </div>
       </GuideSection>
 
