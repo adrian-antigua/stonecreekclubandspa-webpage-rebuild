@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { Button } from "./Button";
 import { Headline } from "./Headline";
+import { HeroLoop } from "./HeroLoop";
 import { HeroVideo } from "./HeroVideo";
 
 type HeroProps = {
@@ -17,6 +18,8 @@ type HeroProps = {
   /** YouTube ID for a muted background loop; the poster shows until it plays. */
   videoId?: string;
   videoTitle?: string;
+  /** Self-hosted silent loop (e.g. /videos/site-spa-header-loop.mp4). Used when no videoId is given. */
+  videoSrc?: string;
   cta?: { label: string; href: string };
   /** Secondary text link, e.g. "Watch the film". */
   secondary?: { label: string; href: string };
@@ -38,6 +41,7 @@ export function Hero({
   poster,
   videoId,
   videoTitle,
+  videoSrc,
   cta,
   secondary,
   scrollTo,
@@ -52,7 +56,11 @@ export function Hero({
       )}
     >
       <Image src={poster.src} alt={poster.alt} fill preload sizes="100vw" className="animate-slow-zoom -z-20 object-cover" />
-      {videoId && <HeroVideo id={videoId} title={videoTitle ?? "Background video"} />}
+      {videoId ? (
+        <HeroVideo id={videoId} title={videoTitle ?? "Background video"} />
+      ) : (
+        videoSrc && <HeroLoop src={videoSrc} />
+      )}
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-slate-950/45"

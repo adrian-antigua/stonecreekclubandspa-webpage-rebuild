@@ -60,7 +60,7 @@ export function FilmBlock({ id, title, poster, label = "Play the film", classNam
           if (e.target === dialogRef.current) close();
         }}
         aria-label={title}
-        className="tone-slate m-auto w-[min(92vw,1200px)] max-w-none bg-transparent p-0 backdrop:bg-slate-950/90"
+        className="tone-slate m-auto w-[min(92vw,1200px,calc((100svh-7rem)*16/9))] max-w-none bg-transparent p-0 backdrop:bg-slate-950/90"
       >
         <div className="flex justify-end pb-3">
           <button type="button" onClick={close} className="eyebrow flex items-center gap-3 p-2 text-fg">
