@@ -16,13 +16,20 @@ type ImageTextSectionProps = {
   children: ReactNode;
   image: { src: string; alt: string };
   cta?: { label: string; href: string };
-  /** Image on the right instead of the left. */
+  /** Text on the right instead of the left. */
   reverse?: boolean;
+  /** Kept for API compatibility; text always sits on a dark photo overlay. */
   tone?: Tone;
   headingLevel?: "h2" | "h3";
+  /** "card" for a long, sentence-length headline. */
+  headlineSize?: "section" | "card";
   id?: string;
 };
 
+/**
+ * Full-bleed photograph as the section background, text over a slate gradient that is
+ * darkest behind the copy. Text alternates sides with `reverse`.
+ */
 export function ImageTextSection({
   eyebrow,
   number,
@@ -32,29 +39,40 @@ export function ImageTextSection({
   image,
   cta,
   reverse = false,
-  tone = "stone",
   headingLevel = "h2",
+  headlineSize = "section",
   id,
 }: ImageTextSectionProps) {
   return (
-    <section id={id} className={cn(`tone-${tone}`, "section-y scroll-mt-20")}>
-      <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
-        <Reveal
-          className={cn(
-            "zoom-img relative aspect-[4/5] overflow-hidden sm:aspect-[3/2] lg:col-span-7 lg:aspect-[4/5] xl:aspect-[6/5]",
-            reverse && "lg:order-2",
-          )}
-        >
-          <Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
-        </Reveal>
-        <Reveal delay={120} className={cn("flex flex-col lg:col-span-5", reverse ? "lg:order-1 lg:pr-6" : "lg:pl-6")}>
+    <section
+      id={id}
+      className="tone-slate relative isolate flex min-h-[88svh] scroll-mt-20 items-end overflow-hidden lg:items-center"
+    >
+      <Image src={image.src} alt={image.alt} fill sizes="100vw" className="-z-20 object-cover" />
+      {/* Mobile: darken from the bottom, where the text sits. */}
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgb(31_44_54/0.95)_0%,rgb(31_44_54/0.85)_55%,rgb(31_44_54/0.6)_100%)] lg:hidden"
+      />
+      {/* Desktop: darken the side the text is on. */}
+      <div
+        aria-hidden
+        className={cn(
+          "absolute inset-0 -z-10 hidden lg:block",
+          reverse
+            ? "bg-[linear-gradient(to_left,rgb(31_44_54/0.92)_0%,rgb(31_44_54/0.86)_38%,rgb(31_44_54/0.4)_62%,rgb(31_44_54/0.08)_100%)]"
+            : "bg-[linear-gradient(to_right,rgb(31_44_54/0.92)_0%,rgb(31_44_54/0.86)_38%,rgb(31_44_54/0.4)_62%,rgb(31_44_54/0.08)_100%)]",
+        )}
+      />
+      <div className="container-site w-full pb-20 pt-48 lg:py-32">
+        <Reveal className={cn("flex max-w-xl flex-col", reverse && "lg:ml-auto")}>
           <Eyebrow number={number} rule>
             {eyebrow}
           </Eyebrow>
-          <Headline as={headingLevel} emphasis={emphasis} className="mt-6">
+          <Headline as={headingLevel} size={headlineSize} emphasis={emphasis} className="mt-6">
             {title}
           </Headline>
-          <div className="mt-7 flex flex-col gap-4 text-body text-pretty text-fg-muted">{children}</div>
+          <div className="mt-7 flex flex-col gap-4 text-body text-pretty text-fg/85">{children}</div>
           {cta && (
             <div className="mt-9">
               <Button variant="outline" href={cta.href}>
