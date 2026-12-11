@@ -70,52 +70,42 @@ export default function Home() {
           src: "/images/tennis-courts-dusk-walkway.jpg",
           alt: "Stone Creek's lit tennis courts at dusk, with a walkway leading to the clubhouse",
         }}
-        videoId={site.virtualTourVideoId}
-        videoTitle="Stone Creek Club & Spa virtual tour (background)"
+        videoSrc="/videos/site-home-header-loop.mp4"
         cta={{ label: "Schedule a Visit", href: VISIT_HREF }}
         secondary={{ label: "Watch the film", href: "#film" }}
         scrollTo="#welcome"
       />
 
       {/* 00 — Intro */}
-      <section id="welcome" className="tone-stone section-y scroll-mt-20">
-        <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <Reveal className="zoom-img relative aspect-[4/5] overflow-hidden lg:col-span-5">
-            <Image
-              src="/images/pool-deck-wetland-pond.jpg"
-              alt="The pool deck and its blue umbrellas seen across a wetland pond"
-              fill
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="object-cover"
-            />
-          </Reveal>
-          <Reveal delay={120} className="flex flex-col justify-center lg:col-span-7 lg:pl-8">
-            <Eyebrow number="00">{site.positioning}</Eyebrow>
-            <p className="mt-8 max-w-[30ch] font-display text-[1.75rem] font-light leading-[1.3] text-fg sm:text-[2.25rem] lg:text-[2.625rem]">
-              From the moment you turn onto the property, you’ll know you’ve arrived{" "}
-              <em className="headline-em">someplace special.</em>
-            </p>
-            <div className="mt-10 grid gap-6 text-body text-fg-muted md:grid-cols-2 md:gap-10">
-              <p>
-                Stone Creek Club &amp; Spa is the Northshore Sports Resort, providing members with a relaxing &amp;
-                inviting destination for their fitness, social and lifestyle needs.
-              </p>
-              <p>
-                Stone Creek is surrounded by lush green space bordering on natural wetlands, designed to bring you closer
-                to nature in the practice of mind and body fitness.
-              </p>
-            </div>
-            <div className="mt-10">
-              <Button variant="text" href="/about">
-                Our Story
-              </Button>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <ImageTextSection
+        id="welcome"
+        number="00"
+        headlineSize="card"
+        eyebrow={site.positioning}
+        title="From the moment you turn onto the property, you’ll know you’ve arrived"
+        emphasis="someplace special."
+        image={{
+          src: "/images/pool-deck-wetland-pond.jpg",
+          alt: "The pool deck and its blue umbrellas seen across a wetland pond",
+        }}
+      >
+        <p>
+          Stone Creek Club &amp; Spa is the Northshore Sports Resort, providing members with a relaxing &amp; inviting
+          destination for their fitness, social and lifestyle needs.
+        </p>
+        <p>
+          Stone Creek is surrounded by lush green space bordering on natural wetlands, designed to bring you closer to
+          nature in the practice of mind and body fitness.
+        </p>
+        <p className="pt-3">
+          <Button variant="text" href="/about">
+            Our Story
+          </Button>
+        </p>
+      </ImageTextSection>
 
       {/* Stat band */}
-      <StatBand stats={stats} />
+      <StatBand stats={stats} tone="stone" />
 
       {/* Four-photo strip */}
       <section aria-label="Around the club" className="tone-slate-2">
@@ -149,18 +139,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Photo band */}
-      <PhotoBand
-        image={{ src: "/images/resort-pool-splash-zone.jpg", alt: "The resort pool's zero-entry splash zone under blue umbrellas and tall pines" }}
-        eyebrow="Fitness and Beyond"
-        title="Fun and fitness for"
-        emphasis="the whole family."
-        cta={{ label: "Explore Family Offerings", href: "/kids" }}
-      >
-        From engaging youth programs to complimentary childcare, Stone Creek Club and Spa offers something for everyone to
-        enjoy — two saltwater pools included.
-      </PhotoBand>
-
       {/* 02 — Tennis */}
       <ImageTextSection
         number="02"
@@ -180,6 +158,16 @@ export default function Home() {
         </p>
         <p>Every court is brilliantly lit with 12,000 watts per court.</p>
       </ImageTextSection>
+
+      {/* Amenity rail */}
+      <section className="tone-stone section-y">
+        <div className="container-site">
+          <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <SectionHeading eyebrow="Amenities" title="A resort," emphasis="every day." />
+          </div>
+          <CardRail cards={amenities} label="Amenities" />
+        </div>
+      </section>
 
       {/* 03 — The Spa */}
       <ImageTextSection
@@ -205,16 +193,6 @@ export default function Home() {
         </p>
       </ImageTextSection>
 
-      {/* Amenity rail */}
-      <section className="tone-stone section-y">
-        <div className="container-site">
-          <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <SectionHeading eyebrow="Amenities" title="A resort," emphasis="every day." />
-          </div>
-          <CardRail cards={amenities} label="Amenities" />
-        </div>
-      </section>
-
       {/* 04 — Membership */}
       <section className="tone-sand section-y" aria-labelledby="membership-title">
         <div className="container-site flex flex-col gap-14">
@@ -237,6 +215,18 @@ export default function Home() {
           <MembershipRates memberships={memberships} />
         </div>
       </section>
+
+      {/* Photo band */}
+      <PhotoBand
+        image={{ src: "/images/resort-pool-splash-zone.jpg", alt: "The resort pool's zero-entry splash zone under blue umbrellas and tall pines" }}
+        eyebrow="Fitness and Beyond"
+        title="Fun and fitness for"
+        emphasis="the whole family."
+        cta={{ label: "Explore Family Offerings", href: "/kids" }}
+      >
+        From engaging youth programs to complimentary childcare, Stone Creek Club and Spa offers something for everyone to
+        enjoy — two saltwater pools included.
+      </PhotoBand>
 
       {/* Film */}
       <section id="film" className="tone-slate section-y scroll-mt-20">

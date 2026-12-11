@@ -232,7 +232,7 @@ export default function SpaPage() {
       </section>
 
       {/* Film */}
-      <section className="tone-slate section-y" aria-label="The Spa at Stone Creek film">
+      <section className="tone-sand section-y" aria-label="The Spa at Stone Creek film">
         <div className="container-site">
           <Reveal>
             <FilmBlock
