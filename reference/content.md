@@ -216,14 +216,49 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 - **Heated Yoga Program (infrared):** hot classes 95–105°, warm classes 83–93° — Warm
   BodyBalance · Warm Body Bells & Bands (80–84°) · Warm Flow Yoga · Gentle Yoga · Hot Flow
   Yoga · Hot Pilates Sculpt · Warm & Hot Total Body Fusion. Bring a mat.
-- **SHIFT studio (new):** dual-purpose cycling + small group training studio; closed for
-  construction from Mon Oct 26, target reopening week of Nov 2 (2026). Enhanced audio,
-  updated lighting, refreshed layout. Bikes reserved via Stages Studio+ app (opens 1 hour
-  before class).
-- **Class schedule:** "Fall 2026 Group Fitness Schedule," effective August 3, 2026
-  (`pdfs/class-schedule-fall-2026.pdf`). Grid layout — studios referenced: Studio I,
-  Studio II, Studio III, Pool, Basketball Court. Site build still uses a labeled sample
-  JSON.
+- **Class schedule:** "Group Fitness Schedule, Fall 2026, Effective November 2, 2026"
+  (image `Nov 2026 GF Schedule Front.png` on /group-fitness, transcribed 2026-12-11).
+  79 classes. Every entry is transcribed in `src/data/schedule.json` (day, time, room,
+  class, length where printed, instructor, NEW flags). Rooms as printed: Studio I,
+  Studio II, Studio III, Pool, Basketball Court. Supersedes the Aug 3 PDF.
+  Schedule "Fitness Reminders": Warm classes 83–93°, hot 95–105° · Yoga mats are not
+  provided: bring a mat to all Studio III classes · Do not enter class after the warm-up
+  has begun · No cell phone use in class; step out of the studio to text or call.
+- **Class descriptions:** verbatim from the "Group Fitness Class Descriptions" block on
+  /group-fitness (26 classes + 7 heated-yoga classes + Pilates Reformer). Stored in
+  `src/content/groupFitness.ts`. Schedule names that print differently from their
+  description: Stages Cycling+ → Stages Cycling; Warm Gentle Yoga → Gentle Yoga;
+  Warm/Hot Total Body Fusion → Warm & Hot Total Body Fusion; Warm Bells & Bands → Warm Body
+  Bells & Bands. Only typo fixed: "(formally Bodyflow)" → "(Formerly Bodyflow)".
+
+### SHIFT Studio (/group-fitness FAQ + blog "New SHIFT Studio", Oct 16, 2026, Elise Stolzle)
+- "SHIFT — Cycle + Strength Studio." Stone Creek's cycling studio is evolving into SHIFT
+  Studio, a dynamic, multipurpose space that combines the rides you love with energizing
+  small-group training experiences.
+- **SHIFT Cycling (Stages Cycling) — complimentary.** Reserve via the Stages Studio+ app
+  (connect to Stone Creek Club & Spa); bike booking opens 1 hour before class. Standby:
+  arrive at class time. Studio opens 10 min before class and closes immediately after.
+  Additional Stages bikes on the cardio floor.
+- **SHIFT Strength — $30 per class.** "Small Group Energy. Results-Driven Coaching." Coaches
+  are nationally accredited personal trainers; scalable for all levels; no experience
+  required; primarily full-body strength. 45 minutes. Book up to 15 days ahead in the
+  Stone Creek Member App (Schedule → choose class → follow prompts). Registration closes
+  2 hours prior; 6:15 AM classes close 8:15 PM the night before. 24-hour cancellation
+  (charged the class rate). Minimum 2 participants or the class is canceled (coach emails;
+  no charge). Bring layers (studio kept cool), water. Membership options coming Jan 2027.
+- **SHIFT schedule** (image `SHIFT SChedule (5).png`, effective November 9, 2026, all
+  classes 45 min): Mon 5:15 AM Cycling (Rotation), 6:15 AM Strength (Orquavian), 8:30 AM
+  Cycling (Berly), 12:00 PM Cycling (Anne), 1:30 PM Strength (Cat), 6:00 PM Strength
+  (Robyn) · Tue 9:30 AM Strength (Nicole + Mindy), 10:30 AM Strength (Cat) · Wed 5:15 AM
+  Cycling (Judith), 6:15 AM Strength (Orquavian), 8:00 AM Strength (Robyn), 9:30 AM Cycling
+  (Becca), 12:00 PM Strength (Jonathan), 1:30 PM Strength (Cat), 6:00 PM Strength (Robyn) ·
+  Thu 8:30 AM Cycling (Kara), 9:30 AM Strength (Elise + Mindy), 10:30 AM Strength (Cat) ·
+  Fri 8:00 AM Strength (Robyn), 12:00 PM Cycling (Nicole) · Sat 9:00 AM Cycling (Rotation) ·
+  Sun 9:30 AM Cycling (Berly).
+- "SHIFT Studio is reserved for scheduled classes and Stone Creek Professional Lifestyle
+  Trainers. The Studio remains locked outside of class times. For independent cycling,
+  please use the Stages bikes on the cardio deck."
+- Contact: Elise — elises@stonecreekclubandspa.com.
 
 ### FITCORE / Pilates (/fitness_pilates + Pilates Brochure PDF)
 - Reformer studio: private sessions or small groups of up to 4. Classically trained
@@ -666,6 +701,7 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
 | pro-shop-retail.jpg | reference/brand | Pro shop apparel and gear |
 | conference-room.jpg | reference/brand | Conference room with long table and window |
 | locker-room-wet-sauna.jpg | still at 1:39 of the membership walkthrough video (below), 1920px | Tiled wet sauna: mosaic benches, warm wall sconces, no people |
+| shift-studio-logo.jpg | /group-fitness · `StoneCreek-ShiftStudio-Vertical-OnDark.jpg` | SHIFT Cycle + Strength Studio logo on navy (club brand mark) |
 | spa-guest-robe-smoothie.jpg | site /spa · `082.jpg` | Guest in a white robe sipping a smoothie beside the whirlpool |
 
 **Video loops** (`public/videos/`, from the live site's Mux-hosted page-header videos, 1200×674, silent loops):
