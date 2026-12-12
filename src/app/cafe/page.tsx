@@ -28,6 +28,9 @@ export const metadata: Metadata = pageMeta({
 const cafeHours = hours.filter((s) => s.id === "cafe");
 const linkClass = "text-em underline underline-offset-4 hover:text-fg";
 
+/** "Smalls & Shareables" → "smalls-shareables": a valid id for aria-labelledby. */
+const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
 export default function CafePage() {
   return (
     <>
@@ -94,7 +97,7 @@ export default function CafePage() {
       </section>
 
       {/* Menu */}
-      <section id="menu" className="tone-stone section-y scroll-mt-20" aria-labelledby="menu-title">
+      <section id="menu" className="tone-stone section-y" aria-labelledby="menu-title">
         <div className="container-site flex flex-col gap-16">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading number="03" eyebrow="Menu Highlights" id="menu-title"
@@ -106,9 +109,9 @@ export default function CafePage() {
           </div>
           <div className="columns-1 gap-16 md:columns-2 xl:columns-3">
             {menuHighlights.map((section) => (
-              <section key={section.title} className="mb-14 break-inside-avoid" aria-labelledby={`menu-${section.title}`}>
+              <section key={section.title} className="mb-14 break-inside-avoid" aria-labelledby={`menu-${slug(section.title)}`}>
                 <div className="flex flex-col gap-2 border-b border-fg pb-4">
-                  <h3 id={`menu-${section.title}`} className="font-display text-h3 font-medium">
+                  <h3 id={`menu-${slug(section.title)}`} className="font-display text-h3 font-medium">
                     {section.title}
                   </h3>
                   {section.note && <p className="text-small text-fg-muted">{section.note}</p>}
@@ -171,7 +174,7 @@ export default function CafePage() {
       </ImageTextSection>
 
       {/* Catering */}
-      <section id="catering" className="tone-slate section-y scroll-mt-20" aria-labelledby="catering-title">
+      <section id="catering" className="tone-slate section-y" aria-labelledby="catering-title">
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-8 lg:col-span-5">
             <SectionHeading number="05"

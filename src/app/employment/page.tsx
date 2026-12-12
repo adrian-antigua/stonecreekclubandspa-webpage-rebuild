@@ -46,7 +46,7 @@ export default function EmploymentPage() {
       />
 
       {/* Opportunities */}
-      <section id="positions" className="tone-stone section-y scroll-mt-20" aria-labelledby="positions-title">
+      <section id="positions" className="tone-stone section-y" aria-labelledby="positions-title">
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
           <Reveal className="flex flex-col gap-8 lg:col-span-5">
             <SectionHeading number="01" eyebrow="Opportunities" id="positions-title" title="Now" emphasis="Hiring." />
@@ -103,7 +103,7 @@ export default function EmploymentPage() {
                   <span className="font-display text-h3 text-fg">Schedule your meet and greet</span>
                   <span className="text-body text-fg-muted">
                     Once you submit your application, email {meetAndGreet.name} at{" "}
-                    <a href={`mailto:${meetAndGreet.email}`} className={linkClass}>
+                    <a href={`mailto:${meetAndGreet.email}`} className={`${linkClass} [overflow-wrap:anywhere]`}>
                       {meetAndGreet.email}
                     </a>{" "}
                     to schedule your meet and greet.
@@ -164,7 +164,7 @@ export default function EmploymentPage() {
       </section>
 
       {/* Application */}
-      <section id="apply" className="tone-stone section-y scroll-mt-20" aria-labelledby="apply-title">
+      <section id="apply" className="tone-stone section-y" aria-labelledby="apply-title">
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
           <Reveal className="flex flex-col gap-8 lg:col-span-4">
             <SectionHeading number="03" eyebrow="Apply" id="apply-title" title="Employment" emphasis="Application." />

@@ -134,7 +134,7 @@ export default function FitnessPage() {
       </section>
 
       {/* Group fitness */}
-      <section id="group-fitness" className="tone-sand section-y scroll-mt-20" aria-labelledby="gf-title">
+      <section id="group-fitness" className="tone-sand section-y" aria-labelledby="gf-title">
         <div className="container-site flex flex-col gap-16">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <SectionHeading number="02"
@@ -190,7 +190,7 @@ export default function FitnessPage() {
             </p>
           </aside>
 
-          <div id="schedule" className="flex scroll-mt-28 flex-col gap-8">
+          <div id="schedule" className="flex scroll-mt-8 flex-col gap-8">
             <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <h3 className="font-display text-h2 font-light">Class Schedule</h3>
               <p className="max-w-md text-small text-fg-muted">
@@ -278,7 +278,7 @@ export default function FitnessPage() {
       </ImageTextSection>
 
       {/* Personal training */}
-      <section id="training" className="tone-slate section-y scroll-mt-20" aria-labelledby="pt-title">
+      <section id="training" className="tone-slate section-y" aria-labelledby="pt-title">
         <div className="container-site flex flex-col gap-16">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="flex flex-col gap-8 lg:col-span-6">

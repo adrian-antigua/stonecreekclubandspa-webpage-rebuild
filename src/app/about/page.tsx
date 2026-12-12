@@ -121,7 +121,7 @@ export default function AboutPage() {
       </section>
 
       {/* Awards */}
-      <section id="awards" className="tone-sand section-y scroll-mt-20" aria-labelledby="awards-title">
+      <section id="awards" className="tone-sand section-y" aria-labelledby="awards-title">
         <div className="container-site flex flex-col gap-12">
           <SectionHeading number="03" eyebrow="Recognition" id="awards-title"
               title="Voted the Northshore’s"
@@ -145,7 +145,7 @@ export default function AboutPage() {
       </section>
 
       {/* Community */}
-      <section id="community" className="tone-stone section-y scroll-mt-20" aria-labelledby="community-title">
+      <section id="community" className="tone-stone section-y" aria-labelledby="community-title">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-6 lg:col-span-4">
             <Eyebrow number="04">Community</Eyebrow>
@@ -192,7 +192,7 @@ export default function AboutPage() {
       </ImageTextSection>
 
       {/* Hours */}
-      <section id="hours" className="tone-stone section-y scroll-mt-20" aria-labelledby="hours-title">
+      <section id="hours" className="tone-stone section-y" aria-labelledby="hours-title">
         <div className="container-site flex flex-col gap-14">
           <SectionHeading number="06" eyebrow="Club Hours" id="hours-title"
               title="When We’re"

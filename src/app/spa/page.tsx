@@ -135,7 +135,7 @@ export default function SpaPage() {
       </section>
 
       {/* Menu */}
-      <section id="menu" className="tone-stone section-y scroll-mt-20" aria-labelledby="menu-title">
+      <section id="menu" className="tone-stone section-y" aria-labelledby="menu-title">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-8 lg:col-span-4">
             <div className="flex flex-col gap-6 lg:sticky lg:top-32">
@@ -165,7 +165,7 @@ export default function SpaPage() {
 
           <div className="flex flex-col gap-16 lg:col-span-8">
             {spaMenu.map((cat) => (
-              <section key={cat.id} id={cat.id} className="scroll-mt-28" aria-labelledby={`${cat.id}-title`}>
+              <section key={cat.id} id={cat.id} className="scroll-mt-8" aria-labelledby={`${cat.id}-title`}>
                 <div className="flex flex-col gap-3 border-b border-fg pb-5">
                   <h3 id={`${cat.id}-title`} className="font-display text-h2 font-light">
                     {cat.title}
@@ -207,7 +207,7 @@ export default function SpaPage() {
       </section>
 
       {/* Amenities */}
-      <section id="amenities" className="tone-sand section-y scroll-mt-20" aria-labelledby="amenities-title">
+      <section id="amenities" className="tone-sand section-y" aria-labelledby="amenities-title">
         <div className="container-site flex flex-col gap-14">
           <div className="flex flex-col gap-6">
             <Eyebrow number="04">Spa Amenities</Eyebrow>
@@ -309,7 +309,7 @@ export default function SpaPage() {
       </ImageTextSection>
 
       {/* Book */}
-      <section id="book" className="tone-sand section-y scroll-mt-20" aria-labelledby="book-title">
+      <section id="book" className="tone-sand section-y" aria-labelledby="book-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="flex flex-col gap-8 lg:col-span-4">
             <div className="flex flex-col gap-6">

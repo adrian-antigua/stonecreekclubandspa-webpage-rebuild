@@ -160,7 +160,7 @@ export default function Home() {
       </ImageTextSection>
 
       {/* Amenity rail */}
-      <section id="amenities" className="tone-stone section-y scroll-mt-20">
+      <section id="amenities" className="tone-stone section-y">
         <div className="container-site">
           <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading eyebrow="Amenities" title="A resort," emphasis="every day." />
@@ -229,7 +229,7 @@ export default function Home() {
       </PhotoBand>
 
       {/* Film */}
-      <section id="film" className="tone-slate section-y scroll-mt-20">
+      <section id="film" className="tone-slate section-y">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.5fr] lg:items-center lg:gap-16">
           <Reveal className="flex flex-col gap-8">
             <SectionHeading eyebrow="Virtual Tour" title="Take a" emphasis="virtual tour." />

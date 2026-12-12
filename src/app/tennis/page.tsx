@@ -218,7 +218,7 @@ export default function TennisPage() {
       </section>
 
       {/* Events */}
-      <section id="events" className="tone-stone section-y scroll-mt-20" aria-labelledby="events-title">
+      <section id="events" className="tone-stone section-y" aria-labelledby="events-title">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-6 lg:col-span-4">
             <Eyebrow number="06">Calendar</Eyebrow>
@@ -260,7 +260,7 @@ export default function TennisPage() {
       </section>
 
       {/* Reserve */}
-      <section id="reserve" className="tone-sand section-y scroll-mt-20" aria-labelledby="reserve-title">
+      <section id="reserve" className="tone-sand section-y" aria-labelledby="reserve-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="flex flex-col gap-6 lg:col-span-4">
             <Eyebrow number="07">Reserve a Court</Eyebrow>

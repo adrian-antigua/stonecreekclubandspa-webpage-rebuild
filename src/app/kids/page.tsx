@@ -225,7 +225,7 @@ export default function KidsPage() {
       </section>
 
       {/* Parent's Night Out */}
-      <section id="parents-night-out" className="tone-slate section-y scroll-mt-20" aria-labelledby="pno-title">
+      <section id="parents-night-out" className="tone-slate section-y" aria-labelledby="pno-title">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-6 lg:col-span-5">
             <SectionHeading number="04"
@@ -272,7 +272,7 @@ export default function KidsPage() {
       </section>
 
       {/* Birthday parties */}
-      <section id="birthday-parties" className="tone-stone section-y scroll-mt-20" aria-labelledby="birthday-title">
+      <section id="birthday-parties" className="tone-stone section-y" aria-labelledby="birthday-title">
         <div className="container-site flex flex-col gap-14">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <SectionHeading number="05"
@@ -331,7 +331,7 @@ export default function KidsPage() {
       </section>
 
       {/* Youth access */}
-      <section id="youth-fitness" className="tone-sand section-y scroll-mt-20" aria-labelledby="youth-title">
+      <section id="youth-fitness" className="tone-sand section-y" aria-labelledby="youth-title">
         <div className="container-site flex flex-col gap-14">
           <SectionHeading number="06" eyebrow="Youth Fitness" id="youth-title"
               title="Youth Access"

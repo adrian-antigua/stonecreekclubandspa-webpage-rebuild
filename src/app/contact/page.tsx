@@ -133,7 +133,7 @@ export default function ContactPage() {
       {/* Forms */}
       <section className="tone-stone section-y" aria-label="Contact forms">
         <div className="container-site grid gap-20 lg:grid-cols-2 lg:gap-16">
-          <div id="message" className="flex scroll-mt-28 flex-col gap-10">
+          <div id="message" className="flex scroll-mt-8 flex-col gap-10">
             <div className="flex flex-col gap-6">
               <Eyebrow>Send a Message</Eyebrow>
               <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
@@ -142,7 +142,7 @@ export default function ContactPage() {
             </div>
             <DemoForm title="General inquiry" fields={contactFields} submitLabel="Send Message" />
           </div>
-          <div id="visit" className="flex scroll-mt-28 flex-col gap-10 lg:border-l lg:border-line lg:pl-16">
+          <div id="visit" className="flex scroll-mt-8 flex-col gap-10 lg:border-l lg:border-line lg:pl-16">
             <div className="flex flex-col gap-6">
               <Eyebrow>Schedule a Visit</Eyebrow>
               <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">

@@ -119,7 +119,7 @@ export default function MembershipPage() {
       </section>
 
       {/* Rates */}
-      <section id="rates" className="tone-sand section-y scroll-mt-20" aria-labelledby="rates-title">
+      <section id="rates" className="tone-sand section-y" aria-labelledby="rates-title">
         <div className="container-site flex flex-col gap-14">
           <div className="flex flex-col gap-6">
             <Eyebrow number="02">Membership Types &amp; Rates</Eyebrow>
@@ -156,7 +156,7 @@ export default function MembershipPage() {
       </section>
 
       {/* New Member Benefits */}
-      <section id="benefits" className="tone-slate section-y scroll-mt-20" aria-labelledby="benefits-title">
+      <section id="benefits" className="tone-slate section-y" aria-labelledby="benefits-title">
         <div className="container-site flex flex-col gap-14">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading number="03"
@@ -191,7 +191,7 @@ export default function MembershipPage() {
       </section>
 
       {/* Policies */}
-      <section id="policies" className="tone-stone section-y scroll-mt-20" aria-labelledby="policies-title">
+      <section id="policies" className="tone-stone section-y" aria-labelledby="policies-title">
         <div className="container-site flex flex-col gap-12">
           <div className="flex flex-col gap-6">
             <Eyebrow number="04">From the Member Guide</Eyebrow>
@@ -222,7 +222,7 @@ export default function MembershipPage() {
       </section>
 
       {/* Team */}
-      <section id="team" className="tone-sand section-y scroll-mt-20" aria-labelledby="team-title">
+      <section id="team" className="tone-sand section-y" aria-labelledby="team-title">
         <div className="container-site flex flex-col gap-12">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div className="flex flex-col gap-6">
@@ -264,7 +264,7 @@ export default function MembershipPage() {
       </section>
 
       {/* Visit */}
-      <section id="visit" className="tone-stone section-y scroll-mt-20" aria-labelledby="visit-title">
+      <section id="visit" className="tone-stone section-y" aria-labelledby="visit-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="flex flex-col gap-6 lg:col-span-4">
             <Eyebrow number="06">Schedule a Visit</Eyebrow>
