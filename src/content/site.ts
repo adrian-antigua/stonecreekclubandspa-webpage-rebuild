@@ -293,6 +293,7 @@ export const menuGroups: MenuGroup[] = [
       { label: "The Café", href: "/cafe" },
       { label: "Our Story", href: "/about" },
       { label: "Hours", href: "/about#hours" },
+      { label: "Employment", href: "/employment" },
       { label: "Contact", href: "/contact" },
     ],
   },

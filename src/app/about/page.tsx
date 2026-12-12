@@ -223,9 +223,9 @@ export default function AboutPage() {
               </a>
             </p>
             <p className="border-t border-line pt-6 text-small text-fg-muted">
-              {employment.copy} Contact {employment.contact.name} at{" "}
-              <a href={`mailto:${employment.contact.email}`} className={linkClass}>
-                {employment.contact.email}
+              {employment.copy}{" "}
+              <a href="/employment" className={linkClass}>
+                See open positions and apply
               </a>
               .
             </p>

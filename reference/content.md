@@ -599,9 +599,30 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 - Pickled Pink Pickleball Tournament — Thu Oct 22, 6 PM, $30/player
 - Les Mills Launch Week — Oct 27–29 (BODYCOMBAT, BODYPUMP, BODYBALANCE)
 
-### Employment (/employment)
+### Employment (/employment, read 2026-12-11)
 - "Stone Creek Club & Spa is committed to hiring hardworking, service-oriented individuals
-  who are interested in joining our team." Contact Ava, AvaS@stonecreekclubandspa.com.
+  who are interested in joining our team. Please complete the application below. Once the
+  online application is submitted, applicants can schedule the introductory meeting."
+- "We encourage applications at any time and are always eager to welcome hard-working,
+  optimistic, and passionate individuals to our team."
+- **Entry-Level Positions:** Line Cooks (must be available nights and weekends) · Women's
+  and Men's Locker Room Attendant · Childcare Supervisor (must be available nights and
+  weekends).
+- **Other Positions:** Marketing & Events Manager · Maintenance Technicians · Full Time
+  Member Representative · Group Fitness Instructors with certifications in: Freestyle
+  Bootcamp or Cardio, Cycling (early AM & daytime availability), Barre, and HIIT ·
+  Certified Personal Trainers with certifications in: NASM, ACE, or ACSM.
+- "Once you submit your application, email Ava at AvaS@stonecreekclubandspa.com to
+  schedule your meet and greet."
+- **Awards on page:** Top Workplaces 2020 (The Times-Picayune / The New Orleans Advocate /
+  NOLA.com) and Top Workplaces 2026 (The Times-Picayune / NOLA.com) badge graphics.
+- **Employment Application** (HubSpot form `ca294383-…`): field labels and options are
+  transcribed in `src/content/employment.ts` (demo form only; file uploads are never sent).
+- **EEO:** "Stone Creek provides equal employment opportunities for all individuals. All
+  employment decisions at Stone Creek will be based on merit, qualifications, and
+  abilities. Stone Creek does not discriminate in employment opportunities or practices on
+  the basis of race, color, religion, sex, national origin, age, disability, or any other
+  characteristic protected by law."
 
 ## Testimonials (verbatim)
 > "I can't say enough about how much I love this health club. I can't call it a gym,
@@ -701,6 +722,9 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
 | pro-shop-retail.jpg | reference/brand | Pro shop apparel and gear |
 | conference-room.jpg | reference/brand | Conference room with long table and window |
 | locker-room-wet-sauna.jpg | still at 1:39 of the membership walkthrough video (below), 1920px | Tiled wet sauna: mosaic benches, warm wall sconces, no people |
+| aerial-clubhouse-courts-dusk.jpg | site /employment · `court header.png` (header image) | Aerial of clubhouse, pools and tennis/pickleball courts at dusk |
+| award-top-workplaces-2020.png | site /employment · `Graphic-11042020-Top-Workplaces.png` | Top Workplaces 2020 badge (Times-Picayune / New Orleans Advocate / NOLA.com) |
+| award-top-workplaces-2026.png | site /employment · `The Times-Picayune Horizontal.png` | Top Workplaces 2026 badge (Times-Picayune / NOLA.com) |
 | shift-studio-logo.jpg | /group-fitness · `StoneCreek-ShiftStudio-Vertical-OnDark.jpg` | SHIFT Cycle + Strength Studio logo on navy (club brand mark) |
 | spa-guest-robe-smoothie.jpg | site /spa · `082.jpg` | Guest in a white robe sipping a smoothie beside the whirlpool |
 
