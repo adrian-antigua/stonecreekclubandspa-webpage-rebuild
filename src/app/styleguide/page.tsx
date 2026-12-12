@@ -355,7 +355,7 @@ export default function StyleguidePage() {
             <span className="eyebrow text-sky-700">09</span>PullQuote — light & dark
           </h2>
         </div>
-        <PullQuote quote={testimonials.carla.quote} attribution={testimonials.carla.attribution} />
+        <PullQuote quote={testimonials.carla.quote} attribution={testimonials.carla.attribution} image={{ src: "/images/tennis-doubles-handshake.jpg", alt: "Doubles players shaking hands at the net after a match" }} />
         <PullQuote tone="slate" quote={testimonials.spaReviews[0].quote} attribution={testimonials.spaReviews[0].attribution} />
       </div>
 

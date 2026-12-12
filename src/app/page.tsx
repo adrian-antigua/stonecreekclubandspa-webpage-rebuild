@@ -252,7 +252,11 @@ export default function Home() {
       </section>
 
       {/* Pull quote */}
-      <PullQuote quote={testimonials.carla.quote} attribution={testimonials.carla.attribution} />
+      <PullQuote
+        quote={testimonials.carla.quote}
+        attribution={testimonials.carla.attribution}
+        image={{ src: "/images/tennis-doubles-handshake.jpg", alt: "Doubles players shaking hands at the net after a match" }}
+      />
 
       {/* Location */}
       <section className="tone-sand section-y" aria-labelledby="visit-title">

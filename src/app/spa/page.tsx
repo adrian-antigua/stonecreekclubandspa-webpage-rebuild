@@ -5,7 +5,6 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
 import { ImageTextSection } from "@/components/ui/ImageTextSection";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { FilmBlock } from "@/components/ui/FilmBlock";
 import { Reveal } from "@/components/ui/Reveal";
 import { hours, site } from "@/content/site";
@@ -214,13 +213,9 @@ export default function SpaPage() {
           <ul className="grid gap-12 md:grid-cols-3 md:gap-8">
             {spaAmenities.map((a, i) => (
               <Reveal as="li" key={a.name} delay={i * 100} className="flex flex-col gap-5">
-                {a.image ? (
-                  <div className="relative aspect-[4/5] overflow-hidden bg-surface">
-                    <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 768px) 30vw, 100vw" className="object-cover" />
-                  </div>
-                ) : (
-                  <Placeholder label={a.name} description={a.placeholder} />
-                )}
+                <div className="relative aspect-[4/5] overflow-hidden bg-surface">
+                  <Image src={a.image.src} alt={a.image.alt} fill sizes="(min-width: 768px) 30vw, 100vw" className="object-cover" />
+                </div>
                 <div className="flex flex-col gap-1">
                   <h3 className="font-display text-h3 font-medium">{a.name}</h3>
                   <p className="text-body text-fg-muted">{a.detail}</p>
@@ -257,6 +252,9 @@ export default function SpaPage() {
             {spaReviews.map((r, i) => (
               <Reveal as="li" key={r.attribution} delay={i * 120}>
                 <figure className="flex h-full flex-col gap-6 border-t border-line pt-8">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-surface">
+                    <Image src={r.image.src} alt={r.image.alt} fill sizes="(min-width: 1024px) 30vw, 100vw" className="zoom-img object-cover" />
+                  </div>
                   <span aria-hidden className="font-display text-[4rem] leading-none text-em">
                     “
                   </span>
