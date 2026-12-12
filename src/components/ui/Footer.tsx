@@ -8,6 +8,13 @@ import { HoursTable } from "./HoursTable";
 // Static on purpose: Cache Components disallows `new Date()` in a prerendered shell.
 const COPYRIGHT_YEAR = 2026;
 
+const legalLinks = [
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
+  { href: "/cookies", label: "Cookies" },
+  { href: "/accessibility", label: "Accessibility" },
+];
+
 export function Footer() {
   return (
     <>
@@ -77,6 +84,15 @@ export function Footer() {
             <p>
               © {COPYRIGHT_YEAR} {site.name}. All rights reserved.
             </p>
+            <ul aria-label="Legal" className="flex flex-wrap gap-x-6 gap-y-2">
+              {legalLinks.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="underline-offset-4 hover:text-fg hover:underline">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
             <p>Demo — proof-of-concept redesign. Not the official website.</p>
           </div>
         </div>

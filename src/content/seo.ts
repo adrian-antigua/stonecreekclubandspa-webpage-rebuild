@@ -175,6 +175,10 @@ export const sitemapPages: { path: string; priority: number }[] = [
   { path: "/about", priority: 0.6 },
   { path: "/contact", priority: 0.7 },
   { path: "/employment", priority: 0.4 },
+  { path: "/accessibility", priority: 0.3 },
+  { path: "/privacy", priority: 0.2 },
+  { path: "/terms", priority: 0.2 },
+  { path: "/cookies", priority: 0.2 },
 ];
 
 type PageMetaInput = {
