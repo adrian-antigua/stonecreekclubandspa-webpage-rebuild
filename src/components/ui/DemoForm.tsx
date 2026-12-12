@@ -12,7 +12,12 @@ type BaseField = { name: string; label: string; required?: boolean; half?: boole
 export type FormField =
   | (BaseField & { type: "text" | "email" | "tel"; autoComplete?: string })
   | (BaseField & { type: "textarea"; rows?: number })
-  | (BaseField & { type: "select"; options: string[] });
+  | (BaseField & { type: "select"; options: string[] })
+  /** Several boxes sharing one name; "required" means at least one checked. */
+  | (BaseField & { type: "checkboxes"; options: string[] })
+  /** A single agreement box; the label is the statement being agreed to. */
+  | (BaseField & { type: "consent" })
+  | (BaseField & { type: "file"; accept?: string });
 
 type DemoFormProps = {
   fields: FormField[];
@@ -36,6 +41,12 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
     const form = e.currentTarget;
     const nextErrors: Record<string, string> = {};
     for (const field of fields) {
+      if (field.type === "checkboxes" || field.type === "consent") {
+        const boxes = form.querySelectorAll<HTMLInputElement>(`input[name="${field.name}"]`);
+        if (field.required && ![...boxes].some((b) => b.checked))
+          nextErrors[field.name] = field.type === "consent" ? "Please check this box to continue." : "Choose at least one.";
+        continue;
+      }
       const el = form.elements.namedItem(field.name) as HTMLInputElement | null;
       if (!el) continue;
       if (field.required && !el.value.trim()) nextErrors[field.name] = `${field.label} is required.`;
@@ -50,7 +61,10 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
 
     setSubmitting(true);
     try {
-      await fetch("/api/demo", { method: "POST", body: new FormData(form) });
+      const data = new FormData(form);
+      // Demo only: never upload attached files, even to the local stub.
+      for (const f of fields) if (f.type === "file") data.delete(f.name);
+      await fetch("/api/demo", { method: "POST", body: data });
     } finally {
       setSubmitting(false);
       showToast(DEMO_MESSAGE);
@@ -70,6 +84,61 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
           "aria-invalid": error ? true : undefined,
           "aria-describedby": error ? errorId : undefined,
         };
+        const errorText = error && (
+          <p id={errorId} className="text-small text-error">
+            {error}
+          </p>
+        );
+        if (field.type === "consent") {
+          return (
+            <div key={field.name} className="flex flex-col gap-2 sm:col-span-2">
+              <label htmlFor={id} className="flex items-start gap-4 text-small text-fg-muted">
+                <input
+                  {...shared}
+                  type="checkbox"
+                  value="Yes"
+                  className="mt-1 size-4 shrink-0 accent-[var(--color-em)]"
+                />
+                <span>
+                  {field.label}
+                  {field.required && (
+                    <span aria-hidden className="text-em">
+                      {" "}*
+                    </span>
+                  )}
+                </span>
+              </label>
+              {errorText}
+            </div>
+          );
+        }
+        if (field.type === "checkboxes") {
+          return (
+            <fieldset
+              key={field.name}
+              aria-describedby={error ? errorId : undefined}
+              className={cn("flex flex-col gap-3", !field.half && "sm:col-span-2")}
+            >
+              <legend className="eyebrow mb-3 text-fg-muted">
+                {field.label}
+                {field.required && (
+                  <span aria-hidden className="text-em">
+                    {" "}*
+                  </span>
+                )}
+              </legend>
+              <div className="flex flex-wrap gap-x-6 gap-y-3">
+                {field.options.map((o) => (
+                  <label key={o} className="flex items-center gap-3 text-body text-fg">
+                    <input type="checkbox" name={field.name} value={o} className="size-4 accent-[var(--color-em)]" />
+                    {o}
+                  </label>
+                ))}
+              </div>
+              {errorText}
+            </fieldset>
+          );
+        }
         return (
           <div key={field.name} className={cn("flex flex-col gap-2", !field.half && "sm:col-span-2")}>
             <label htmlFor={id} className="eyebrow text-fg-muted">
@@ -93,14 +162,17 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
                   </option>
                 ))}
               </select>
+            ) : field.type === "file" ? (
+              <input
+                {...shared}
+                type="file"
+                accept={field.accept}
+                className={cn(inputClass, "file:eyebrow file:mr-4 file:border-0 file:bg-fg file:px-4 file:py-2 file:text-bg")}
+              />
             ) : (
               <input {...shared} type={field.type} autoComplete={field.autoComplete} className={inputClass} />
             )}
-            {error && (
-              <p id={errorId} className="text-small text-error">
-                {error}
-              </p>
-            )}
+            {errorText}
           </div>
         );
       })}
