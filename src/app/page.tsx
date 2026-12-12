@@ -160,7 +160,7 @@ export default function Home() {
       </ImageTextSection>
 
       {/* Amenity rail */}
-      <section className="tone-stone section-y">
+      <section id="amenities" className="tone-stone section-y scroll-mt-20">
         <div className="container-site">
           <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading eyebrow="Amenities" title="A resort," emphasis="every day." />

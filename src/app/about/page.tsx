@@ -117,7 +117,7 @@ export default function AboutPage() {
       </section>
 
       {/* Awards */}
-      <section className="tone-sand section-y" aria-labelledby="awards-title">
+      <section id="awards" className="tone-sand section-y scroll-mt-20" aria-labelledby="awards-title">
         <div className="container-site flex flex-col gap-12">
           <SectionHeading number="03" eyebrow="Recognition" id="awards-title"
               title="Voted the Northshore’s"

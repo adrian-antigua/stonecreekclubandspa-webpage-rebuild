@@ -739,3 +739,8 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
   - `site-kids-header-loop.mp4` — 2:19–2:35, 2.5MB (Pebble Creek entrance and rooms)
   - `site-membership-header-loop.mp4` — 2:35–2:47, 3.0MB (resort pool at dusk, splash zone, lap pool)
   - `site-about-header-loop.mp4` — 2:47–2:55.5, 3.6MB (aerial over the courts and walkways)
+
+## Old URLs (for launch redirects)
+Old site sitemap (read 2026-12-12) lists 41 pages + 2 blog posts. Every one is mapped
+to its rebuild page in `config/legacy-redirects.ts` (permanent 308 redirects). Unchanged
+paths: /fitness, /tennis, /spa, /membership, /employment.

@@ -187,7 +187,7 @@ export default function MembershipPage() {
       </section>
 
       {/* Policies */}
-      <section className="tone-stone section-y" aria-labelledby="policies-title">
+      <section id="policies" className="tone-stone section-y scroll-mt-20" aria-labelledby="policies-title">
         <div className="container-site flex flex-col gap-12">
           <div className="flex flex-col gap-6">
             <Eyebrow number="04">From the Member Guide</Eyebrow>
