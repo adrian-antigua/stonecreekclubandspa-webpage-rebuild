@@ -50,6 +50,7 @@ export default function FitnessPage() {
           alt: "A packed group strength class lifting barbells in a studio with floor-to-ceiling windows",
         }}
         videoSrc="/videos/site-fitness-header-loop.mp4"
+        videoRate={0.85}
         cta={{ label: "See the Schedule", href: "#schedule" }}
       />
 

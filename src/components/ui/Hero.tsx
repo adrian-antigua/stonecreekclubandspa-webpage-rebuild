@@ -20,6 +20,8 @@ type HeroProps = {
   videoTitle?: string;
   /** Self-hosted silent loop (e.g. /videos/site-spa-header-loop.mp4). Used when no videoId is given. */
   videoSrc?: string;
+  /** Playback speed for the videoSrc loop (default 0.6 in HeroLoop). */
+  videoRate?: number;
   cta?: { label: string; href: string };
   /** Secondary text link, e.g. "Watch the film". */
   secondary?: { label: string; href: string };
@@ -42,6 +44,7 @@ export function Hero({
   videoId,
   videoTitle,
   videoSrc,
+  videoRate,
   cta,
   secondary,
   scrollTo,
@@ -60,7 +63,7 @@ export function Hero({
         <HeroVideo id={videoId} title={videoTitle ?? "Background video"} />
       ) : (
         videoSrc && (
-          <HeroLoop src={videoSrc} />
+          <HeroLoop src={videoSrc} playbackRate={videoRate} />
         )
       )}
       <div

@@ -88,6 +88,7 @@ export default function KidsPage() {
       <Hero
         size="page"
         videoSrc="/videos/site-kids-header-loop.mp4"
+        videoRate={0.85}
         eyebrow="Kids & Family"
         title="For the Whole"
         emphasis="Family."

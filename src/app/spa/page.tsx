@@ -47,6 +47,7 @@ export default function SpaPage() {
           alt: "Guests in robes resting on loungers in the spa relaxation lounge",
         }}
         videoSrc="/videos/site-spa-header-loop.mp4"
+        videoRate={0.85}
         cta={{ label: "Book an Appointment", href: "#book" }}
       />
 
