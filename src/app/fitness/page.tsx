@@ -9,6 +9,8 @@ import { PhotoBand } from "@/components/ui/PhotoBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { ScheduleTable } from "@/components/ui/ScheduleTable";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { ShiftStudio } from "@/components/sections/ShiftStudio";
+import { describeClass, scheduleReminders } from "@/content/groupFitness";
 import schedule from "@/data/schedule.json";
 import {
   adultOnlyHours,
@@ -34,6 +36,8 @@ export const metadata: Metadata = {
 
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const CATEGORIES = ["Strength", "Cardio", "Cycling", "Mind Body", "Aquatics"];
+
+const scheduleClasses = schedule.classes.map((c) => ({ ...c, description: describeClass(c.name) }));
 
 const linkClass = "text-em underline underline-offset-4 hover:text-fg";
 
@@ -135,7 +139,7 @@ export default function FitnessPage() {
               id="gf-title"
               title="Unlimited Classes – Unlimited"
               emphasis="Results"
-              intro="75+ complimentary classes each week across four studios — complimentary for members 14 and older."
+              intro="Over 77 complimentary classes each week, designed to energize, challenge, and inspire every fitness level — complimentary for members 14 and older."
             />
             <dl className="grid gap-6 sm:grid-cols-2 lg:col-span-6 lg:pt-10">
               <div className="flex flex-col gap-3 border-t border-fg pt-5">
@@ -175,9 +179,10 @@ export default function FitnessPage() {
           <aside className="flex flex-col gap-3 border-l-2 border-rule bg-surface px-6 py-5 md:flex-row md:items-baseline md:gap-8">
             <p className="eyebrow shrink-0 text-em">New — SHIFT Studio</p>
             <p className="text-body text-fg-muted">
-              A dual-purpose cycling and small group training studio with enhanced audio, updated lighting and a refreshed
-              layout. Closed for construction from Monday, October 26, with a target reopening the week of November 2.
-              Bikes are reserved in the Stages Studio+ app, opening 1 hour before class.
+              The cycling studio is now SHIFT, a cycle + strength studio for Stages Cycling and small-group SHIFT Strength.{" "}
+              <a href="#shift" className={linkClass}>
+                How SHIFT works →
+              </a>
             </p>
           </aside>
 
@@ -185,18 +190,27 @@ export default function FitnessPage() {
             <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
               <h3 className="font-display text-h2 font-light">Class Schedule</h3>
               <p className="max-w-md text-small text-fg-muted">
-                <span className="eyebrow mr-2 bg-fg px-2 py-1 text-bg">Sample data</span>
-                Real class names and studios, illustrative times. The club’s Fall 2026 Group Fitness Schedule took effect
-                August 3, 2026.
+                Fall 2026 Group Fitness Schedule, effective {schedule.effective}. Reserve and check for changes in the Stone
+                Creek Member app.
               </p>
             </div>
-            <ScheduleTable classes={schedule.classes} days={DAYS} categories={CATEGORIES} />
+            <ScheduleTable classes={scheduleClasses} days={DAYS} categories={CATEGORIES} />
+            <div className="flex flex-col gap-3 border-t border-line pt-6">
+              <h4 className="eyebrow text-fg">Fitness reminders</h4>
+              <ul className="grid gap-x-10 gap-y-2 text-small text-fg-muted md:grid-cols-2">
+                {scheduleReminders.map((r) => (
+                  <li key={r}>{r}</li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
+      <ShiftStudio number="03" />
+
       {/* FITCORE / Pilates */}
-      <ImageTextSection number="03"
+      <ImageTextSection number="04"
         id="pilates"
         eyebrow="FITCORE & Pilates"
         title="The Reformer"
@@ -229,7 +243,7 @@ export default function FitnessPage() {
       </ImageTextSection>
 
       {/* FST */}
-      <ImageTextSection number="04"
+      <ImageTextSection number="05"
         id="fst"
         reverse
         tone="sand"
@@ -264,7 +278,7 @@ export default function FitnessPage() {
         <div className="container-site flex flex-col gap-16">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="flex flex-col gap-8 lg:col-span-6">
-              <SectionHeading number="05"
+              <SectionHeading number="06"
                
                 eyebrow="Personal Training"
                 id="pt-title"
@@ -324,7 +338,7 @@ export default function FitnessPage() {
       <section className="tone-stone section-y" aria-labelledby="fitness-contact-title">
         <div className="container-site flex flex-col items-start gap-8 md:flex-row md:items-end md:justify-between">
           <div className="flex flex-col gap-6">
-            <Eyebrow number="06">Get Started</Eyebrow>
+            <Eyebrow number="07">Get Started</Eyebrow>
             <h2 id="fitness-contact-title" className="max-w-2xl font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
               New members receive two one-hour personal training sessions or a FITCORE <em className="headline-em">class.</em>
             </h2>

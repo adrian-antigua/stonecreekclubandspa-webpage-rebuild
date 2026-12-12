@@ -252,6 +252,7 @@ export const menuGroups: MenuGroup[] = [
     links: [
       { label: "Group Fitness", href: "/fitness#group-fitness" },
       { label: "Class Schedule", href: "/fitness#schedule" },
+      { label: "SHIFT Studio", href: "/fitness#shift" },
       { label: "Pilates & FITCORE", href: "/fitness#pilates" },
       { label: "Personal Training", href: "/fitness#training" },
     ],
