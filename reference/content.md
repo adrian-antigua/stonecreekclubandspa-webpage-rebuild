@@ -744,3 +744,26 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
 Old site sitemap (read 2026-12-12) lists 41 pages + 2 blog posts. Every one is mapped
 to its rebuild page in `config/legacy-redirects.ts` (permanent 308 redirects). Unchanged
 paths: /fitness, /tennis, /spa, /membership, /employment.
+
+## Claims edited on the site for substantiation (2026-12-12)
+Wording the club uses on its current site that the rebuild softens until the club can
+provide support (study, vendor documentation). Restore if substantiated.
+- BodyPump™ description: original "…this resistance training class is **guaranteed to give
+  you maximum results in the shortest time**." → site: "…is designed to make the most of
+  your workout time." (Guarantee of results.)
+- Hot Flow Yoga description: original "…increased calorie burn, increased stamina, **and
+  detoxification**." → "detoxification" removed. (Unsupported health claim.)
+- Fascial Stretch Therapy: original "…with **at least 50% better results than traditional
+  stretching**" → removed; "for faster recovery…" → "aimed at faster recovery…".
+  (Quantified comparative claim.)
+Kept as reasonable opinion or attributed: "one of the finest in the state", "Unlimited
+Results" headline, award names (years `[TBD]`), member and Google review quotes.
+
+## Rights and releases (for launch)
+All photos and video come from the club's current site, YouTube channel and walkthrough
+footage. Before launch confirm for each item in the media table: who holds copyright
+(club vs. photographer/agency) `[TBD]` and model releases for identifiable members,
+guests and children (Pebble Creek footage) `[TBD]`. Top Workplaces badges are Energage
+marks: confirm the club's license covers web use for 2020 and 2026 `[TBD]`. Testimonials
+are shown beside club scene photos; the Terms of Use states pictured people are not
+necessarily the person quoted.

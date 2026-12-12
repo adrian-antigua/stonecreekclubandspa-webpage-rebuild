@@ -33,7 +33,7 @@ const descriptions = {
     text: "(Formerly Bodyflow) An athletic blend of yoga, Pilates, and Tai chi. This workout builds strength and flexibility and leaves you calm and centered.",
   },
   "BodyPump™": {
-    text: "“Real Results Real Fast”! Designed for participants of all ages and fitness levels, this resistance training class is guaranteed to give you maximum results in the shortest time. Build strength, burn fat, and have fun.",
+    text: "“Real Results Real Fast”! Designed for participants of all ages and fitness levels, this resistance training class is designed to make the most of your workout time. Build strength, burn fat, and have fun.",
   },
   "Boxing Remix": {
     text: "This mixture of bodyweight exercises, cardio intervals, and boxing moves with the heavy bag will leave you feeling accomplished and ready for more! All levels are welcome!",
@@ -108,7 +108,7 @@ const descriptions = {
     text: "Gentle yoga takes a more restorative approach and combines Iyengar with Yoga therapy to focus on anatomical precision and alignment along with breath work. This class is designed to release areas of chronic tension thereby reducing mental and physical stress for all levels of participants.",
   },
   "Hot Flow Yoga": {
-    text: "This practice is a more vigorous flowing sequence of postures coordinated with breath. The addition of infrared heat will provide increased calorie burn, increased stamina, and detoxification. Class temperature will be between 95-105 degrees.",
+    text: "This practice is a more vigorous flowing sequence of postures coordinated with breath. The addition of infrared heat will provide increased calorie burn and increased stamina. Class temperature will be between 95-105 degrees.",
     heat: HOT,
   },
   "Hot Pilates Sculpt": {

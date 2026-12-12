@@ -260,8 +260,8 @@ export default function FitnessPage() {
         }}
       >
         <p>
-          Table-based assisted stretching for faster recovery, decreased stress and improved posture — with at least 50%
-          better results than traditional stretching. Cupping can be added to any session.
+          Table-based assisted stretching aimed at faster recovery, decreased stress and improved posture. Cupping can be
+          added to any session.
         </p>
         <RateTable
           caption="Rates effective November 2025"
