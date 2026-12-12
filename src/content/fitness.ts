@@ -89,19 +89,21 @@ export const trainingRates = [
 
 export const trainingPillars = ["Professional", "Innovative", "Results-Oriented", "Fun"];
 
-export type Trainer = { name: string; credentials: string; focus: string };
+export type Trainer = { name: string; credentials: string; focus: string; photo: string; email?: string };
 
 export const trainers: Trainer[] = [
-  { name: "Alex Ziegler", credentials: "Level 2 CPT · NASM-CPT, PES, CES · B.S. Biology", focus: "Strength & Conditioning, Functional Movement, Active Aging" },
-  { name: "Catherine Lofton", credentials: "Level 2 CPT · MS, ATC, NASM-CPT, FMS-1 · Certified Athletic Trainer", focus: "Strength & Conditioning, Functional Movement, Pre/Post Partum Wellness, Active Aging" },
-  { name: "Elise Stolzle", credentials: "CPT · NASM-CPT, Group Fitness Specialist · B.A. Journalism", focus: "Strength & Conditioning, Functional Movement, Metabolic Conditioning" },
-  { name: "Jay LaFrance", credentials: "Level 2 CPT · NASM-CPT, Corrective Exercise Specialist, NASM Stretching & Flexibility Coach", focus: "Strength Training, Active Aging, Functional Movement" },
-  { name: "Jonathan Hernandez", credentials: "Level 3 CPT · NASM-CES, FMS, ACSM-EP · Fascial Stretch Therapist Level 3", focus: "Mobility & Stretching, Strength & Conditioning, Functional Movement, Active Aging" },
-  { name: "Mallory Masson", credentials: "Level 3 CPT · NASM-CES, FMS, ACSM-EP · B.S. Kinesiology · FST Level 3 · Rock Tape Specialist", focus: "Strength, Injury Prevention & Recovery, Functional Movement, Active Aging" },
-  { name: "Orquavian “Q” Randolph", credentials: "Level 3 CPT · NASM-CPT, FMS", focus: "Strength & Conditioning, Functional Movement, Speed & Agility, Sports Performance" },
-  { name: "Robyn Ferguson", credentials: "Level 2 CPT · NASM-CPT, FMS, FITCORE Certified · FST Level 2 · TRX", focus: "Strength, Mobility & Stretching, Active Aging" },
-  { name: "Tristan Martin", credentials: "Level 3 CPT · NASM-CPT · B.S. Education", focus: "Functional Movement, Strength & Conditioning, Mobility, Endurance" },
-  { name: "Tyler Green", credentials: "Level 1 CPT · NASM-CPT, FMS · FST Level 1 · Firefighter", focus: "Strength Training, Active Aging" },
+  { name: "Alex Ziegler", credentials: "Level 2 CPT · NASM-CPT, PES, CES · B.S. Biology", focus: "Strength & Conditioning, Functional Movement, Active Aging", photo: "/images/trainers/alex-ziegler.jpg", email: "Alexz@stonecreekclubandspa.com" },
+  { name: "Catherine Lofton", credentials: "Level 2 CPT · MS, ATC, NASM-CPT, FMS-1 · Certified Athletic Trainer", focus: "Strength & Conditioning, Functional Movement, Pre/Post Partum Wellness, Active Aging", photo: "/images/trainers/catherine-lofton.jpg", email: "Catherinel@stonecreekclubandspa.com" },
+  { name: "Elise Stolzle", credentials: "CPT · NASM-CPT, Group Fitness Specialist · B.A. Journalism", focus: "Strength & Conditioning, Functional Movement, Metabolic Conditioning", photo: "/images/trainers/elise-stolzle.jpg", email: "EliseS@stonecreekclubandspa.com" },
+  { name: "Jay LaFrance", credentials: "Level 2 CPT · NASM-CPT, Corrective Exercise Specialist, NASM Stretching & Flexibility Coach", focus: "Strength Training, Active Aging, Functional Movement", photo: "/images/trainers/jay-lafrance.jpg" },
+  { name: "Jonathan Hernandez", credentials: "Level 3 CPT · NASM-CES, FMS, ACSM-EP · Fascial Stretch Therapist Level 3", focus: "Mobility & Stretching, Strength & Conditioning, Functional Movement, Active Aging", photo: "/images/trainers/jonathan-hernandez.jpg", email: "jonathanh@stonecreekclubandspa.com" },
+  { name: "Mallory Masson", credentials: "Level 3 CPT · NASM-CES, FMS, ACSM-EP · B.S. Kinesiology · FST Level 3 · Rock Tape Specialist", focus: "Strength, Injury Prevention & Recovery, Functional Movement, Active Aging", photo: "/images/trainers/mallory-masson.jpg", email: "mallorym@stonecreekclubandspa.com" },
+  { name: "Orquavian “Q” Randolph", credentials: "Level 3 CPT · NASM-CPT, FMS", focus: "Strength & Conditioning, Functional Movement, Speed & Agility, Sports Performance", photo: "/images/trainers/orquavian-randolph.jpg", email: "Orquavianr@stonecreekclubandspa.com" },
+  { name: "Robyn Ferguson", credentials: "Level 2 CPT · NASM-CPT, FMS, FITCORE Certified · FST Level 2 · TRX", focus: "Strength, Mobility & Stretching, Active Aging", photo: "/images/trainers/robyn-ferguson.jpg", email: "robynf@stonecreekclubandspa.com" },
+  { name: "Tristan Martin", credentials: "Level 3 CPT · NASM-CPT · B.S. Education", focus: "Functional Movement, Strength & Conditioning, Mobility, Endurance", photo: "/images/trainers/tristan-martin.jpg", email: "tristanm@stonecreekclubandspa.com" },
+  { name: "Mindy Dahlstrom", credentials: "Level 1 CPT · NASM-CPT", focus: "", photo: "/images/trainers/mindy-dahlstrom.jpg", email: "MindyD@stonecreekclubandspa.com" },
+  { name: "John DeLucca", credentials: "Level 1 CPT · NASM-CPT", focus: "", photo: "/images/trainers/john-delucca.jpg", email: "Johnd@stonecreekclubandspa.com" },
+  { name: "Tyler Green", credentials: "Level 1 CPT · NASM-CPT, FMS · FST Level 1 · Firefighter", focus: "Strength Training, Active Aging", photo: "/images/trainers/tyler-green.jpg" },
 ];
 
 export const fitnessDirector = { name: "Elise Stolzle", title: "Fitness Director", email: "EliseS@StoneCreekClubandSpa.com" };

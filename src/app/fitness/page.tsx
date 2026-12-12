@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
@@ -290,12 +291,28 @@ export default function FitnessPage() {
             </div>
           </div>
 
-          <ul className="grid border-t border-line sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-12">
+          <ul className="grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-3 md:gap-x-8 lg:grid-cols-4">
             {trainers.map((t, i) => (
-              <Reveal as="li" key={t.name} delay={(i % 3) * 80} className="flex flex-col gap-2 border-b border-line py-7">
-                <h3 className="font-display text-h3 font-medium text-fg">{t.name}</h3>
-                <p className="text-small text-fg-muted">{t.credentials}</p>
-                <p className="eyebrow mt-1 text-em">{t.focus}</p>
+              <Reveal as="li" key={t.name} delay={(i % 4) * 80} className="flex flex-col gap-4">
+                <div className="zoom-img relative aspect-square overflow-hidden bg-surface">
+                  <Image
+                    src={t.photo}
+                    alt={`Portrait of ${t.name}`}
+                    fill
+                    sizes="(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 45vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="flex flex-col gap-2">
+                  <h3 className="font-display text-h3 font-normal leading-tight text-fg">{t.name}</h3>
+                  <p className="text-small text-fg-muted">{t.credentials}</p>
+                  {t.focus && <p className="eyebrow mt-1 leading-relaxed text-em">{t.focus}</p>}
+                  {t.email && (
+                    <a href={`mailto:${t.email}`} className="link-grow mt-1 w-fit text-small text-fg">
+                      Contact {t.name.split(" ")[0]}
+                    </a>
+                  )}
+                </div>
               </Reveal>
             ))}
           </ul>

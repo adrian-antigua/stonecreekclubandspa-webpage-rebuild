@@ -273,8 +273,16 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
     Strength, Mobility & Stretching, Active Aging
   - Tristan Martin — Level 3 CPT, NASM-CPT; B.S. Education — Functional Movement,
     Strength & Conditioning, Mobility, Endurance
+  - Mindy Dahlstrom — Level 1 CPT, NASM-CPT — specializations `[TBD]` (blank on site)
+  - John DeLucca — Level 1 CPT, NASM-CPT — specializations `[TBD]` (blank on site)
   - Tyler Green — Level 1 CPT, NASM-CPT, FMS; FST Level 1; Firefighter — Strength
     Training, Active Aging
+  - *Added 2026-12-11 from /personal_training (12 trainers listed).* Headshots (400×400,
+    `hubfs/Headshots/alex.png`, `hubfs/elise.png` etc.) saved as
+    `public/images/trainers/{first-last}.jpg`. "Contact" emails as published: Alexz@,
+    Catherinel@, Elises@, jonathanh@, mallorym@, Orquavianr@, robynf@, tristanm@, MindyD@,
+    Johnd@ (all @stonecreekclubandspa.com); Jay and Tyler link to personal Gmail
+    addresses on the site, so they're omitted here and on the redesign.
 
 ## Tennis & Pickleball (verbatim from /tennis)
 - "The Stone Creek tennis campus is one of the finest in the state"
