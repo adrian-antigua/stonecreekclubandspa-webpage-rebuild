@@ -43,7 +43,7 @@ function Track({ track }: { track: typeof shiftCycling | typeof shiftStrength })
 /** SHIFT Cycle + Strength Studio — how it runs, how to book, and its weekly schedule. */
 export function ShiftStudio({ number }: { number: string }) {
   return (
-    <section id="shift" className="tone-slate section-y scroll-mt-20" aria-labelledby="shift-title">
+    <section id="shift" className="tone-slate section-y" aria-labelledby="shift-title">
       <div className="container-site flex flex-col gap-20">
         {/* Intro */}
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">

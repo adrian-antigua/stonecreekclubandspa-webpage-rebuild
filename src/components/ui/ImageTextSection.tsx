@@ -46,7 +46,7 @@ export function ImageTextSection({
   return (
     <section
       id={id}
-      className="tone-slate relative isolate flex min-h-[88svh] scroll-mt-20 items-end overflow-hidden lg:items-center"
+      className="tone-slate relative isolate flex min-h-[88svh] items-end overflow-hidden lg:items-center"
     >
       <Image src={image.src} alt={image.alt} fill sizes="100vw" className="-z-20 object-cover" />
       {/* Mobile: darken from the bottom, where the text sits. */}
