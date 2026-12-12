@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import { DemoForm, type FormField } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
@@ -9,11 +10,14 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { visitFormFields } from "@/content/forms";
 import { directionsUrl, fullAddress, hours, site } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "Contact",
+export const metadata: Metadata = pageMeta({
+  title: "Contact & Directions, Covington, LA",
   description:
-    "Visit Stone Creek Club & Spa at 1201 Ochsner Blvd, Covington, LA 70433. Phone numbers, hours and directions for the club, spa, Pebble Creek and café.",
-};
+    "Visit Stone Creek Club & Spa at 1201 Ochsner Blvd, Covington, LA 70433, minutes from Mandeville, Madisonville and Abita Springs. Phones, hours and directions.",
+  path: "/contact",
+  image: "/images/entrance-monument-sign.jpg",
+  imageAlt: "The Stone Creek Club & Spa entrance sign on Ochsner Boulevard in Covington, Louisiana",
+});
 
 const directory = [
   { label: "Main / Front Desk", display: site.phones.main.display, tel: site.phones.main.tel },
@@ -52,7 +56,7 @@ export default function ContactPage() {
         subtitle="Stop by for a tour and receive a complimentary guest pass."
         poster={{
           src: "/images/entrance-monument-sign.jpg",
-          alt: "The Stone Creek Club & Spa monument sign at the entrance on Ochsner Boulevard",
+          alt: "The Stone Creek Club & Spa monument sign at the entrance on Ochsner Boulevard in Covington, Louisiana",
         }}
         cta={{ label: "Schedule a Visit", href: "#visit" }}
       />

@@ -3,6 +3,7 @@ import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import { Footer } from "@/components/ui/Footer";
 import { Nav } from "@/components/ui/Nav";
 import { ToastProvider } from "@/components/ui/Toast";
+import { localBusinessJsonLd, pageMeta, siteUrl } from "@/content/seo";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -20,19 +21,34 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
+const home = pageMeta({
+  title: "Stone Creek Club & Spa — Fitness, Tennis & Spa in Covington, LA",
+  description:
+    "The Northshore Sports Resort in Covington, LA: 19 lit tennis and pickleball courts, 75+ weekly fitness classes, a full-service spa, two saltwater pools, café and childcare.",
+  path: "/",
+  image: "/images/aerial-clubhouse-courts-dusk.jpg",
+  imageAlt: "Aerial view of Stone Creek Club & Spa's clubhouse, pools and tennis courts at dusk in Covington, Louisiana",
+});
+
 export const metadata: Metadata = {
+  ...home,
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Stone Creek Club & Spa — Your Everyday Getaway",
+    default: home.title,
     template: "%s · Stone Creek Club & Spa",
   },
-  description:
-    "Stone Creek Club & Spa — The Northshore Sports Resort in Covington, Louisiana. Tennis, fitness, a full-service spa, café and childcare since 2009.",
+  applicationName: "Stone Creek Club & Spa",
+  formatDetection: { telephone: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
       <body className="flex min-h-dvh flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd).replace(/</g, "\\u003c") }}
+        />
         <a
           href="#main"
           className="eyebrow sr-only z-[70] bg-slate-950 px-5 py-3 text-stone-50 focus:not-sr-only focus:fixed focus:left-4 focus:top-4"

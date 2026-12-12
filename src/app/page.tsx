@@ -68,7 +68,7 @@ export default function Home() {
         subtitle="Whether you’re short on time or want to spend the entire day, Stone Creek is the place to forget your stresses and achieve your goals."
         poster={{
           src: "/images/tennis-courts-dusk-walkway.jpg",
-          alt: "Stone Creek's lit tennis courts at dusk, with a walkway leading to the clubhouse",
+          alt: "Stone Creek's lit tennis courts at dusk in Covington, Louisiana, with a walkway leading to the clubhouse",
         }}
         videoSrc="/videos/site-home-header-loop.mp4"
         cta={{ label: "Schedule a Visit", href: VISIT_HREF }}
@@ -244,7 +244,7 @@ export default function Home() {
               title="Take a Virtual Tour of Stone Creek Club & Spa"
               poster={{
                 src: "/images/tennis-hard-courts-aerial.jpg",
-                alt: "Aerial view of the hard courts lined with Stone Creek windscreens and tall pines",
+                alt: "Aerial view of Stone Creek's tennis hard courts in Covington, lined with windscreens and tall pines",
               }}
             />
           </Reveal>

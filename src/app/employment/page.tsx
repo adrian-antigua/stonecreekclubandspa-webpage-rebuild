@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { DemoForm } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -15,11 +16,14 @@ import {
   workplaceAwards,
 } from "@/content/employment";
 
-export const metadata: Metadata = {
-  title: "Employment",
+export const metadata: Metadata = pageMeta({
+  title: "Employment & Jobs in Covington, LA",
   description:
-    "Join the team at Stone Creek Club & Spa in Covington, LA — open positions, how to apply, and the employment application.",
-};
+    "Join the team at Stone Creek Club & Spa in Covington, LA: open positions, how to apply, and the employment application.",
+  path: "/employment",
+  image: "/images/aerial-clubhouse-courts-dusk.jpg",
+  imageAlt: "Aerial view of Stone Creek Club & Spa in Covington, Louisiana",
+});
 
 const linkClass = "text-em underline underline-offset-4 hover:text-fg";
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { DemoForm } from "@/components/ui/DemoForm";
@@ -18,11 +19,14 @@ import {
   virtualTourUrl,
 } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "Membership",
+export const metadata: Metadata = pageMeta({
+  title: "Club Membership in Covington, LA",
   description:
-    "Individual, Couple and Family memberships at Stone Creek Club & Spa — month-to-month, with no term commitment.",
-};
+    "Individual, Couple and Family memberships at Stone Creek Club & Spa in Covington, LA: tennis, fitness, pools and spa amenities, month-to-month.",
+  path: "/membership",
+  image: "/images/clubhouse-lap-pool-exterior.jpg",
+  imageAlt: "The clubhouse and saltwater lap pool at Stone Creek Club & Spa",
+});
 
 const policyNotes = [
   {

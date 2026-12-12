@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { DemoForm, type FormField } from "@/components/ui/DemoForm";
@@ -19,11 +20,14 @@ import {
   usaYouthProgressionUrl,
 } from "@/content/tennis";
 
-export const metadata: Metadata = {
-  title: "Tennis & Pickleball",
+export const metadata: Metadata = pageMeta({
+  title: "Tennis & Pickleball in Covington, LA",
   description:
-    "Where Tennis Thrives: 19 lit courts — 9 clay Hydro-Courts, 5 hard courts, 4 pickleball courts and a lighted practice court — with USPTA professionals at Stone Creek Club & Spa.",
-};
+    "Where Tennis Thrives: 9 clay Hydro-Courts, 5 hard courts, 4 pickleball courts and a lighted practice court, with adult and junior programs, in Covington, LA.",
+  path: "/tennis",
+  image: "/images/tennis-hard-courts-aerial.jpg",
+  imageAlt: "Aerial view of the tennis courts at Stone Creek Club & Spa in Covington, Louisiana",
+});
 
 const reserveFields: FormField[] = [
   { type: "text", name: "name", label: "Name", required: true, half: true, autoComplete: "name" },

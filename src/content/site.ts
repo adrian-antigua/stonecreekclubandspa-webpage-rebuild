@@ -171,7 +171,7 @@ export const amenities: Amenity[] = [
   { label: "Aquatics", title: "25-Meter Saltwater Lap Pool", image: { src: "/images/lap-pool-swimmer.jpg", alt: "A swimmer doing laps in the six-lane saltwater lap pool" } },
   { label: "Aquatics", title: "Resort Style Pool", href: "/kids", image: { src: "/images/resort-pool-splash-zone.jpg", alt: "Resort pool splash zone with spray features under blue umbrellas and tall pines" } },
   { label: "Fitness", title: "75+ Weekly Classes", href: "/fitness", image: { src: "/images/group-fitness-studio-class.jpg", alt: "A group fitness class lifting weighted balls overhead in a sunlit studio" } },
-  { label: "Fitness", title: "Pilates Reformer Studio", href: "/fitness", image: { src: "/images/pilates-reformer-studio.jpg", alt: "Three women working out on Pilates reformers by tall windows" } },
+  { label: "Fitness", title: "Pilates Reformer Studio", href: "/fitness", image: { src: "/images/pilates-reformer-studio.jpg", alt: "Three women working out on Pilates Reformers in the Stone Creek studio" } },
   { label: "Wellness", title: "The Spa at Stone Creek", href: "/spa", image: { src: "/images/spa-relaxation-lounge.jpg", alt: "Guests in robes resting on loungers in the spa relaxation lounge" } },
   { label: "Recovery", title: "Adult Locker Rooms", image: { src: "/images/womens-locker-room-vanity.jpg", alt: "Women's locker room vanity with mirrors and upholstered stools" } },
   { label: "Family", title: "Pebble Creek Childcare", href: "/kids", image: { src: "/images/pebble-creek-movie-area.jpg", alt: "Colorful kid-sized seating in the Pebble Creek movie area" } },

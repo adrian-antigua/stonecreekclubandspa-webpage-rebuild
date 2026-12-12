@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
@@ -15,11 +16,14 @@ import {
 } from "@/content/cafe";
 import { hours, site } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "The Café",
+export const metadata: Metadata = pageMeta({
+  title: "The Café & Catering in Covington, LA",
   description:
-    "The Café at Stone Creek — breakfast, lunch and dinner, nutrition shakes and the full PJ's Coffee of New Orleans menu. Open to members and non-members, with catering and event venues.",
-};
+    "The Café at Stone Creek in Covington: breakfast, lunch and dinner, nutrition shakes and PJ’s Coffee. Open to members and non-members, with catering and event venues.",
+  path: "/cafe",
+  image: "/images/cafe-dining-room.jpg",
+  imageAlt: "The café dining room at Stone Creek Club & Spa",
+});
 
 const cafeHours = hours.filter((s) => s.id === "cafe");
 const linkClass = "text-em underline underline-offset-4 hover:text-fg";

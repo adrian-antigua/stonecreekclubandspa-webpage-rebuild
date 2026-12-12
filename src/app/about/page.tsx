@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
@@ -18,11 +19,14 @@ import {
 } from "@/content/about";
 import { directionsUrl, fullAddress, hours, site } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata: Metadata = pageMeta({
+  title: "About the Northshore Sports Resort",
   description:
-    "Stone Creek Club & Spa is the Northshore Sports Resort — privately owned in Covington, Louisiana since 2009. Our story, mission, vision, values, community partners and hours.",
-};
+    "Stone Creek Club & Spa is the Northshore Sports Resort, privately owned in Covington, Louisiana since 2009. Our story, mission, values, awards and hours.",
+  path: "/about",
+  image: "/images/clubhouse-entrance.jpg",
+  imageAlt: "The front entrance of the Stone Creek Club & Spa clubhouse in Covington, Louisiana",
+});
 
 const linkClass = "text-em underline underline-offset-4 hover:text-fg";
 

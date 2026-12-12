@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -23,11 +24,14 @@ import {
 } from "@/content/kids";
 import { hours } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "Kids & Family",
+export const metadata: Metadata = pageMeta({
+  title: "Kids & Childcare in Covington, LA",
   description:
-    "Pebble Creek childcare for ages 6 weeks–13 years, Parent's Night Out, birthday parties, youth fitness, junior tennis and swim lessons at Stone Creek Club & Spa.",
-};
+    "Pebble Creek childcare for ages 6 weeks to 13 years, Parent’s Night Out, birthday parties, junior tennis and swim lessons at Stone Creek in Covington, LA.",
+  path: "/kids",
+  image: "/images/resort-pool-splash-zone.jpg",
+  imageAlt: "The resort pool splash zone at Stone Creek Club & Spa",
+});
 
 const pebbleCreekHours = hours.filter((s) => s.id === "pebble-creek");
 const linkClass = "text-em underline underline-offset-4 hover:text-fg";

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -28,11 +29,14 @@ import {
   trainingRates,
 } from "@/content/fitness";
 
-export const metadata: Metadata = {
-  title: "Fitness",
+export const metadata: Metadata = pageMeta({
+  title: "Fitness Center & Classes in Covington, LA",
   description:
-    "Two floors of strength and cardio, 75+ complimentary weekly classes across four studios, FITCORE & Pilates Reformer, Fascial Stretch Therapy and personal training at Stone Creek Club & Spa.",
-};
+    "Two floors of strength and cardio, 75+ weekly group fitness classes, Pilates Reformer, SHIFT cycling and personal training at Stone Creek in Covington, LA.",
+  path: "/fitness",
+  image: "/images/group-fitness-barbell-class.jpg",
+  imageAlt: "A group strength class at Stone Creek Club & Spa in Covington, Louisiana",
+});
 
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const CATEGORIES = ["Strength", "Cardio", "Cycling", "Mind Body", "Aquatics"];
@@ -113,7 +117,7 @@ export default function FitnessPage() {
         short
         image={{
           src: "/images/fitness-floor-pine-ceilings.jpg",
-          alt: "The strength floor under pine ceilings, with two-story windows along one side",
+          alt: "The Stone Creek fitness center's strength floor under pine ceilings, with two-story windows along one side",
         }}
       />
 
@@ -217,7 +221,7 @@ export default function FitnessPage() {
         emphasis="Studio"
         image={{
           src: "/images/pilates-reformer-studio.jpg",
-          alt: "Three women working out on Pilates reformers by tall windows",
+          alt: "Three women working out on Pilates Reformers in the Stone Creek studio",
         }}
       >
         <p>

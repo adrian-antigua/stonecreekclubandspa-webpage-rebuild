@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { DemoForm, type FormField } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -10,11 +11,14 @@ import { Reveal } from "@/components/ui/Reveal";
 import { hours, site } from "@/content/site";
 import { spaAmenities, spaInstagram, spaMenu, spaPackages, spaReviews } from "@/content/spa";
 
-export const metadata: Metadata = {
-  title: "The Spa",
+export const metadata: Metadata = pageMeta({
+  title: "Day Spa & Massage in Covington, LA",
   description:
-    "Escape to The Spa at Stone Creek — massages, facials, body treatments, nail care and the Creekside Retreat packages in Covington, Louisiana.",
-};
+    "The Spa at Stone Creek in Covington, LA: massages, facials, body treatments, nail care and Creekside Retreat packages, plus cold plunge and wet sauna.",
+  path: "/spa",
+  image: "/images/spa-relaxation-lounge.jpg",
+  imageAlt: "The relaxation lounge at The Spa at Stone Creek in Covington, Louisiana",
+});
 
 const spaHours = hours.filter((s) => s.id === "spa");
 
@@ -236,7 +240,7 @@ export default function SpaPage() {
               title="The Spa at Stone Creek"
               poster={{
                 src: "/images/spa-courtyard-fountain.jpg",
-                alt: "The spa courtyard with its bronze fountain, lounge chairs and gardens",
+                alt: "The Spa at Stone Creek's courtyard with its bronze fountain, lounge chairs and gardens",
               }}
             />
           </Reveal>
