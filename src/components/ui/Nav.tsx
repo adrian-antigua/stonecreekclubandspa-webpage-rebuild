@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { HomeLink } from "./HomeLink";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { fullAddress, hours, menuGroups, primaryNav, site } from "@/content/site";
@@ -76,10 +77,10 @@ export function Nav() {
       <header data-scrolled={scrolled} className="site-header fixed inset-x-0 top-0 z-50">
         <div aria-hidden className="nav-gradient pointer-events-none absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-slate-950/55 to-transparent" />
         <div className="container-site flex h-16 items-center justify-between gap-6 lg:h-[76px]">
-          <Link href="/" className="relative block h-9 w-[150px] shrink-0 lg:h-11 lg:w-[190px]" aria-label={`${site.name} — home`}>
+          <HomeLink className="relative z-10 block h-9 w-[150px] shrink-0 lg:h-11 lg:w-[190px]" aria-label={`${site.name} — home`}>
             <Image src="/brand/logo-horizontal-color.png" alt="" fill sizes="190px" className="logo-on-light object-contain object-left" preload />
             <Image src="/brand/logo-horizontal-white.png" alt="" fill sizes="190px" className="logo-on-dark object-contain object-left" preload />
-          </Link>
+          </HomeLink>
 
           <div className="flex items-center gap-6 xl:gap-8">
             <nav aria-label="Primary" className="hidden xl:block">
@@ -151,9 +152,9 @@ export function Nav() {
           className="tone-slate fixed inset-0 z-[55] flex flex-col overflow-y-auto"
         >
           <div className="container-site flex h-16 shrink-0 items-center justify-between lg:h-[76px]">
-            <Link href="/" onClick={closeMenu} className="relative block h-9 w-[150px] lg:h-11 lg:w-[190px]" aria-label={`${site.name} — home`}>
+            <HomeLink onClick={closeMenu} className="relative block h-9 w-[150px] lg:h-11 lg:w-[190px]" aria-label={`${site.name} — home`}>
               <Image src="/brand/logo-horizontal-white.png" alt="" fill sizes="190px" className="object-contain object-left" />
-            </Link>
+            </HomeLink>
             <button type="button" onClick={closeMenu} className="-mr-2 flex items-center gap-3 p-2">
               <span className="eyebrow">Close</span>
               <span aria-hidden className="text-xl leading-none">✕</span>
