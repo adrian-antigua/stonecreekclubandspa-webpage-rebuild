@@ -61,7 +61,7 @@ const programs: Program[] = [
     title: "Youth Access",
     line: "What each age can use, and when.",
     href: "#youth-fitness",
-    placeholder: "A teen member training on the strength floor during Family Workout Times",
+    image: { src: "/images/strength-floor-dumbbells.jpg", alt: "A member working out at the dumbbell rack on the strength floor" },
   },
   {
     label: "Tennis",
@@ -75,7 +75,10 @@ const programs: Program[] = [
     title: "Swim Lessons",
     line: "With certified instructors from SafeWater Management.",
     href: "#swim",
-    placeholder: "A SafeWater instructor teaching a young swimmer in the lap pool",
+    image: {
+      src: "/images/resort-pool-splash-zone.jpg",
+      alt: "The resort pool's zero-entry splash zone under blue umbrellas and tall pines",
+    },
   },
 ];
 
@@ -84,6 +87,7 @@ export default function KidsPage() {
     <>
       <Hero
         size="page"
+        videoSrc="/videos/site-kids-header-loop.mp4"
         eyebrow="Kids & Family"
         title="For the Whole"
         emphasis="Family."

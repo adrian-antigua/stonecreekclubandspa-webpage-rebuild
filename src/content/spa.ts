@@ -124,13 +124,14 @@ export const spaAmenities = [
       src: "/images/spa-plunge-pool-robes.jpg",
       alt: "Two guests in white robes sitting with their feet in the tiled plunge pool",
     },
-    placeholder: null,
   },
   {
     name: "Wet Sauna",
     detail: "Eucalyptus-infused.",
-    image: null,
-    placeholder: "Steam rising in the eucalyptus-infused wet sauna",
+    image: {
+      src: "/images/locker-room-wet-sauna.jpg",
+      alt: "The tiled wet sauna in the adult locker room, mosaic benches lit by warm wall sconces",
+    },
   },
   {
     name: "Whirlpool",
@@ -139,7 +140,6 @@ export const spaAmenities = [
       src: "/images/locker-room-whirlpool.jpg",
       alt: "Two members relaxing in the tiled whirlpool of the adult locker room",
     },
-    placeholder: null,
   },
 ] as const;
 
@@ -149,16 +149,19 @@ export const spaReviews = [
     quote:
       "Today was my second massage at Stone Creek, Mrs Elaine was top tier, very kind friendly and welcoming… spa area very clean with relaxing music… Feeling relaxed, rejuvenated, and stress free.",
     attribution: "Emilie C., Google Review",
+    image: { src: "/images/spa-hot-stone-massage.jpg", alt: "A hot stone massage by candlelight in a spa treatment room" },
   },
   {
     quote:
       "I had a great experience at Stone Creek Spa. The atmosphere is very relaxing, and the staff is very nice and professional. My massage was so relaxing!",
     attribution: "Cindy S., Google Review",
+    image: { src: "/images/spa-vanity-robes-mirror.jpg", alt: "Spa guests in robes and towel turbans at the locker-room vanity" },
   },
   {
     quote:
       "The Spa at Stone Creek is wonderful. I had one of the best massages I've ever had. Highly recommend booking a massage with Ryan…",
     attribution: "Bridgette O., Google Review",
+    image: { src: "/images/spa-guest-robe-smoothie.jpg", alt: "A spa guest in a white robe sipping a smoothie beside the whirlpool" },
   },
 ];
 
