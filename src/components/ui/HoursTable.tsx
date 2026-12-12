@@ -10,18 +10,50 @@ type HoursTableProps = {
   className?: string;
 };
 
+const DAY_ABBR: Record<string, string> = {
+  Monday: "Mon",
+  Tuesday: "Tue",
+  Wednesday: "Wed",
+  Thursday: "Thu",
+  Friday: "Fri",
+  Saturday: "Sat",
+  Sunday: "Sun",
+};
+
+/** "Monday – Thursday" / "Monday & Tuesday" → "Mon–Thu" / "Mon–Tue". */
+function shortDays(days: string) {
+  return days.replace(/\b(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b/g, (d) => DAY_ABBR[d] ?? d).replace(/\s*[–&]\s*/g, "–");
+}
+
+/** "4:45 AM – 9:00 PM" → "4:45a – 9p". Split counter/kitchen hours keep the counter range only. */
+function shortHours(hours: string) {
+  return hours
+    .split(" · ")[0]
+    .replace(/^Counter\s+/, "")
+    .replace(/:00 (AM|PM)/g, " $1")
+    .replace(/ AM/g, "a")
+    .replace(/ PM/g, "p");
+}
+
 export function HoursTable({ schedules, variant = "full", columns = 2, className }: HoursTableProps) {
 
   if (variant === "condensed") {
     return (
-      <dl className={cn("flex flex-col gap-4 text-small", className)}>
+      <div className={cn("grid gap-7 text-small sm:grid-cols-2 lg:grid-cols-1", className)}>
         {schedules.map((s) => (
           <div key={s.id}>
-            <dt className={cn("eyebrow", "text-fg-muted")}>{s.venue}</dt>
-            <dd className={cn("mt-1", "text-fg-muted")}>{s.condensed}</dd>
+            <h3 className="mb-2 text-fg">{s.venue}</h3>
+            <dl className="grid grid-cols-[auto_1fr] gap-x-5 gap-y-1">
+              {s.rows.map((row) => (
+                <div key={row.days} className="contents">
+                  <dt className="text-fg-muted">{shortDays(row.days)}</dt>
+                  <dd className="whitespace-nowrap text-right tabular-nums text-fg/85">{shortHours(row.hours)}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         ))}
-      </dl>
+      </div>
     );
   }
 

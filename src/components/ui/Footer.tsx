@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { awardsLine, fullAddress, hours, menuGroups, site, social } from "@/content/site";
 import { ClosingBand } from "./ClosingBand";
+import { HomeLink } from "./HomeLink";
+import { HoursTable } from "./HoursTable";
 
 // Static on purpose: Cache Components disallows `new Date()` in a prerendered shell.
 const COPYRIGHT_YEAR = 2026;
@@ -13,9 +15,9 @@ export function Footer() {
       <footer className="tone-slate">
         <div className="container-site grid gap-14 pb-14 pt-20 md:pt-24 lg:grid-cols-12 lg:gap-10">
           <div className="flex flex-col gap-8 lg:col-span-4">
-            <Link href="/" className="relative block h-12 w-[200px]" aria-label={`${site.name} — home`}>
+            <HomeLink className="relative block h-12 w-[200px]" aria-label={`${site.name} — home`}>
               <Image src="/brand/logo-horizontal-white.png" alt="" fill sizes="200px" className="object-contain object-left" />
-            </Link>
+            </HomeLink>
             <address className="flex flex-col gap-1 text-small not-italic text-fg-muted">
               <span className="eyebrow mb-2 text-fg">{site.positioning}</span>
               <span>{fullAddress}</span>
@@ -40,14 +42,7 @@ export function Footer() {
 
           <div className="lg:col-span-3">
             <h2 className="eyebrow mb-6 text-fg">Hours</h2>
-            <dl className="flex flex-col gap-4 text-small">
-              {hours.map((h) => (
-                <div key={h.id}>
-                  <dt className="text-fg">{h.venue}</dt>
-                  <dd className="text-fg-muted">{h.condensed}</dd>
-                </div>
-              ))}
-            </dl>
+            <HoursTable schedules={hours} variant="condensed" />
           </div>
 
           <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:col-span-5">
