@@ -339,6 +339,9 @@
 .site-header .nav-quiet {
   color: var(--color-slate-600);
 }
+.site-header .nav-outline {
+  border: 1px solid rgb(78 93 104 / 0.45);
+}
 .site-header .nav-link::after {
   background-color: var(--color-sky-700);
 }
@@ -365,6 +368,9 @@ body:has([data-nav-hero]) .site-header:not([data-scrolled="true"]) .nav-cta {
 }
 body:has([data-nav-hero]) .site-header:not([data-scrolled="true"]) .nav-cta:hover {
   background-color: var(--color-stone-100);
+}
+body:has([data-nav-hero]) .site-header:not([data-scrolled="true"]) .nav-outline {
+  border-color: rgb(244 239 231 / 0.6);
 }
 body:has([data-nav-hero]) .site-header:not([data-scrolled="true"]) .nav-quiet {
   color: var(--color-stone-100);

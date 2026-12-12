@@ -111,7 +111,7 @@ export function Nav() {
               href={site.memberLoginUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="nav-quiet hidden text-small underline-offset-4 hover:underline md:block"
+              className="nav-quiet hidden text-small underline-offset-4 hover:underline sm:block"
             >
               Member Login<span className="sr-only"> (opens in a new tab)</span>
             </a>
@@ -137,10 +137,24 @@ export function Nav() {
             </button>
           </div>
         </div>
+        {/* Phones: the two key actions get their own row so they're always visible. */}
+        <div className="container-site grid grid-cols-2 gap-3 pb-3 sm:hidden">
+          <a
+            href={site.memberLoginUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="nav-outline eyebrow flex h-10 items-center justify-center text-[0.6875rem]"
+          >
+            Member Login<span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          <Link href={VISIT_HREF} className="nav-cta eyebrow flex h-10 items-center justify-center text-[0.6875rem] transition-colors duration-500">
+            Schedule a Visit
+          </Link>
+        </div>
       </header>
 
       {/* Keeps content clear of the fixed bar on pages without a hero. */}
-      <div aria-hidden className="nav-spacer h-16 lg:h-[76px]" />
+      <div aria-hidden className="nav-spacer h-[7.25rem] sm:h-16 lg:h-[76px]" />
 
       {menuOpen && (
         <div
