@@ -29,6 +29,7 @@ export default function CafePage() {
     <>
       <Hero
         size="page"
+        videoSrc="/videos/site-cafe-header-loop.mp4"
         eyebrow="The Café at Stone Creek"
         title="The"
         emphasis="Café."

@@ -57,6 +57,7 @@ export default function MembershipPage() {
     <>
       <Hero
         size="page"
+        videoSrc="/videos/site-membership-header-loop.mp4"
         eyebrow="Membership"
         title="Become a"
         emphasis="Member."

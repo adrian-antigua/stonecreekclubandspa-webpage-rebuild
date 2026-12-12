@@ -45,6 +45,7 @@ export default function ContactPage() {
     <>
       <Hero
         size="page"
+        videoSrc="/videos/site-contact-header-loop.mp4"
         eyebrow="Contact"
         title="Plan your"
         emphasis="visit."

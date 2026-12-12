@@ -665,10 +665,17 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
 | strength-floor-dumbbells.jpg | reference/brand | Member at the dumbbell rack (967px) |
 | pro-shop-retail.jpg | reference/brand | Pro shop apparel and gear |
 | conference-room.jpg | reference/brand | Conference room with long table and window |
+| locker-room-wet-sauna.jpg | still at 1:39 of the membership walkthrough video (below), 1920px | Tiled wet sauna: mosaic benches, warm wall sconces, no people |
+| spa-guest-robe-smoothie.jpg | site /spa · `082.jpg` | Guest in a white robe sipping a smoothie beside the whirlpool |
 
 **Video loops** (`public/videos/`, from the live site's Mux-hosted page-header videos, 1200×674, silent loops):
 - `site-home-header-loop.mp4` — home header, 30s, 9.5MB (whirlpool, cycling studio, Pebble Creek slide, iWall room)
 - `site-fitness-header-loop.mp4` — /fitness header, 47s, 13MB (fitness floor, lifting, cycling)
 - `site-tennis-header-loop.mp4` — /tennis header, 18s, 6.6MB (pickleball overhead, women's tennis)
 - `site-spa-header-loop.mp4` — /spa header, 23s, 6.8MB (spa lounge, treatment room, courtyard)
-- Not copied (94MB, 3 min): membership walkthrough `https://47960829.fs1.hubspotusercontent-na1.net/hub/47960829/hubfs/Facility - Landscape/stone creek edit done ..mp4` (4K) and its 1080p `video_assets/.../web_optimized.mp4`.
+- Cut 2026-12-11 from the membership walkthrough `https://47960829.fs1.hubspotusercontent-na1.net/hub/47960829/hubfs/Facility - Landscape/stone creek edit done ..mp4` (4K, 3 min, 94MB; the source itself is not in the repo). Silent, 1280×720, 30fps, H.264 faststart:
+  - `site-cafe-header-loop.mp4` — 0:03–0:14, 2.4MB (front desk, café counter, lounge)
+  - `site-contact-header-loop.mp4` — 2:04–2:13, 2.3MB (spa courtyard and fountain)
+  - `site-kids-header-loop.mp4` — 2:19–2:35, 2.5MB (Pebble Creek entrance and rooms)
+  - `site-membership-header-loop.mp4` — 2:35–2:47, 3.0MB (resort pool at dusk, splash zone, lap pool)
+  - `site-about-header-loop.mp4` — 2:47–2:55.5, 3.6MB (aerial over the courts and walkways)

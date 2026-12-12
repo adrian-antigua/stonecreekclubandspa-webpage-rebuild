@@ -44,6 +44,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main id="main" className="flex-1">
             {children}
           </main>
+          {/* Slow hero loops from the first frame on a full page load, before React hydrates.
+              Client-side navigations are covered by HeroLoop's own onLoadedMetadata/onPlay. */}
+          <script
+            dangerouslySetInnerHTML={{
+              __html:
+                "document.querySelectorAll('video.hero-loop[data-rate]').forEach(function(v){var r=+v.dataset.rate;v.defaultPlaybackRate=r;v.playbackRate=r;});",
+            }}
+          />
           <Footer />
         </ToastProvider>
       </body>

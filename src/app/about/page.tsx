@@ -31,6 +31,7 @@ export default function AboutPage() {
     <>
       <Hero
         size="page"
+        videoSrc="/videos/site-about-header-loop.mp4"
         eyebrow="About Stone Creek"
         title="The Northshore"
         emphasis="Sports Resort."
