@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useState, type FormEvent } from "react";
+import Link from "next/link";
 import { cn } from "@/lib/cn";
 import { Button } from "./Button";
 import { useToast } from "./Toast";
@@ -25,12 +26,21 @@ type DemoFormProps = {
   /** Names the form for assistive tech. */
   title: string;
   className?: string;
+  /** Adds an optional, unchecked "email me updates" box (marketing consent is never assumed). */
+  emailOptIn?: boolean;
+};
+
+const EMAIL_OPT_IN: FormField = {
+  type: "consent",
+  name: "email_updates",
+  label: "Yes, send me news, events and offers from Stone Creek by email. You can unsubscribe at any time.",
 };
 
 const inputClass =
   "w-full rounded-[2px] border border-line bg-bg px-4 py-3 text-body text-fg transition-colors placeholder:text-fg-muted/70 hover:border-fg/50 focus-visible:border-em aria-[invalid=true]:border-error";
 
-export function DemoForm({ fields, submitLabel, title, className }: DemoFormProps) {
+export function DemoForm({ fields: baseFields, submitLabel, title, className, emailOptIn = false }: DemoFormProps) {
+  const fields = emailOptIn ? [...baseFields, EMAIL_OPT_IN] : baseFields;
   const { showToast } = useToast();
   const formId = useId();
   const [submitting, setSubmitting] = useState(false);
@@ -177,7 +187,17 @@ export function DemoForm({ fields, submitLabel, title, className }: DemoFormProp
         );
       })}
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-small text-fg-muted">Demo site — submissions aren’t sent anywhere.</p>
+        <div className="flex max-w-md flex-col gap-2 text-small text-fg-muted">
+          <p>
+            By submitting, you agree that Stone Creek may contact you by phone or email about this request, as described
+            in our{" "}
+            <Link href="/privacy" className="text-em underline underline-offset-4 hover:text-fg">
+              Privacy Policy
+            </Link>
+            .
+          </p>
+          <p>Demo site — submissions aren’t sent anywhere.</p>
+        </div>
         <Button type="submit" disabled={submitting}>
           {submitting ? "Sending…" : submitLabel}
         </Button>

@@ -285,7 +285,7 @@ export default function TennisPage() {
             </div>
           </div>
           <div className="lg:col-span-7 lg:col-start-6">
-            <DemoForm title="Request a court" fields={reserveFields} submitLabel="Request a Court" />
+            <DemoForm emailOptIn title="Request a court" fields={reserveFields} submitLabel="Request a Court" />
           </div>
         </div>
       </section>

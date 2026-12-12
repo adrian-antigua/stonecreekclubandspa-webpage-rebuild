@@ -283,7 +283,7 @@ export default function MembershipPage() {
             </p>
           </div>
           <div className="lg:col-span-7 lg:col-start-6">
-            <DemoForm title="Schedule a visit" fields={visitFormFields} submitLabel="Request a Tour" />
+            <DemoForm emailOptIn title="Schedule a visit" fields={visitFormFields} submitLabel="Request a Tour" />
           </div>
         </div>
       </section>

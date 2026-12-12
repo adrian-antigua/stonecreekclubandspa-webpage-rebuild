@@ -328,7 +328,7 @@ export default function SpaPage() {
             <HoursTable schedules={spaHours} columns={1} />
           </div>
           <div className="lg:col-span-7 lg:col-start-6">
-            <DemoForm title="Book a spa appointment" fields={bookFields} submitLabel="Request an Appointment" />
+            <DemoForm emailOptIn title="Book a spa appointment" fields={bookFields} submitLabel="Request an Appointment" />
           </div>
         </div>
       </section>

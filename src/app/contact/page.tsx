@@ -140,7 +140,7 @@ export default function ContactPage() {
               General <em className="headline-em">Inquiries</em>
             </h2>
             </div>
-            <DemoForm title="General inquiry" fields={contactFields} submitLabel="Send Message" />
+            <DemoForm emailOptIn title="General inquiry" fields={contactFields} submitLabel="Send Message" />
           </div>
           <div id="visit" className="flex scroll-mt-8 flex-col gap-10 lg:border-l lg:border-line lg:pl-16">
             <div className="flex flex-col gap-6">
@@ -156,7 +156,7 @@ export default function ContactPage() {
                 .
               </p>
             </div>
-            <DemoForm title="Schedule a visit" fields={visitFormFields} submitLabel="Request a Tour" />
+            <DemoForm emailOptIn title="Schedule a visit" fields={visitFormFields} submitLabel="Request a Tour" />
           </div>
         </div>
       </section>
