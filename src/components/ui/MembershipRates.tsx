@@ -18,7 +18,7 @@ export function MembershipRates({ memberships, headingLevel: Heading = "h3" }: M
             <span aria-hidden className="h-px w-8 bg-rule" />
             Membership
           </p>
-          <div className="mt-8 flex items-end justify-between gap-4 border-b border-line pb-8">
+          <div className="mt-8 flex flex-wrap items-end justify-between gap-x-4 gap-y-3 border-b border-line pb-8">
             <Heading className="font-display text-[2.375rem] font-normal leading-none text-fg">{m.name}</Heading>
             <p className="text-right text-small text-fg-muted">
               <span className="block font-display text-[2.75rem] font-light leading-none text-fg">{m.rate}</span>

@@ -86,6 +86,10 @@ export function ScheduleTable({ classes, days, categories }: ScheduleTableProps)
       </div>
 
       <p className="text-small text-fg-muted">Select a class to read its description.</p>
+      <p role="status" className="sr-only">
+        {rows.length} {rows.length === 1 ? "class" : "classes"} on {day}
+        {category !== ALL ? `, ${category}` : ""}
+      </p>
 
       <table className="w-full border-collapse text-left">
         <caption className="sr-only">
@@ -107,7 +111,7 @@ export function ScheduleTable({ classes, days, categories }: ScheduleTableProps)
             </th>
           </tr>
         </thead>
-        <tbody aria-live="polite">
+        <tbody>
           {rows.map((c) => {
             const key = `${c.day}-${c.time}-${c.name}-${c.studio}`;
             const isOpen = open === key;
@@ -115,8 +119,8 @@ export function ScheduleTable({ classes, days, categories }: ScheduleTableProps)
             return (
               <Fragment key={key}>
                 <tr className={cn("align-baseline", isOpen ? "border-b-0" : "border-b border-line")}>
-                  <td className="whitespace-nowrap py-4 pr-4 font-display text-[1.375rem] tabular-nums text-fg">{c.time}</td>
-                  <td className="py-4 pr-4">
+                  <td className="whitespace-nowrap py-4 pr-3 font-display text-[1.25rem] tabular-nums text-fg sm:pr-4 sm:text-[1.375rem]">{c.time}</td>
+                  <td className="py-4 pr-3 sm:pr-4">
                     {c.description ? (
                       <button
                         type="button"
@@ -148,7 +152,10 @@ export function ScheduleTable({ classes, days, categories }: ScheduleTableProps)
                   </td>
                   <td className="hidden py-4 pr-4 text-fg-muted md:table-cell">{c.studio}</td>
                   <td className="whitespace-nowrap py-4 text-right tabular-nums text-fg-muted">
-                    {c.minutes ? `${c.minutes} min` : <span aria-label="Length not listed">—</span>}
+                    {c.minutes ? `${c.minutes} min` : <>
+                        <span aria-hidden>—</span>
+                        <span className="sr-only">Length not listed</span>
+                      </>}
                   </td>
                 </tr>
                 {c.description && (

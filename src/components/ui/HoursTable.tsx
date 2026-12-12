@@ -72,7 +72,7 @@ export function HoursTable({ schedules, variant = "full", columns = 2, className
           <tbody>
             {s.rows.map((row) => (
               <tr key={row.days} className={cn("border-b text-small sm:text-body", "border-line")}>
-                <th scope="row" className={cn("whitespace-nowrap py-3 pr-4 align-top font-medium", "text-fg")}>
+                <th scope="row" className={cn("py-3 pr-3 align-top font-medium sm:whitespace-nowrap sm:pr-4", "text-fg")}>
                   {row.days}
                 </th>
                 <td className={cn("py-3 text-right align-top tabular-nums", "text-fg-muted")}>
