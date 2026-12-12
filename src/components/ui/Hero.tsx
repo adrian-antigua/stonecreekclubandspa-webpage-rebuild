@@ -68,7 +68,12 @@ export function Hero({
       )}
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-slate-950/45"
+        className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/60 to-slate-950/45"
+      />
+      {/* Extra shade behind the left-aligned text so it keeps AA contrast over bright frames. */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-slate-950/45 via-slate-950/20 to-transparent"
       />
       <div className="container-site relative pb-24 pt-40 md:pb-28">
         <div className="flex max-w-5xl flex-col">

@@ -24,7 +24,10 @@ export function PhotoBand({ image, eyebrow, title, emphasis, children, cta, shor
     >
       <Image src={image.src} alt={image.alt} fill sizes="100vw" className="-z-20 object-cover" />
       {hasText && (
-        <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent" />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-transparent" />
+      )}
+      {hasText && (
+        <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950/40 via-slate-950/15 to-transparent" />
       )}
       {hasText && (
         <div className="container-site pb-20 pt-40 md:pb-24">
