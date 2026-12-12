@@ -13,7 +13,7 @@ export function Footer() {
     <>
       <ClosingBand />
       <footer className="tone-slate">
-        <div className="container-site grid gap-14 pb-14 pt-20 md:pt-24 lg:grid-cols-12 lg:gap-10">
+        <div className="container-site grid gap-14 pb-16 pt-20 md:pt-24 lg:grid-cols-12 lg:gap-10">
           <div className="flex flex-col gap-8 lg:col-span-4">
             <HomeLink className="relative block h-12 w-[200px]" aria-label={`${site.name} — home`}>
               <Image src="/brand/logo-horizontal-white.png" alt="" fill sizes="200px" className="object-contain object-left" />
@@ -40,12 +40,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div className="lg:col-span-3">
-            <h2 className="eyebrow mb-6 text-fg">Hours</h2>
-            <HoursTable schedules={hours} variant="condensed" />
-          </div>
-
-          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:col-span-5">
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:col-span-8">
             {menuGroups.map((group) => (
               <div key={group.href}>
                 <Link href={group.href} className="eyebrow text-fg-muted transition-colors hover:text-fg">
@@ -64,6 +59,17 @@ export function Footer() {
             ))}
           </nav>
         </div>
+
+        <section aria-labelledby="footer-hours" className="container-site flex flex-col gap-8 border-t border-line py-12">
+          <h2 id="footer-hours" className="eyebrow text-fg">
+            Hours
+          </h2>
+          <HoursTable
+            schedules={hours}
+            variant="condensed"
+            className="grid-cols-1 sm:grid-cols-2 lg:grid-cols-4"
+          />
+        </section>
 
         <div className="container-site flex flex-col gap-6 border-t border-line py-10 text-small text-fg-muted">
           <p className="max-w-4xl">{awardsLine}</p>

@@ -39,15 +39,15 @@ export function HoursTable({ schedules, variant = "full", columns = 2, className
 
   if (variant === "condensed") {
     return (
-      <div className={cn("grid gap-7 text-small sm:grid-cols-2 lg:grid-cols-1", className)}>
+      <div className={cn("grid gap-x-10 gap-y-8 text-small", className)}>
         {schedules.map((s) => (
           <div key={s.id}>
             <h3 className="mb-2 text-fg">{s.venue}</h3>
-            <dl className="grid grid-cols-[auto_1fr] gap-x-5 gap-y-1">
+            <dl className="grid grid-cols-[max-content_max-content] gap-x-5 gap-y-1">
               {s.rows.map((row) => (
                 <div key={row.days} className="contents">
                   <dt className="text-fg-muted">{shortDays(row.days)}</dt>
-                  <dd className="whitespace-nowrap text-right tabular-nums text-fg/85">{shortHours(row.hours)}</dd>
+                  <dd className="whitespace-nowrap tabular-nums text-fg/85">{shortHours(row.hours)}</dd>
                 </div>
               ))}
             </dl>
