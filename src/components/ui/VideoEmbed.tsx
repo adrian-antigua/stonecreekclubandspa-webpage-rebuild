@@ -20,7 +20,7 @@ export function VideoEmbed({ id, title, poster }: VideoEmbedProps) {
       {playing ? (
         <iframe
           className="absolute inset-0 size-full"
-          src={`https://www.youtube.com/embed/${id}${poster ? "?autoplay=1" : ""}`}
+          src={`https://www.youtube-nocookie.com/embed/${id}${poster ? "?autoplay=1" : ""}`}
           title={title}
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

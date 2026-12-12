@@ -5,7 +5,7 @@ import { cn } from "@/lib/cn";
 
 // Stream the background video on every screen size, as long as motion is welcome and data isn't constrained.
 const QUERY = "(prefers-reduced-motion: no-preference)";
-const YT_ORIGIN = "https://www.youtube.com";
+const YT_ORIGIN = "https://www.youtube-nocookie.com";
 const PLAYING = 1;
 
 function subscribe(callback: () => void) {
