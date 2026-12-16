@@ -133,6 +133,12 @@ export default function KidsPage() {
         }}
       >
         <p>
+          At Stone Creek, we realize how important it is to the whole family that children enjoy — and even look forward
+          to — their childcare experience! Pebble Creek, our childcare facility, offers a safe, clean &amp; fun environment
+          for kids so parents can enjoy their workouts worry-free. Our littlest members (infants &amp; pre-tots) enjoy their
+          own dedicated area to nap and swing for tummy time &amp; to practice those crawling skills.
+        </p>
+        <p>
           Up to 2 hours of childcare a day is included with membership while parents are in the club or spa. Every member
           of the Pebble Creek staff is CPR &amp; AED trained.
         </p>

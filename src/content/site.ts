@@ -178,6 +178,43 @@ export const amenities: Amenity[] = [
   { label: "Dining", title: "The Café at Stone Creek", href: "/cafe", image: { src: "/images/cafe-dining-room.jpg", alt: "The café dining room with orange chairs and pendant lights" } },
 ];
 
+/** Verbatim from the current /amenities page (which redirects to /#amenities). */
+export const amenitiesIntro =
+  "Stone Creek Club and Spa offers elite amenities, including hydro beds, wet saunas, a cold plunge, temperature-regulated saltwater pools, whirlpools, and state-of-the-art fitness and recovery facilities, all designed to provide an unparalleled wellness experience.";
+
+export const amenityDetails: { title: string; description: string }[] = [
+  {
+    title: "Temperature-Regulated Lap Pool",
+    description:
+      "The 25-meter, 6-lane lap pool, treated with saltwater, is crafted to reduce wave turbulence, enhance swimming performance, and support low-impact lane walking. The water temperature is consistently maintained throughout the year.",
+  },
+  {
+    title: "Resort Style Pool",
+    description:
+      "The resort style pool is ideal for families with young children, open throughout the year, and features salt water. Lifeguards are on duty starting just before Memorial Day and remain until Labor Day.",
+  },
+  {
+    title: "Adult Locker Rooms",
+    description:
+      "With top-notch wet saunas, invigorating cold plunges, relaxing whirlpools, a premium selection of hair and body products, and soft towels, we provide everything you need to prepare for a productive day at work or an enjoyable evening with friends.",
+  },
+  {
+    title: "Pro Shop",
+    description:
+      "We offer premium activewear brands such as Lululemon and Tasc Performance, along with racquets and other apparel, ensuring you have stylish and high-performance gear you adore.",
+  },
+  {
+    title: "The Movement Science Center",
+    description:
+      "Located in Stone Creek’s lobby, the Movement Science Center offers outpatient therapy. Their licensed Doctors of Physical Therapy specialize in orthopedics, women’s health, sports therapy, pain management, aquatics, custom orthotics, and clinical biomechanics.",
+  },
+  {
+    title: "Lifestyle Nutrition by Ochsner Health",
+    description:
+      "Peyton Cherry, MS, RD, LDN, is an Ochsner Lifestyle Nutritionist available at Stone Creek. She offers one-on-one nutrition consultations for all ages, Monday through Thursday, 7:30 AM to 4:30 PM. To schedule, call (504) 736-4610 or email nutrition@ochsner.org.",
+  },
+];
+
 export type Membership = { name: string; rate: string; covers: string; enrollment: string };
 
 /** Rates from /membership-rates (plus tax). */

@@ -46,8 +46,10 @@ const policyNotes = [
   {
     title: "Guests",
     body: [
-      "Members may bring up to 4 guests per day per membership, and a guest may visit a maximum of 6 times per calendar year. Guests under 18 require a liability waiver completed by a guardian, guests 16 and older must present a government-issued photo ID, and guests under 14 must be closely supervised by an adult.",
-      "Guest fees per calendar day: with a member, $20 (ages 1–13) or $40 (14 and over). With a guest pass, $25 (1–13) or $50 (14 and over). Members of IHRSA affiliate clubs, $40.",
+      "Stone Creek Club & Spa is a private club for the enjoyment of members and their guests. Guests must be accompanied by a member or they must present a valid club guest pass upon check-in.",
+      "Members may bring up to 4 guests per day per membership; to bring more, contact Member Services — approval is based on club usage and requested access times. A guest may visit a maximum of 6 times per calendar year. Guests under 18 require a liability waiver completed by a guardian, guests 16 and older must present a government-issued photo ID, and guests under 14 must be closely supervised by an adult (within arm’s reach). As a member, you are responsible for your guest’s conduct during each visit.",
+      "Guest usage may be restricted or prohibited during special events, such as Memorial Day and July 4th, and others as posted.",
+      "Guest fees per calendar day: with a member, $20 (ages 1–13) or $40 (14 and over). With a guest pass, $25 (1–13) or $50 (14 and over). Members of IHRSA affiliate clubs, $40 — out-of-town guests who are members of an IHRSA club in their hometown may present their ID & club membership card and pay the guest fee. Call 985.801.7117 for more information.",
     ],
   },
   {

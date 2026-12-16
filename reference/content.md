@@ -756,6 +756,27 @@ provide support (study, vendor documentation). Restore if substantiated.
 - Fascial Stretch Therapy: original "…with **at least 50% better results than traditional
   stretching**" → removed; "for faster recovery…" → "aimed at faster recovery…".
   (Quantified comparative claim.)
+- **Restored 2026-12-16 (SEO content parity):** the full spa treatment descriptions
+  (/spa), spa amenity lines, tennis pro bios (/meet-our-pros), FST description (/fst),
+  amenities descriptions (/amenities), Pebble Creek intro (/kids-programs) and guest policy
+  (/guests) now appear verbatim on the site, with these edits:
+  - Signature Massage: "**Pain-relieving** arnica gel" → "Arnica gel".
+  - Hot Stone Massage: removed "Concentrated heat therapy is designed to increase blood
+    flow throughout the body, promoting optimal healing and reducing stress and anxiety,
+    thereby enhancing mind-body wellness."
+  - Oncology Friendly Facial: removed "…**and is safe to receive during oncology
+    treatment**." (Medical safety claim — needs club/vendor support.)
+  - Ultimate Renewal Wrap: removed "…that **activates your body's detox system**".
+  - Cold Plunge: removed "and boost recovery".
+  - FST: kept the description, fascia explanation, "who can benefit" and four benefits;
+    left out "prevent injuries", "dramatically", pain relief / decreased injury
+    susceptibility, the fibromyalgia / Parkinson's / arthritis line, "guaranteed to move
+    lightly", improved circulation, joint/nerve compression, the cupping inflammation
+    claim and "increase flexibility by up to 52% in your very first session".
+  - Movement Science Center / Ochsner nutrition: kept services and contact; left out
+    "prevent and treat neuromusculoskeletal issues" and the list of medical conditions.
+  - Brett Schwartz bio: left out the sentence naming his spouse and children.
+  - Kept, confirm with vendor: Osmosis Revitapen "stimulating collagen production".
 Kept as reasonable opinion or attributed: "one of the finest in the state", "Unlimited
 Results" headline, award names (years `[TBD]`), member and Google review quotes.
 

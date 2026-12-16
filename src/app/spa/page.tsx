@@ -178,9 +178,12 @@ export default function SpaPage() {
                       key={service.name}
                       className="flex items-baseline justify-between gap-6 border-b border-line py-5 sm:gap-8"
                     >
-                      <div className="flex flex-col gap-1">
-                        <span className="text-body font-medium text-fg">{service.name}</span>
+                      <div className="flex max-w-prose flex-col gap-1">
+                        <h4 className="text-body font-medium text-fg">{service.name}</h4>
                         {service.note && <span className="text-small text-fg-muted">{service.note}</span>}
+                        {service.description && (
+                          <p className="mt-1 text-small text-fg-muted">{service.description}</p>
+                        )}
                       </div>
                       <dl className="flex shrink-0 flex-col items-end gap-1 sm:flex-row sm:gap-6">
                         {service.options.map((opt) => (

@@ -260,8 +260,29 @@ export default function FitnessPage() {
         }}
       >
         <p>
-          Table-based assisted stretching aimed at faster recovery, decreased stress and improved posture. Cupping can be
-          added to any session.
+          Experience the non-aggressive, pain-free method of assisted stretching that is widely used by elite and
+          professional athletes. Fascial Stretch Therapy™ improves your flexibility by decompressing your joints and
+          unwinding the connective tissue.
+        </p>
+        <p>
+          Fascia is a type of connective tissue that surrounds muscles, groups of muscles, blood vessels, and nerves.
+          Lifestyle factors can cause the fascia to become short and tight, which can transmit stress unevenly throughout
+          the body. The fascial stretching technique helps the layers of fascia to become more pliable, which in turn
+          increases range of motion and flexibility as well as improves movement patterns.
+        </p>
+        <p>
+          Who can benefit from assisted stretching? Everyone! FST is the perfect complement to your health regimen,
+          whether you’re a professional, athlete, weekend warrior, or just looking to improve your mobility.
+        </p>
+        <ul className="flex flex-col gap-2 border-l border-line pl-5 text-small">
+          <li>Faster recovery from workouts and training</li>
+          <li>Increased relaxation and decreased stress</li>
+          <li>Improved postural alignment</li>
+          <li>Complements physical therapy, soft tissue management &amp; functional therapy</li>
+        </ul>
+        <p>
+          Looking for more? During a cupping/FST session, the practitioner will utilize various stretching and cupping
+          techniques for the best of both worlds.
         </p>
         <RateTable
           caption="Rates effective November 2025"

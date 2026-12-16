@@ -16,6 +16,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { StatBand } from "@/components/ui/StatBand";
 import {
   amenities,
+  amenitiesIntro,
+  amenityDetails,
   directionsUrl,
   fullAddress,
   hours,
@@ -163,9 +165,17 @@ export default function Home() {
       <section id="amenities" className="tone-stone section-y">
         <div className="container-site">
           <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <SectionHeading eyebrow="Amenities" title="A resort," emphasis="every day." />
+            <SectionHeading eyebrow="Amenities" title="A resort," emphasis="every day." intro={amenitiesIntro} />
           </div>
           <CardRail cards={amenities} label="Amenities" />
+          <dl className="mt-16 grid gap-x-16 border-t border-line sm:grid-cols-2 lg:grid-cols-3">
+            {amenityDetails.map((a) => (
+              <div key={a.title} className="flex flex-col gap-2 border-b border-line py-7">
+                <dt className="font-display text-h3 font-light text-fg">{a.title}</dt>
+                <dd className="text-small text-fg-muted">{a.description}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

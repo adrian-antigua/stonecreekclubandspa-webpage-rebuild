@@ -47,28 +47,28 @@ export const pros: Pro[] = [
     title: "Director of Tennis",
     email: "BrettS@stonecreekclubandspa.com",
     photo: "/images/staff/brett-schwartz.jpg",
-    bio: "Current USTA Southern Delegate and former USTA Southern President and CEO. Brett coached at LSU, Tulane and UL Lafayette, is a USPTA Master Professional, has coached 22 players who went on to play college tennis, and was inducted into the Louisiana Tennis Hall of Fame.",
+    bio: "Brett Schwartz is the current USTA Southern Delegate and Director of Tennis at Stone Creek Club and Spa. Previously, he served as USTA Southern President and CEO, holding several national and sectional leadership roles. Brett coached at LSU, Tulane, and UL Lafayette, earning recognition as Collegiate Head Coach of the Year and ITA Region III Assistant Coach of the Year. He co-authored “Competitive Tennis: Climbing the NTRP Ladder.” Brett has won multiple USPTA and USTA awards, is a USPTA Master Professional, and has coached 22 players who went on to play college tennis. He was inducted into the Louisiana Tennis Hall of Fame.",
   },
   {
     name: "Patrick Lewis",
     title: "Tennis Professional",
     email: "PatrickL@stonecreekclubandspa.com",
     photo: "/images/staff/patrick-lewis.jpg",
-    bio: "With Stone Creek for 10 years, Patrick played Division and Club Tennis in Germany and competed on the satellite tour. He works with players of all skill levels, from beginners to advanced, and coaches juniors at all levels.",
+    bio: "Patrick has been with Stone Creek Club and Spa for 10 years. He has played Division and Club Tennis in Germany and has also competed on the satellite tour. With an extensive teaching background, Patrick works with players of all skill levels, from beginners to advanced, and he also coaches juniors at all levels. His main goal is to help everyone reach their full potential. Patrick brings a great deal of positivity and energy to the club, and he aims to encourage everyone to grow and develop a love for the game.",
   },
   {
     name: "Nadia Hitzman",
     title: "Tennis Professional",
     email: "NadiaH@stonecreekclubandspa.com",
     photo: "/images/staff/nadia-hitzman.jpg",
-    bio: "Nadia trained at the John Newcombe Tennis Academy and competed at Southeastern Louisiana University before coaching at Avila Golf and Country Club in Tampa. Now back home, she teaches beginners and experienced players alike.",
+    bio: "Tennis has played a major role in Nadia’s life since she began playing at the age of 12. Her passion for the sport led her to train at the prestigious John Newcombe Tennis Academy during part of her high school years. She continued her tennis journey at Southeastern Louisiana University, where she competed at the collegiate level. After graduating, Nadia transitioned into coaching, most recently teaching at the Avila Golf and Country Club in Tampa, Florida. Now back home, Nadia is grateful for the opportunity to share her love for the game with the community that helped shape her. Whether working with beginners or experienced players, she looks forward to helping others grow their skills, enjoy the game, and make lasting memories on the court.",
   },
   {
     name: "Mark Dominguez",
     title: "Tennis Professional",
     email: "MarkD@stonecreekclubandspa.com",
     photo: "/images/staff/mark-dominguez.jpg",
-    bio: "A USPTA-certified professional since 1998 with more than 25 years of teaching and leadership experience. Mark played No. 1 singles at the University of New Orleans on scholarship and spent 26 years as a Director of Tennis.",
+    bio: "With more than 25 years of teaching and leadership experience, Mark Dominguez brings an extensive background in competitive tennis and player development to Stone Creek. A USPTA-certified professional since 1998, Mark grew up in Gulfport, Mississippi, where he was a Top 10-ranked junior player in the South and received the Mississippi Tennis Association’s Moore Sportsmanship Award. Mark continued his tennis career at the University of New Orleans on a four-year scholarship, competing at the No. 1 singles position and earning both team and conference sportsmanship honors. Following college, Mark worked as a teaching professional at the Hilton River Center and The Beach Club in Metairie, where he and his doubles partner became the No. 1 ranked team in Louisiana. He then spent 26 years at a local tennis club, serving as Director of Tennis. Mark brings decades of playing, coaching, and leadership experience to Stone Creek and looks forward to helping players of all levels improve their game.",
   },
 ];
 

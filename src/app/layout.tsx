@@ -24,7 +24,7 @@ const dmSans = DM_Sans({
 const home = pageMeta({
   title: "Stone Creek Club & Spa — Fitness, Tennis & Spa in Covington, LA",
   description:
-    "The Northshore Sports Resort in Covington, LA: 19 lit tennis and pickleball courts, 75+ weekly fitness classes, a full-service spa, two saltwater pools, café and childcare.",
+    "The Northshore Sports Resort in Covington, LA: 19 lit courts, 75+ weekly classes, a full-service spa, two saltwater pools, a café and childcare.",
   path: "/",
   image: "/images/aerial-clubhouse-courts-dusk.jpg",
   imageAlt: "Aerial view of Stone Creek Club & Spa's clubhouse, pools and tennis courts at dusk in Covington, Louisiana",
