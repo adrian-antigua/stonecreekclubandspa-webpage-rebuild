@@ -11,9 +11,10 @@ type HeroLoopProps = {
 };
 
 /**
- * Silent, self-hosted background loop (the live site's own header footage). It's in the
- * server HTML with autoplay, so the browser starts it before React hydrates. Hidden by CSS
- * when the visitor prefers reduced motion; paused when Save-Data is on.
+ * Silent, self-hosted background loop (the live site's own header footage). The hero photo
+ * underneath is the first paint; the video's source is attached only after the page has
+ * loaded and the browser is idle, so it never competes with the photo, fonts or scripts.
+ * Not loaded at all when the visitor prefers reduced motion or has Save-Data on.
  */
 export function HeroLoop({ src, poster, playbackRate = 0.6 }: HeroLoopProps) {
   const ref = useRef<HTMLVideoElement>(null);
@@ -29,12 +30,36 @@ export function HeroLoop({ src, poster, playbackRate = 0.6 }: HeroLoopProps) {
   useEffect(() => {
     const v = ref.current;
     if (!v) return;
-    applyRate();
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (saveData || reduce) v.pause();
+    if (saveData || reduce) return;
+
+    let idleId: number | undefined;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const start = () => {
+      v.src = src;
+      applyRate();
+      void v.play().catch(() => setPaused(true));
+    };
+    const whenIdle = () => {
+      if ("requestIdleCallback" in window) idleId = window.requestIdleCallback(start, { timeout: 2000 });
+      else timer = setTimeout(start, 200);
+    };
+    if (document.readyState === "complete") whenIdle();
+    else window.addEventListener("load", whenIdle, { once: true });
+
+    return () => {
+      window.removeEventListener("load", whenIdle);
+      if (idleId !== undefined) window.cancelIdleCallback(idleId);
+      if (timer) clearTimeout(timer);
+      v.pause();
+      v.removeAttribute("src");
+      v.load();
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [playbackRate]);
+  }, [src]);
+
+  useEffect(applyRate, [playbackRate]);
 
   function toggle() {
     const v = ref.current;
@@ -54,13 +79,11 @@ export function HeroLoop({ src, poster, playbackRate = 0.6 }: HeroLoopProps) {
         ref={ref}
         aria-hidden
         tabIndex={-1}
-        src={src}
         poster={poster}
-        autoPlay
         muted
         loop
         playsInline
-        preload="auto"
+        preload="none"
         data-rate={playbackRate}
         onLoadedMetadata={applyRate}
         onPlay={applyRate}
