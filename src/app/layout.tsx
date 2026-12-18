@@ -1,24 +1,30 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { Footer } from "@/components/ui/Footer";
 import { Nav } from "@/components/ui/Nav";
 import { ToastProvider } from "@/components/ui/Toast";
 import { localBusinessJsonLd, pageMeta, siteUrl } from "@/content/seo";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
+/**
+ * Self-hosted fonts (SIL Open Font License), served from this site — no request to Google
+ * at build time or in the visitor's browser. Variable files, Latin subset (covers é, ’, —, ™).
+ */
+const cormorant = localFont({
   variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  style: ["normal", "italic"],
+  src: [
+    { path: "./fonts/cormorant-garamond-latin.woff2", weight: "300 500", style: "normal" },
+    { path: "./fonts/cormorant-garamond-italic-latin.woff2", weight: "300 500", style: "italic" },
+  ],
   display: "swap",
+  fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
-const dmSans = DM_Sans({
+const dmSans = localFont({
   variable: "--font-dm-sans",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  src: [{ path: "./fonts/dm-sans-latin.woff2", weight: "400 500", style: "normal" }],
   display: "swap",
+  fallback: ["system-ui", "Helvetica Neue", "Arial", "sans-serif"],
 });
 
 const home = pageMeta({
