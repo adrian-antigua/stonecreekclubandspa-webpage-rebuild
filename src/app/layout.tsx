@@ -20,11 +20,22 @@ const cormorant = localFont({
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
-const dmSans = localFont({
-  variable: "--font-dm-sans",
-  src: [{ path: "./fonts/dm-sans-latin.woff2", weight: "400 500", style: "normal" }],
+/**
+ * Copy font. The brand manual specifies Calibri / Calibri Bold. Calibri is licensed by
+ * Microsoft and can't be served from a website, so the site serves Carlito — the open-source
+ * (SIL OFL) font drawn to Calibri's exact metrics. Visitors who have Calibri installed see
+ * Calibri itself (see --font-sans in globals.css); everyone else sees Carlito, same layout.
+ * The bold file also answers weight 500, so "medium" text renders as Calibri Bold.
+ */
+const carlito = localFont({
+  variable: "--font-carlito",
+  src: [
+    { path: "./fonts/carlito-latin-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/carlito-latin-400-italic.woff2", weight: "400", style: "italic" },
+    { path: "./fonts/carlito-latin-700.woff2", weight: "500 700", style: "normal" },
+  ],
   display: "swap",
-  fallback: ["system-ui", "Helvetica Neue", "Arial", "sans-serif"],
+  fallback: ["Calibri", "Segoe UI", "Helvetica Neue", "Arial", "sans-serif"],
 });
 
 const home = pageMeta({
@@ -49,7 +60,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${dmSans.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${carlito.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <script
           type="application/ld+json"

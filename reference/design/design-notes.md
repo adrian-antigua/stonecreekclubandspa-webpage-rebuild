@@ -10,7 +10,7 @@ alternating dark/light section tones, `01 ——— Label` numbered eyebrows, he
 italic closing phrase, square tracked buttons, hairline numbered link lists, full-bleed photo
 bands, a numbered full-screen menu, a closing band above the footer, and a hairline scroll
 cue. Its black/steel palette and Anton/Montserrat type were *not* adopted — Stone Creek keeps
-slate/stone/sky and Cormorant Garamond + DM Sans. See CLAUDE.md "Layout system".
+slate/stone/sky (brand manual PMS 542 / 544 / Cool Grey 8) and Cormorant Garamond + Calibri (Carlito). See CLAUDE.md "Layout system".
 
 ## Closest reference: Tengile MalaMala
 Stone Creek is literally a resort on wetlands with pines. Tengile's deep-green anchor,

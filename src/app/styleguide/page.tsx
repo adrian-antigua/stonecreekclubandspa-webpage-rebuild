@@ -33,13 +33,13 @@ const swatches = [
     { token: "stone-50", hex: "#F4EFE7", use: "Page ground", className: "bg-stone-50" },
     { token: "stone-100", hex: "#ECE5DA", use: "Alternate ground, cards", className: "bg-stone-100" },
     { token: "stone-300", hex: "#D8CEBF", use: "Hairlines, input borders", className: "bg-stone-300" },
-    { token: "warmgray-500", hex: "#8C857B", use: "Placeholders, decorative", className: "bg-warmgray-500", dark: true },
-    { token: "warmgray-700", hex: "#5F5950", use: "Body text on stone", className: "bg-warmgray-700", dark: true },
+    { token: "coolgray-500", hex: "#A0A0A5", use: "PMS Cool Grey 8 — wordmark, decorative", className: "bg-coolgray-500", dark: true },
+    { token: "coolgray-700", hex: "#5A5B61", use: "Body text on stone (Cool Grey, deepened for AA)", className: "bg-coolgray-700", dark: true },
   ] },
   { group: "Accent — use sparingly", items: [
-    { token: "sky-300", hex: "#A9D2EE", use: "Accents + focus on dark", className: "bg-sky-300" },
-    { token: "sky-500", hex: "#5B9FD3", use: "Logo blue — rules, icons only", className: "bg-sky-500" },
-    { token: "sky-700", hex: "#2C6898", use: "Links + focus on light", className: "bg-sky-700", dark: true },
+    { token: "sky-300", hex: "#ACD6F2", use: "PMS 544 — accents + focus on dark", className: "bg-sky-300" },
+    { token: "sky-500", hex: "#55A0D6", use: "PMS 542 — logo blue, rules + icons only", className: "bg-sky-500" },
+    { token: "sky-700", hex: "#2C6898", use: "PMS 542 deepened — links + focus on light", className: "bg-sky-700", dark: true },
   ] },
 ];
 
@@ -49,10 +49,10 @@ const typeScale = [
   { name: "h2", spec: "Cormorant 400 · clamp(32–52px)", sample: "Where Tennis Thrives", className: "font-display text-h2" },
   { name: "h3", spec: "Cormorant 500 · clamp(24–30px)", sample: "Escape to The Spa at Stone Creek", className: "font-display text-h3 font-medium" },
   { name: "quote", spec: "Cormorant italic 400 · clamp(28–48px)", sample: "From the moment you walk in, you know you're somewhere special.", className: "font-display text-quote italic" },
-  { name: "body-lg", spec: "DM Sans 400 · 20px / 1.6", sample: "Whether you're short on time or want to spend the entire day, Stone Creek is the place to forget your stresses and achieve your goals!", className: "text-body-lg text-warmgray-700" },
-  { name: "body", spec: "DM Sans 400 · 17px / 1.7", sample: "Stone Creek is surrounded by lush green space bordering on natural wetlands, designed to bring you closer to nature in the practice of mind and body fitness.", className: "text-body text-warmgray-700" },
-  { name: "small", spec: "DM Sans 400 · 14px / 1.5", sample: "1201 Ochsner Blvd, Covington, LA 70433 · 985.801.7100", className: "text-small text-warmgray-700" },
-  { name: "eyebrow", spec: "DM Sans 500 · 12px · caps · +0.22em", sample: "Unlimited Classes – Unlimited Results", className: "eyebrow text-slate-600" },
+  { name: "body-lg", spec: "Calibri · 22px / 1.6", sample: "Whether you're short on time or want to spend the entire day, Stone Creek is the place to forget your stresses and achieve your goals!", className: "text-body-lg text-coolgray-700" },
+  { name: "body", spec: "Calibri · 19px / 1.7", sample: "Stone Creek is surrounded by lush green space bordering on natural wetlands, designed to bring you closer to nature in the practice of mind and body fitness.", className: "text-body text-coolgray-700" },
+  { name: "small", spec: "Calibri · 15px / 1.5", sample: "1201 Ochsner Blvd, Covington, LA 70433 · 985.801.7100", className: "text-small text-coolgray-700" },
+  { name: "eyebrow", spec: "Calibri Bold · 12px · caps · +0.22em", sample: "Unlimited Classes – Unlimited Results", className: "eyebrow text-slate-600" },
 ];
 
 const spacing = [
@@ -75,7 +75,7 @@ function GuideSection({ id, index, title, note, children, className }: { id: str
             <span className="eyebrow text-sky-700">{index}</span>
             {title}
           </h2>
-          {note && <p className="max-w-md text-small text-warmgray-700">{note}</p>}
+          {note && <p className="max-w-md text-small text-coolgray-700">{note}</p>}
         </div>
         {children}
       </div>
@@ -115,7 +115,7 @@ export default function StyleguidePage() {
           <SectionHeading
             eyebrow="Design system"
             title="Stone Creek, in tokens and components"
-            intro="Palette derived from the logo’s sky-blue water mark and warm-gray wordmark, anchored on a deep blue slate. Every component below uses real content from reference/content.md."
+            intro="Palette from the club’s Logo Spec Sheet — PMS 542, PMS 544 and PMS Cool Grey 8 — anchored on a deep blue slate. Every component below uses real content from reference/content.md."
           />
         </div>
       </div>
@@ -132,8 +132,8 @@ export default function StyleguidePage() {
                       <span className={cn("font-display text-h3", s.dark ? "text-stone-50" : "text-slate-950")}>Aa</span>
                     </div>
                     <p className="mt-3 text-small font-medium">{s.token}</p>
-                    <p className="text-small tabular-nums text-warmgray-700">{s.hex}</p>
-                    <p className="text-small text-warmgray-700">{s.use}</p>
+                    <p className="text-small tabular-nums text-coolgray-700">{s.hex}</p>
+                    <p className="text-small text-coolgray-700">{s.use}</p>
                   </li>
                 ))}
               </ul>
@@ -142,13 +142,13 @@ export default function StyleguidePage() {
         </div>
       </GuideSection>
 
-      <GuideSection id="type" index="02" title="Typography" note="Cormorant Garamond for display, DM Sans for everything you read. Sizes are fluid between 375px and 1440px.">
+      <GuideSection id="type" index="02" title="Typography" note="Cormorant Garamond for display; Calibri, the brand manual’s copy font, for everything you read (served as Carlito, its open-source metric twin). Sizes are fluid between 375px and 1440px.">
         <ul className="flex flex-col divide-y divide-stone-300">
           {typeScale.map((t) => (
             <li key={t.name} className="grid gap-4 py-8 lg:grid-cols-12 lg:gap-10">
               <div className="lg:col-span-3">
                 <p className="text-small font-medium">{t.name}</p>
-                <p className="text-small text-warmgray-700">{t.spec}</p>
+                <p className="text-small text-coolgray-700">{t.spec}</p>
               </div>
               <p className={cn("text-balance lg:col-span-9", t.className)}>{t.sample}</p>
             </li>
@@ -161,7 +161,7 @@ export default function StyleguidePage() {
           {spacing.map((s) => (
             <li key={s.name} className="border-t border-slate-950 pt-4">
               <p className="text-small font-medium">{s.name}</p>
-              <p className="text-small text-warmgray-700">{s.value}</p>
+              <p className="text-small text-coolgray-700">{s.value}</p>
             </li>
           ))}
         </ul>
@@ -169,7 +169,7 @@ export default function StyleguidePage() {
           {[4, 8, 12, 16, 24, 32, 48, 64, 96, 128].map((px) => (
             <div key={px} className="flex flex-col items-center gap-2">
               <div className="w-4 bg-sky-500" style={{ height: px }} />
-              <span className="text-[11px] tabular-nums text-warmgray-700">{px}</span>
+              <span className="text-[11px] tabular-nums text-coolgray-700">{px}</span>
             </div>
           ))}
         </div>

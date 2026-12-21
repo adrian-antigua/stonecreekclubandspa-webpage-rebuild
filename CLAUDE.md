@@ -44,9 +44,9 @@ luxury-hospitality system as the references, tuned for a Louisiana resort:
 1. **Full-bleed cinematic hero** — the virtual-tour video or a wide property/courts shot,
    2–4 word uppercase serif headline, one line, one CTA, scroll cue.
 2. **Editorial typography** — serif display (Fraunces / Cormorant Garamond / Playfair) +
-   clean sans body (DM Sans / Inter). Large scale, generous leading, tracked uppercase
+   clean sans body — Calibri per the club brand manual (served as Carlito). Large scale, generous leading, tracked uppercase
    eyebrows.
-3. **Palette** — Derive from the logo in reference/brand/ — sky blue and warm gray.
+3. **Palette** — From the club Logo Spec Sheet: PMS 542 / PMS 544 sky blues and PMS Cool Grey 8.
    Anchor: a deep slate or navy that the sky blue sits on; neutral: warm stone/cream;
    accent: the logo's sky blue, used sparingly. Clay-court terracotta may appear only in
    photography. No pure black, no pure white, no SaaS blue.

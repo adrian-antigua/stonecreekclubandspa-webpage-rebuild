@@ -2,8 +2,9 @@
 
 /*
  * Stone Creek design tokens.
- * Palette is derived from the logo: sky-blue water mark + warm-gray wordmark,
- * anchored on a deep blue slate. Tailwind's default palette is reset so only
+ * Palette follows the club's Logo Spec Sheet (brand manual): PMS 542 sky blue,
+ * PMS 544 light blue and PMS Cool Grey 8, anchored on a deep blue slate. Hex values
+ * are sampled from the manual's own swatches. Tailwind's default palette is reset so only
  * brand colors exist (no pure black / pure white).
  */
 @theme inline {
@@ -19,13 +20,14 @@
   --color-stone-100: #ece5da;
   --color-stone-300: #d8cebf;
 
-  /* Warm gray (logo wordmark) */
-  --color-warmgray-500: #8c857b;
-  --color-warmgray-700: #5f5950;
+  /* Cool grey — PMS Cool Grey 8 (logo wordmark); 700 is a deeper step for AA body text */
+  --color-coolgray-500: #a0a0a5;
+  --color-coolgray-700: #5a5b61;
 
-  /* Accent — the logo's sky blue, used sparingly */
-  --color-sky-300: #a9d2ee;
-  --color-sky-500: #5b9fd3;
+  /* Accent — the logo's blues, used sparingly.
+     300 = PMS 544, 500 = PMS 542, 700 = PMS 542 deepened for AA text on light grounds */
+  --color-sky-300: #acd6f2;
+  --color-sky-500: #55a0d6;
   --color-sky-700: #2c6898;
 
   /* Functional — form validation only */
@@ -48,9 +50,9 @@
 
   /* Type families (set by next/font in layout.tsx) */
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+  --font-sans: Calibri, var(--font-carlito), "Segoe UI", system-ui, sans-serif;
 
-  /* Type scale */
+  /* Type scale. Copy sizes allow for Calibri's small x-height (reads ~1px smaller than most sans). */
   --text-display-xl: clamp(3rem, 8vw, 7.5rem);
   --text-display-xl--line-height: 0.95;
   --text-display-xl--letter-spacing: 0.04em;
@@ -62,11 +64,11 @@
   --text-h3--line-height: 1.2;
   --text-quote: clamp(1.75rem, 3.4vw, 3rem);
   --text-quote--line-height: 1.25;
-  --text-body-lg: 1.25rem;
+  --text-body-lg: 1.375rem;
   --text-body-lg--line-height: 1.6;
-  --text-body: 1.0625rem;
+  --text-body: 1.1875rem;
   --text-body--line-height: 1.7;
-  --text-small: 0.875rem;
+  --text-small: 0.9375rem;
   --text-small--line-height: 1.5;
   --text-eyebrow: 0.75rem;
   --text-eyebrow--line-height: 1.4;
@@ -117,7 +119,7 @@
     --t-bg: var(--color-stone-50);
     --t-surface: var(--color-stone-100);
     --t-fg: var(--color-slate-950);
-    --t-muted: var(--color-warmgray-700);
+    --t-muted: var(--color-coolgray-700);
     --t-em: var(--color-sky-700);
     --t-accent: var(--color-slate-950);
     --t-on-accent: var(--color-stone-50);
@@ -129,7 +131,7 @@
     --t-bg: var(--color-stone-100);
     --t-surface: var(--color-stone-50);
     --t-fg: var(--color-slate-950);
-    --t-muted: var(--color-warmgray-700);
+    --t-muted: var(--color-coolgray-700);
     --t-em: var(--color-sky-700);
     --t-accent: var(--color-slate-950);
     --t-on-accent: var(--color-stone-50);
