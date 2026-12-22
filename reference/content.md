@@ -311,8 +311,8 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
     Active Aging *(club, 2026-12-22)*
   - John DeLucca — Level 1 CPT, NASM-CPT — Strength Training, Active Aging *(club, 2026-12-22)*
   - Nicole Richard — Fitness Coordinator — Level 2 CPT, ACE-CPT — specializations `[TBD]`;
-    email `[TBD]` *(added by the club 2026-12-22; headshot supplied, 228×256, saved as
-    `public/images/trainers/nicole-richard.jpg` — a larger original would look sharper)*
+    email `[TBD]` *(added by the club 2026-12-22; full-size headshot supplied,
+    cropped square to 800×800 as `public/images/trainers/nicole-richard.jpg`)*
   - Tyler Green — Level 1 CPT, NASM-CPT, FMS; FST Level 1; Firefighter — Strength
     Training, Active Aging
   - *Added 2026-12-11 from /personal_training (12 trainers listed).* Headshots (400×400,
@@ -732,7 +732,7 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
 | shift-studio-bikes-wide.jpg | Supplied by the club 2026-12-22 | Renovated SHIFT studio: rows of Stages bikes under blue chevron light lines, mirrors and plyo boxes |
 | shift-studio-cycle-strength.jpg | Supplied by the club 2026-12-22 | SHIFT studio: strength rack and benches on the left, Stages bikes on the right |
 | shift-studio-strength-racks.jpg | Supplied by the club 2026-12-22 | SHIFT strength wall: two Eleiko racks, benches, bumper plates, kettlebells and med balls |
-| trainers/nicole-richard.jpg | Supplied by the club 2026-12-22 | Headshot, Nicole Richard (228×256) |
+| trainers/nicole-richard.jpg | Supplied by the club 2026-12-22 | Headshot, Nicole Richard (1781×2000 original, cropped 800×800) |
 | spa-guest-robe-smoothie.jpg | site /spa · `082.jpg` | Guest in a white robe sipping a smoothie beside the whirlpool |
 
 **Video loops** (`public/videos/`, from the live site's Mux-hosted page-header videos, 1200×674, silent loops):
