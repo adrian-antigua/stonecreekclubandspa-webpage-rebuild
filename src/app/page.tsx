@@ -44,7 +44,7 @@ const experience = [
   },
   {
     title: "Fitness & Group Classes",
-    description: "75+ complimentary classes every week across 4 studios, plus Pilates, FITCORE and personal training.",
+    description: "80+ complimentary classes every week across 5 studios, plus Pilates, FITCORE and personal training.",
     href: "/fitness",
   },
   {

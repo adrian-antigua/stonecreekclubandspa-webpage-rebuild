@@ -40,7 +40,7 @@ const policyNotes = [
     title: "Youth Access",
     body: [
       "Adult-only hours on the fitness floor, cardio floor and basketball court: Monday–Friday 11:00 AM–1:00 PM and Monday–Thursday 5:30–7:00 PM.",
-      "Members 14–17 may enter the club unescorted. Members 13 and under must be checked in and supervised by an adult; ages 11–13 may use the strength and cardio floors during Family Workout Times (Thursday 7 PM–close, Friday 2 PM–close, Saturday & Sunday 1 PM–close) after completing YEP training.",
+      "Members 14–17 may enter the club unescorted. Members 13 and under must be checked in and supervised by an adult; ages 11–13 may use the strength and cardio floors during Family Workout Times (Wednesday & Thursday 7 PM–close, Friday 1 PM–close, Saturday & Sunday 12 PM–close) after completing YEP training.",
     ],
   },
   {

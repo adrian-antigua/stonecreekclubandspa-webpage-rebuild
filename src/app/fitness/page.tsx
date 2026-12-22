@@ -32,7 +32,7 @@ import {
 export const metadata: Metadata = pageMeta({
   title: "Fitness Center & Classes in Covington, LA",
   description:
-    "Two floors of strength and cardio, 75+ weekly group fitness classes, Pilates Reformer, SHIFT cycling and personal training at Stone Creek in Covington, LA.",
+    "Two floors of strength and cardio, 80+ weekly group fitness classes, Pilates Reformer, SHIFT cycling and personal training at Stone Creek in Covington, LA.",
   path: "/fitness",
   image: "/images/group-fitness-barbell-class.jpg",
   imageAlt: "A group strength class at Stone Creek Club & Spa in Covington, Louisiana",
@@ -77,7 +77,7 @@ export default function FitnessPage() {
                 health club.
               </p>
               <p className="text-body">
-                More than 120 pieces of strength and cardio equipment, 75+ complimentary group classes a week across four
+                More than 120 pieces of strength and cardio equipment, 80+ complimentary group classes a week across five
                 studios, and private and small group training.
               </p>
             </Reveal>
@@ -143,11 +143,11 @@ export default function FitnessPage() {
               id="gf-title"
               title="Unlimited Classes – Unlimited"
               emphasis="Results"
-              intro="Over 77 complimentary classes each week, designed to energize, challenge, and inspire every fitness level — complimentary for members 14 and older."
+              intro="Over 80 complimentary classes each week, designed to energize, challenge, and inspire every fitness level — complimentary for members 14 and older."
             />
             <dl className="grid gap-6 sm:grid-cols-2 lg:col-span-6 lg:pt-10">
               <div className="flex flex-col gap-3 border-t border-fg pt-5">
-                <dt className="eyebrow text-fg-muted">Four studios</dt>
+                <dt className="eyebrow text-fg-muted">Five studios</dt>
                 <dd>
                   <ul className="flex flex-col gap-1 text-body text-fg">
                     {studios.map((s) => (
@@ -183,7 +183,7 @@ export default function FitnessPage() {
           <aside className="flex flex-col gap-3 border-l-2 border-rule bg-surface px-6 py-5 md:flex-row md:items-baseline md:gap-8">
             <p className="eyebrow shrink-0 text-em">New — SHIFT Studio</p>
             <p className="text-body text-fg-muted">
-              The cycling studio is now SHIFT, a cycle + strength studio for Stages Cycling and small-group SHIFT Strength.{" "}
+              The cycling studio has been renovated as SHIFT, a cycle + strength studio for Stages Cycling and small-group SHIFT Strength.{" "}
               <a href="#shift" className={linkClass}>
                 How SHIFT works →
               </a>
@@ -345,6 +345,7 @@ export default function FitnessPage() {
                 </div>
                 <div className="flex flex-col gap-2">
                   <h3 className="font-display text-h3 font-normal leading-tight text-fg">{t.name}</h3>
+                  {t.title && <p className="eyebrow text-fg">{t.title}</p>}
                   <p className="text-small text-fg-muted">{t.credentials}</p>
                   {t.focus && <p className="eyebrow mt-1 leading-relaxed text-em">{t.focus}</p>}
                   {t.email && (

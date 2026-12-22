@@ -10,7 +10,7 @@ matches the property could look like.
 The current site is a HubSpot template: stock blocks, a logo that's a 350px PNG, class
 schedules and menus as linked PDFs, and most section copy identical across pages. The
 business is a genuine resort — 19 lit courts, two saltwater pools, a full-service spa with
-a Vichy shower, a café, a childcare center, 75+ weekly classes, adult-only locker rooms with
+a Vichy shower, a café, a childcare center, 80+ weekly classes, adult-only locker rooms with
 cold plunge and eucalyptus wet sauna. The redesign's job is to make the site feel like
 turning onto the property.
 
@@ -86,14 +86,14 @@ dumbbell photos, HubSpot-style stacked full-width color bands.
 
 ## Site map
 - `/` Home — hero ("YOUR EVERYDAY GETAWAY"), intro, stat band (19 courts / 2 pools /
-  75+ classes / since 2009), amenity rail, three alternating sections (Tennis, The Spa,
+  80+ classes / since 2009), amenity rail, three alternating sections (Tennis, The Spa,
   Family & Pebble Creek), video (virtual tour), pull quote, membership CTA, location strip.
 - `/membership` — "Everyday Getaway" intro; Individual / Couple / Family as editorial
   cards with real rates and enrollment fees; New Member Benefits list; month-to-month
   promise; Member Services team grid (6 people, photos as placeholders unless provided);
   TrainAway passport note; schedule-a-visit DemoForm.
 - `/fitness` — floor description (two-story windows, pine ceilings, equipment brands),
-  Group Fitness (75+ classes, 4 studios), FITCORE/Pilates, Fascial Stretch Therapy,
+  Group Fitness (80+ classes, 5 studios), FITCORE/Pilates, Fascial Stretch Therapy,
   Personal Training. Schedule as filterable table from static JSON, labeled sample.
 - `/tennis` — "Where Tennis Thrives": 9 clay Hydro-Courts, 5 hard courts, 4 pickleball,
   practice court, 12,000W lighting; Adult / Junior / Pickleball / Meet Our Pros sections;

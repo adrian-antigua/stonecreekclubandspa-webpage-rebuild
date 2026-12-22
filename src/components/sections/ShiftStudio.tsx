@@ -70,6 +70,39 @@ export function ShiftStudio({ number }: { number: string }) {
           </Reveal>
         </div>
 
+        {/* The renovated studio */}
+        <div className="grid gap-4 lg:grid-cols-12 lg:gap-6">
+          <Reveal className="relative aspect-[4/3] overflow-hidden lg:col-span-8 lg:row-span-2 lg:aspect-auto">
+            <Image
+              src="/images/shift-studio-bikes-wide.jpg"
+              alt="The renovated SHIFT studio: rows of Stages bikes facing blue chevron light lines, with lit mirrors and plyo boxes along the far wall"
+              fill
+              sizes="(min-width: 1024px) 60vw, 100vw"
+              className="object-cover"
+            />
+          </Reveal>
+          <div className="grid grid-cols-2 gap-4 lg:col-span-4 lg:grid-cols-1 lg:gap-6">
+            <Reveal delay={100} className="relative aspect-[4/3] overflow-hidden">
+              <Image
+                src="/images/shift-studio-strength-racks.jpg"
+                alt="SHIFT strength wall: two Eleiko racks with benches, bumper plates, kettlebells and medicine balls"
+                fill
+                sizes="(min-width: 1024px) 30vw, 50vw"
+                className="object-cover"
+              />
+            </Reveal>
+            <Reveal delay={200} className="relative aspect-[4/3] overflow-hidden">
+              <Image
+                src="/images/shift-studio-cycle-strength.jpg"
+                alt="Strength rack and adjustable benches beside a row of Stages bikes in the SHIFT studio"
+                fill
+                sizes="(min-width: 1024px) 30vw, 50vw"
+                className="object-cover"
+              />
+            </Reveal>
+          </div>
+        </div>
+
         {/* Two tracks */}
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-16">
           <Reveal>

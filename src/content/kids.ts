@@ -79,6 +79,6 @@ export const youthAccess = [
   },
 ];
 
-export const familyWorkoutTimes = "Thursday 7 PM–close · Friday 2 PM–close · Saturday & Sunday 1 PM–close";
+export const familyWorkoutTimes = "Wednesday & Thursday 7 PM–close · Friday 1 PM–close · Saturday & Sunday 12 PM–close";
 
 export const swimLessonsUrl = "https://teamsafewater.com/events/stone-creek-swim-lessons";

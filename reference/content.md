@@ -39,17 +39,17 @@
 
 ### Conflicts — resolved for the site (sources disagreed as published on 2026-10-15)
 - **Pickleball courts → use 4.** (Also published: 5 on home and /premier-club, 7 in Member Guide PDF.)
-- **Group fitness studios → use 4.** (Also published: 5 on /premier-club.)
-- **Weekly classes → use 75+.** (Also published: "over 77" on /group-fitness.)
+- **Group fitness studios → 5.** *Confirmed by the club 2026-12-22.* (Earlier site used 4; /premier-club said 5.)
+- **Weekly classes → 80+.** *Confirmed by the club 2026-12-22 ("over 80").* (Previously published: 75+, "over 77" on /group-fitness.)
 - **Spa package names → "Signature Creekside Retreat" ($480) and "Creekside Renewal Ritual"
   ($470)** (Spa Menu PDF names, so the two are distinct). (Also published: /spa calls both
   "Signature Creekside Retreat".)
 - **Courts → use "14 tennis courts (9 clay Hydro-Courts, 5 hard) + 4 pickleball + 1 lighted
   practice court = 19 courts total."** (Also published: home and Member Guide give only
   "14 tournament-quality tennis courts".)
-- **Family Workout Times → use the website's: Thu 7 PM–close, Fri 2 PM–close, Sat & Sun
-  1 PM–close.** (Also published: Member Guide PDF says Wed & Thu 7 PM–close, Fri 1 PM–close,
-  Sat & Sun 12 PM–close.)
+- **Family Workout Times → the Member Guide's is current: Wed & Thu 7 PM–close, Fri 1 PM–close,
+  Sat & Sun 12 PM–close.** *Confirmed by the club 2026-12-22.* (The old website's Thu 7 PM,
+  Fri 2 PM, Sat & Sun 1 PM is out of date.)
 
 ## Hours
 **Club:** Mon–Thu 4:45 AM–9:00 PM · Fri 4:45 AM–8:00 PM · Sat 7:00 AM–6:00 PM · Sun 8:00 AM–6:00 PM
@@ -150,7 +150,7 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
   4 pickleball + 1 lighted practice court = 19 courts total
 - **25 Meters** — 6-lane heated saltwater lap pool + resort-style pool with zero-entry
   beach and spray features
-- **75+ Classes** — complimentary weekly group fitness across 4 studios
+- **80+ Classes** — complimentary weekly group fitness across 5 studios
 - **Since 2009**
 - **6 weeks–13 years** — Pebble Creek childcare age range
 - Other usable numbers: **120+** pieces of strength and cardio equipment *(Member Guide
@@ -192,22 +192,21 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 - First floor strength: free weights, Hammer Strength, Matrix, TechnoGym selectorized,
   cable systems, functional space
 - Second floor cardio: Woodway, FreeMotion, Precor, Matrix, Jacob's Ladder
-- 75+ complimentary group classes/week; four studios; private and small group training
+- 80+ complimentary group classes/week; five studios; private and small group training
 - "combines the intimate, personalized feel of boutique studios with the expansive variety
   and amenities of a premier health club"
 - Sub-programs: Group Fitness · FITCORE / Pilates · Fascial Stretch Therapy · Personal
   Training (nationally certified; Pilates and TRX instructors)
 - **Fitness Director:** Elise Stolzle — EliseS@StoneCreekClubandSpa.com *(PT and FST
   brochures)*
-- **Pilates Coordinator:** Maureen — MaureenJ@StoneCreekClubandSpa.com (last name
-  `[TBD]`)
+- **Pilates Coordinator:** Maureen Jeansonne — MaureenJ@StoneCreekClubandSpa.com *(last name confirmed by the club 2026-12-22)*
 - 24-hour cancellation policy on personal training and Pilates Reformer; late cancel /
   no-show = full charge.
 
 ### Group Fitness (/group-fitness)
-- Use **75+ complimentary classes each week** (see Conflicts; this page itself says "over 77").
-- **Four studios:** Mind Body Studio · Spin Studio · Pilates Reformer Studio ·
-  Cardio/Strength Studio. Classes complimentary for members 14+.
+- Use **over 80 complimentary classes each week** (club, 2026-12-22).
+- **Five studios** (club, 2026-12-22): Mind Body Studio · SHIFT Cycle + Strength Studio (the renovated
+  Spin Studio) · Pilates Reformer Studio · Cardio/Strength Studio · fifth name `[TBD]`. Classes complimentary for members 14+.
 - **Class formats:** Aqua Fitness · Barre Burn · Bells & Bands · BodyCombat™ ·
   BodyBalance™ · BodyPump™ · Boxing Remix · Cardio Sculpt · BUILT · HIIT 45 · Interval
   Boot Camp · Mindful Motion · UPLIFT · Peak Performance (registration required; HYROX-style)
@@ -308,8 +307,12 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
     Strength, Mobility & Stretching, Active Aging
   - Tristan Martin — Level 3 CPT, NASM-CPT; B.S. Education — Functional Movement,
     Strength & Conditioning, Mobility, Endurance
-  - Mindy Dahlstrom — Level 1 CPT, NASM-CPT — specializations `[TBD]` (blank on site)
-  - John DeLucca — Level 1 CPT, NASM-CPT — specializations `[TBD]` (blank on site)
+  - Mindy Dahlstrom — Level 1 CPT, NASM-CPT — Pre/Post-Partum Wellness, Strength Training,
+    Active Aging *(club, 2026-12-22)*
+  - John DeLucca — Level 1 CPT, NASM-CPT — Strength Training, Active Aging *(club, 2026-12-22)*
+  - Nicole Richard — Fitness Coordinator — Level 2 CPT, ACE-CPT — specializations `[TBD]`;
+    email `[TBD]` *(added by the club 2026-12-22; headshot supplied, 228×256, saved as
+    `public/images/trainers/nicole-richard.jpg` — a larger original would look sharper)*
   - Tyler Green — Level 1 CPT, NASM-CPT, FMS; FST Level 1; Firefighter — Strength
     Training, Active Aging
   - *Added 2026-12-11 from /personal_training (12 trainers listed).* Headshots (400×400,
@@ -481,7 +484,7 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
   Program) certification.
 - **10 and under:** checked in and supervised; tennis, pickleball, café, pools with direct
   supervision; never strength floor, cardio deck or group fitness.
-- **Family Workout Times:** Thu 7 PM–close · Fri 2 PM–close · Sat & Sun 1 PM–close
+- **Family Workout Times:** Wed & Thu 7 PM–close · Fri 1 PM–close · Sat & Sun 12 PM–close *(Member Guide; confirmed current 2026-12-22)*
 - Family BOOtcamp (ages 7+) listed on Events.
 
 ## The Café at Stone Creek (/cafe-catering, /menu, Café Menu 2025 PDF)
@@ -726,6 +729,10 @@ All resized to ≤2400px long edge, JPEG ~80, never upscaled. Clean of watermark
 | award-top-workplaces-2020.png | site /employment · `Graphic-11042020-Top-Workplaces.png` | Top Workplaces 2020 badge (Times-Picayune / New Orleans Advocate / NOLA.com) |
 | award-top-workplaces-2026.png | site /employment · `The Times-Picayune Horizontal.png` | Top Workplaces 2026 badge (Times-Picayune / NOLA.com) |
 | shift-studio-logo.jpg | /group-fitness · `StoneCreek-ShiftStudio-Vertical-OnDark.jpg` | SHIFT Cycle + Strength Studio logo on navy (club brand mark) |
+| shift-studio-bikes-wide.jpg | Supplied by the club 2026-12-22 | Renovated SHIFT studio: rows of Stages bikes under blue chevron light lines, mirrors and plyo boxes |
+| shift-studio-cycle-strength.jpg | Supplied by the club 2026-12-22 | SHIFT studio: strength rack and benches on the left, Stages bikes on the right |
+| shift-studio-strength-racks.jpg | Supplied by the club 2026-12-22 | SHIFT strength wall: two Eleiko racks, benches, bumper plates, kettlebells and med balls |
+| trainers/nicole-richard.jpg | Supplied by the club 2026-12-22 | Headshot, Nicole Richard (228×256) |
 | spa-guest-robe-smoothie.jpg | site /spa · `082.jpg` | Guest in a white robe sipping a smoothie beside the whirlpool |
 
 **Video loops** (`public/videos/`, from the live site's Mux-hosted page-header videos, 1200×674, silent loops):

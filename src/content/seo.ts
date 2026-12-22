@@ -86,7 +86,7 @@ export const localBusinessJsonLd = {
       alternateName: site.positioning,
       slogan: site.tagline,
       description:
-        "The Northshore Sports Resort in Covington, Louisiana: 19 lit tennis and pickleball courts, two saltwater pools, 75+ weekly fitness classes, a full-service spa, a café and childcare. Open since 2009.",
+        "The Northshore Sports Resort in Covington, Louisiana: 19 lit tennis and pickleball courts, two saltwater pools, 80+ weekly fitness classes, a full-service spa, a café and childcare. Open since 2009.",
       url: siteUrl,
       logo: `${siteUrl}/brand/logo-horizontal-color.png`,
       image: [`${siteUrl}/images/aerial-clubhouse-courts-dusk.jpg`],
