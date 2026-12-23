@@ -870,5 +870,9 @@ necessarily the person quoted.
   with poster `public/images/shift-studio-reel-poster.jpg`.
 - **Member Guide download:** `public/guides/stone-creek-member-guide-2026.pdf`, linked from
   Membership → "Good to Know" (`/membership#member-guide`), the menu and the footer.
-- **New Member Benefits photos** on /membership (club photos already on the site); The
-  Movement Science Center has no photo yet (placeholder).
+- **New Member Benefits photos** on /membership. Shown as **five for now** (2026-12-23): The
+  Movement Science Center consultation is held back. Personal Training uses the trainer +
+  client photo from the Personal Training brochure PDF
+  (`public/images/personal-training-bench-press.jpg`, 451 px wide — a larger original would
+  be sharper). Club Consultation photo `[TBD]`: wanted, someone at a desk with a client.
+- **Menu:** Fascial Stretch Therapy (FST) sits under Training.

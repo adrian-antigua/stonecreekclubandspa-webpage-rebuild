@@ -10,6 +10,7 @@ import { FilmBlock } from "@/components/ui/FilmBlock";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { visitFormFields } from "@/content/forms";
+import { cn } from "@/lib/cn";
 import {
   memberServicesTeam,
   memberships,
@@ -176,9 +177,14 @@ export default function MembershipPage() {
               of joining.
             </p>
           </div>
-          <ol className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8">
+          <ol className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-6 lg:gap-x-8">
             {newMemberBenefits.map((benefit, i) => (
-              <Reveal as="li" key={benefit.title} delay={(i % 3) * 80} className="flex flex-col gap-5">
+              <Reveal
+                as="li"
+                key={benefit.title}
+                delay={(i % 3) * 80}
+                className={cn("flex flex-col gap-5", i < 2 ? "lg:col-span-3" : "lg:col-span-2")}
+              >
                 <div className="zoom-img relative aspect-[4/3] overflow-hidden bg-surface">
                   {benefit.image ? (
                     <Image
@@ -191,7 +197,7 @@ export default function MembershipPage() {
                   ) : (
                     <div
                       role="img"
-                      aria-label={`Photo placeholder: ${benefit.title}`}
+                      aria-label={`Photo placeholder: ${benefit.placeholder ?? benefit.title}`}
                       className="flex h-full items-end p-5"
                     >
                       <span className="eyebrow text-fg-muted">Photo to come</span>

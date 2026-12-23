@@ -258,17 +258,25 @@ export const memberServicesTeam: TeamMember[] = [
   { name: "Brennan Blossman", title: "[TBD]" },
 ];
 
-export type Benefit = { title: string; image?: { src: string; alt: string } };
+/** `placeholder` describes the photo still needed when there is no `image`. */
+export type Benefit = { title: string; image?: { src: string; alt: string }; placeholder?: string };
 
-/** New Member Benefits from /membership-rates; the FITCORE class is its own benefit (club, 2026-12-23). */
+/**
+ * New Member Benefits from /membership-rates; the FITCORE class is its own benefit (club, 2026-12-23).
+ * Shown as five for now (2026-12-23): The Movement Science Center consultation is held back.
+ * Club Consultation has no photo yet — wanted: a Member Services consultation at a desk with a new member.
+ */
 export const newMemberBenefits: Benefit[] = [
   {
     title: "Club Consultation",
-    image: { src: "/images/clubhouse-entrance.jpg", alt: "The Stone Creek clubhouse entrance" },
+    placeholder: "a Member Services consultation at a desk with a new member",
   },
   {
     title: "2 One Hour Personal Training Sessions",
-    image: { src: "/images/fitness-strength-equipment.jpg", alt: "Strength equipment on the Stone Creek fitness floor" },
+    image: {
+      src: "/images/personal-training-bench-press.jpg",
+      alt: "A Stone Creek trainer spotting a member's barbell press on the fitness floor",
+    },
   },
   {
     title: "One Complimentary FITCORE Class",
@@ -281,9 +289,6 @@ export const newMemberBenefits: Benefit[] = [
   {
     title: "Complimentary Enhancement on Your First Service in The Spa",
     image: { src: "/images/spa-hot-stone-massage.jpg", alt: "A hot stone massage in The Spa at Stone Creek" },
-  },
-  {
-    title: "Consultation at The Movement Science Center",
   },
 ];
 
@@ -314,13 +319,9 @@ export const menuGroups: MenuGroup[] = [
       { label: "Personal Training", href: "/training#training" },
       { label: "SHIFT Studio", href: "/training#shift" },
       { label: "SHIFT Schedule", href: "/training#shift-schedule" },
+      { label: "Fascial Stretch Therapy (FST)", href: "/training#fst" },
       { label: "Pilates & FITCORE", href: "/training#pilates" },
     ],
-  },
-  {
-    label: "Fascial Stretch Therapy",
-    href: "/training#fst",
-    links: [{ label: "FST & Stretch + Cupping", href: "/training#fst" }],
   },
   {
     label: "Group Fitness",
