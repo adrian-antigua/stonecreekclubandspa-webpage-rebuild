@@ -3,7 +3,7 @@
  * (www.stonecreekclubandspa.com/sitemap.xml, read 2026-12-12) to its home in the rebuild,
  * so search rankings and old links carry over at launch.
  *
- * Old URLs that already match a rebuild route (/fitness, /tennis, /spa, /membership,
+ * Old URLs that already match a rebuild route (/group-fitness, /tennis, /spa, /membership,
  * /employment) need no entry. Fragments land on the matching section of the new page.
  */
 type Redirect = { source: string; destination: string; permanent: true };
@@ -31,11 +31,11 @@ const map: Record<string, string> = {
   // Home
   "/amenities": "/#amenities",
 
-  // Fitness
-  "/group-fitness": "/fitness#schedule",
-  "/fitness_pilates": "/fitness#pilates",
-  "/fst": "/fitness#fst",
-  "/personal_training": "/fitness#training",
+  // Fitness (the rebuild splits it into /training and /group-fitness)
+  "/fitness": "/training",
+  "/fitness_pilates": "/training#pilates",
+  "/fst": "/training#fst",
+  "/personal_training": "/training#training",
 
   // Tennis
   "/adult-tennis": "/tennis#adult",
@@ -63,7 +63,7 @@ const map: Record<string, string> = {
   "/employment-2": "/employment",
 
   // Blog: no blog in the rebuild yet. Posts land on their closest page.
-  "/stone-creek-club-spa-blog/new-shift-studio": "/fitness#shift",
+  "/stone-creek-club-spa-blog/new-shift-studio": "/training#shift",
   "/stone-creek-club-spa-blog/john-villani": "/about",
   "/stone-creek-club-spa-blog": "/",
   "/stone-creek-club-spa-blog/:slug*": "/",

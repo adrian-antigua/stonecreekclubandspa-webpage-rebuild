@@ -34,7 +34,8 @@ export type NavLink = { label: string; href: string };
 
 export const primaryNav: NavLink[] = [
   { label: "Membership", href: "/membership" },
-  { label: "Fitness", href: "/fitness" },
+  { label: "Training", href: "/training" },
+  { label: "Group Fitness", href: "/group-fitness" },
   { label: "Tennis", href: "/tennis" },
   { label: "Spa", href: "/spa" },
   { label: "Kids", href: "/kids" },
@@ -171,8 +172,8 @@ export const amenities: Amenity[] = [
   { label: "Tennis & Pickleball", title: "19 Lit Courts", href: "/tennis", image: { src: "/images/tennis-hard-courts-aerial.jpg", alt: "Blue and green hard courts lined with Stone Creek windscreens and tall pines" } },
   { label: "Aquatics", title: "25-Meter Saltwater Lap Pool", image: { src: "/images/lap-pool-swimmer.jpg", alt: "A swimmer doing laps in the six-lane saltwater lap pool" } },
   { label: "Aquatics", title: "Resort Style Pool", href: "/kids", image: { src: "/images/resort-pool-splash-zone.jpg", alt: "Resort pool splash zone with spray features under blue umbrellas and tall pines" } },
-  { label: "Fitness", title: "80+ Weekly Classes", href: "/fitness", image: { src: "/images/group-fitness-studio-class.jpg", alt: "A group fitness class lifting weighted balls overhead in a sunlit studio" } },
-  { label: "Fitness", title: "Pilates Reformer Studio", href: "/fitness", image: { src: "/images/pilates-reformer-studio.jpg", alt: "Three women working out on Pilates Reformers in the Stone Creek studio" } },
+  { label: "Fitness", title: "80+ Weekly Classes", href: "/group-fitness", image: { src: "/images/group-fitness-studio-class.jpg", alt: "A group fitness class lifting weighted balls overhead in a sunlit studio" } },
+  { label: "Fitness", title: "Pilates Reformer Studio", href: "/training#pilates", image: { src: "/images/pilates-reformer-studio.jpg", alt: "Three women working out on Pilates Reformers in the Stone Creek studio" } },
   { label: "Wellness", title: "The Spa at Stone Creek", href: "/spa", image: { src: "/images/spa-relaxation-lounge.jpg", alt: "Guests in robes resting on loungers in the spa relaxation lounge" } },
   { label: "Recovery", title: "Adult Locker Rooms", image: { src: "/images/womens-locker-room-vanity.jpg", alt: "Women's locker room vanity with mirrors and upholstered stools" } },
   { label: "Family", title: "Pebble Creek Childcare", href: "/kids", image: { src: "/images/pebble-creek-movie-area.jpg", alt: "Colorful kid-sized seating in the Pebble Creek movie area" } },
@@ -237,33 +238,53 @@ export const memberships: Membership[] = [
     rate: "$339",
     covers:
       "Up to two adults over 18 in the same household, and all dependents under 21 (under 24 if a full-time student).",
-    enrollment: "$1,150",
+    enrollment: "$1,100",
   },
 ];
 
 export const directionsUrl =
   "https://www.google.com/maps/search/?api=1&query=Stone+Creek+Club+and+Spa%2C+1201+Ochsner+Blvd%2C+Covington%2C+LA+70433";
 
-export type TeamMember = { name: string; title: string; email: string; photo?: string };
+export type TeamMember = { name: string; title: string; email?: string; photo?: string };
 
-/** Member Services team as listed on /membership (2026-10-15), plus the Membership Director named by the club 2026-12-23 (photo to come). */
+/** Member Services team as listed on /membership (2026-10-15), updated by the club 2026-12-23: Membership Director added, Michelle Gaudet and Claudia Guidry removed, Brennan Blossman added. */
 export const memberServicesTeam: TeamMember[] = [
   { name: "Ryan Lewis", title: "Membership Director", email: "ryanl@stonecreekclubandspa.com" },
   { name: "Julie Rideau", title: "Member Services Representative", email: "JulieR@stonecreekclubandspa.com", photo: "/images/staff/julie-rideau.jpg" },
-  { name: "Michelle Gaudet", title: "Member Services Representative", email: "Michelleg@stonecreekclubandspa.com", photo: "/images/staff/michelle-gaudet.jpg" },
-  { name: "Claudia Guidry", title: "Marketing Coordinator", email: "ClaudiaG@stonecreekclubandspa.com", photo: "/images/staff/claudia-guidry.jpg" },
   { name: "Robyn Ferguson", title: "Member Services Representative", email: "RobynF@stonecreekclubandspa.com", photo: "/images/staff/robyn-ferguson.jpg" },
   { name: "Ava Smith", title: "Member Services Representative", email: "AvaS@stonecreekclubandspa.com", photo: "/images/staff/ava-smith.jpg" },
   { name: "Jordan Schaefer", title: "Member Services Representative", email: "JordanS@stonecreekclubandspa.com", photo: "/images/staff/jordan-schaefer.jpg" },
+  // Added by the club 2026-12-23; title, email and photo to come.
+  { name: "Brennan Blossman", title: "[TBD]" },
 ];
 
-/** New Member Benefits from /membership-rates (verbatim). */
-export const newMemberBenefits = [
-  "Club Consultation",
-  "2 One Hour Personal Training Sessions or FITCORE Class",
-  "Tennis or Pickleball Assessment",
-  "Complimentary Enhancement on Your First Service in The Spa",
-  "Consultation at The Movement Science Center",
+export type Benefit = { title: string; image?: { src: string; alt: string } };
+
+/** New Member Benefits from /membership-rates; the FITCORE class is its own benefit (club, 2026-12-23). */
+export const newMemberBenefits: Benefit[] = [
+  {
+    title: "Club Consultation",
+    image: { src: "/images/clubhouse-entrance.jpg", alt: "The Stone Creek clubhouse entrance" },
+  },
+  {
+    title: "2 One Hour Personal Training Sessions",
+    image: { src: "/images/fitness-strength-equipment.jpg", alt: "Strength equipment on the Stone Creek fitness floor" },
+  },
+  {
+    title: "One Complimentary FITCORE Class",
+    image: { src: "/images/pilates-reformer-studio.jpg", alt: "Members working out on reformers in the Pilates Reformer Studio" },
+  },
+  {
+    title: "Tennis or Pickleball Assessment",
+    image: { src: "/images/tennis-adult-forehand-evening.jpg", alt: "A member hitting a forehand on a lit court in the evening" },
+  },
+  {
+    title: "Complimentary Enhancement on Your First Service in The Spa",
+    image: { src: "/images/spa-hot-stone-massage.jpg", alt: "A hot stone massage in The Spa at Stone Creek" },
+  },
+  {
+    title: "Consultation at The Movement Science Center",
+  },
 ];
 
 export const trainAwayCopy =
@@ -273,7 +294,7 @@ export const virtualTourUrl = "https://www.youtube.com/watch?v=ONwzG9uqJNU";
 
 export type MenuGroup = { label: string; href: string; links: NavLink[] };
 
-/** Full-screen menu: six numbered groups. Sub-links point at section anchors on each page. */
+/** Full-screen menu: numbered groups. Sub-links point at section anchors on each page. */
 export const menuGroups: MenuGroup[] = [
   {
     label: "Membership",
@@ -281,19 +302,33 @@ export const menuGroups: MenuGroup[] = [
     links: [
       { label: "Rates & Enrollment", href: "/membership#rates" },
       { label: "New Member Benefits", href: "/membership#benefits" },
+      { label: "Member Guide", href: "/membership#member-guide" },
       { label: "Member Services", href: "/membership#team" },
       { label: "Schedule a Visit", href: "/membership#visit" },
     ],
   },
   {
-    label: "Fitness",
-    href: "/fitness",
+    label: "Training",
+    href: "/training",
     links: [
-      { label: "Group Fitness", href: "/fitness#group-fitness" },
-      { label: "Class Schedule", href: "/fitness#schedule" },
-      { label: "SHIFT Studio", href: "/fitness#shift" },
-      { label: "Pilates & FITCORE", href: "/fitness#pilates" },
-      { label: "Personal Training", href: "/fitness#training" },
+      { label: "Personal Training", href: "/training#training" },
+      { label: "SHIFT Studio", href: "/training#shift" },
+      { label: "SHIFT Schedule", href: "/training#shift-schedule" },
+      { label: "Pilates & FITCORE", href: "/training#pilates" },
+    ],
+  },
+  {
+    label: "Fascial Stretch Therapy",
+    href: "/training#fst",
+    links: [{ label: "FST & Stretch + Cupping", href: "/training#fst" }],
+  },
+  {
+    label: "Group Fitness",
+    href: "/group-fitness",
+    links: [
+      { label: "Classes & Studios", href: "/group-fitness#classes" },
+      { label: "Class Schedule", href: "/group-fitness#schedule" },
+      { label: "The Fitness Floor", href: "/group-fitness#fitness-floor" },
     ],
   },
   {

@@ -1,6 +1,8 @@
 import Image from "next/image";
+import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Eyebrow";
+import { ReelVideo } from "@/components/ui/ReelVideo";
 import { Reveal } from "@/components/ui/Reveal";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cn } from "@/lib/cn";
 import {
   shiftBookingSteps,
@@ -10,6 +12,7 @@ import {
   shiftIntro,
   shiftPolicies,
   shiftSchedule,
+  shiftSchedulePdf,
   shiftStrength,
   shiftStudioNote,
   type ShiftType,
@@ -45,28 +48,38 @@ export function ShiftStudio({ number }: { number: string }) {
   return (
     <section id="shift" className="tone-slate section-y" aria-labelledby="shift-title">
       <div className="container-site flex flex-col gap-20">
-        {/* Intro */}
+        {/* Intro: the SHIFT logo stands in for the name */}
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
-          <Reveal className="lg:col-span-7">
-            <SectionHeading
-              number={number}
-              eyebrow="New · SHIFT Studio"
-              id="shift-title"
-              title="Cycle + Strength"
-              emphasis="Studio."
-              intro={shiftIntro}
-            />
+          <Reveal className="flex flex-col gap-8 lg:col-span-7">
+            <Eyebrow number={number}>New · Cycle + Strength</Eyebrow>
+            <h2 id="shift-title" className="w-full max-w-[17rem] sm:max-w-xs lg:max-w-sm">
+              <Image
+                src="/images/shift-studio-logo-on-dark.png"
+                alt="SHIFT Cycle + Strength Studio"
+                width={880}
+                height={740}
+                sizes="(min-width: 1024px) 24rem, (min-width: 640px) 20rem, 17rem"
+                className="h-auto w-full"
+              />
+            </h2>
+            <p className="max-w-xl text-body-lg text-fg-muted">{shiftIntro}</p>
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+              <Button href={shiftSchedulePdf}>Download the SHIFT Schedule (PDF)</Button>
+              <Button variant="text" href="#shift-schedule">
+                See the class schedule
+              </Button>
+            </div>
           </Reveal>
           <Reveal delay={120} className="lg:col-span-4 lg:col-start-9">
-            <div className="relative mx-auto aspect-square w-full max-w-xs overflow-hidden lg:max-w-none">
-              <Image
-                src="/images/shift-studio-logo.jpg"
-                alt="SHIFT Cycle + Strength Studio logo"
-                fill
-                sizes="(min-width: 1024px) 28vw, 20rem"
-                className="object-cover"
-              />
-            </div>
+            <ReelVideo
+              src="/videos/shift-studio-reel.mp4"
+              poster={{
+                src: "/images/shift-studio-reel-poster.jpg",
+                alt: "A SHIFT instructor on a Stages bike in front of the studio’s blue chevron light wall",
+              }}
+              label="SHIFT Studio footage: riders in a Stages Cycling class, a coach spotting a dumbbell press, and the studio’s strength racks"
+              className="mx-auto w-full max-w-xs lg:max-w-none"
+            />
           </Reveal>
         </div>
 
@@ -115,10 +128,17 @@ export function ShiftStudio({ number }: { number: string }) {
         </div>
 
         {/* Weekly schedule */}
-        <div className="flex flex-col gap-8">
-          <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-            <h3 className="font-display text-h2 font-light text-fg">SHIFT Schedule</h3>
-            <p className="text-small text-fg-muted">Effective {shiftEffective} · All classes 45 minutes</p>
+        <div id="shift-schedule" className="flex scroll-mt-28 flex-col gap-8">
+          <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+            <div className="flex flex-col gap-3">
+              <h3 className="font-display text-h2 font-light text-fg">SHIFT Schedule</h3>
+              <p className="text-small text-fg-muted">
+                Effective {shiftEffective} · All SHIFT Strength classes are 45 minutes
+              </p>
+            </div>
+            <Button variant="outline" href={shiftSchedulePdf}>
+              Download the SHIFT Schedule (PDF)
+            </Button>
           </div>
           <ol className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-7">
             {shiftSchedule.map((d) => (
@@ -129,7 +149,10 @@ export function ShiftStudio({ number }: { number: string }) {
                     <li key={`${c.time}-${c.type}`} className="grid grid-cols-[3px_1fr] gap-3">
                       <span aria-hidden className={cn("h-full w-[3px]", marker[c.type])} />
                       <span className="flex flex-col">
-                        <span className="tabular-nums text-fg">{c.time}</span>
+                        <span className="tabular-nums text-fg">
+                          {c.time}
+                          {c.minutes && <span className="text-fg-muted"> ({c.minutes} min)</span>}
+                        </span>
                         <span className={cn("eyebrow", c.type === "Cycling" ? "text-em" : "text-fg")}>
                           {c.type}
                         </span>
@@ -144,7 +167,7 @@ export function ShiftStudio({ number }: { number: string }) {
           <ul aria-label="Legend" className="flex flex-wrap gap-x-8 gap-y-2 text-small text-fg-muted">
             <li className="flex items-center gap-3">
               <span aria-hidden className="h-4 w-[3px] bg-em" />
-              Stages Cycling — complimentary, Stages Studio+ app
+              Stages Cycling — complimentary, Stages+ app
             </li>
             <li className="flex items-center gap-3">
               <span aria-hidden className="h-4 w-[3px] bg-fg" />

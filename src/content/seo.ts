@@ -167,7 +167,8 @@ export const localBusinessJsonLd = {
 export const sitemapPages: { path: string; priority: number }[] = [
   { path: "/", priority: 1 },
   { path: "/membership", priority: 0.9 },
-  { path: "/fitness", priority: 0.9 },
+  { path: "/training", priority: 0.9 },
+  { path: "/group-fitness", priority: 0.9 },
   { path: "/tennis", priority: 0.9 },
   { path: "/spa", priority: 0.9 },
   { path: "/kids", priority: 0.8 },

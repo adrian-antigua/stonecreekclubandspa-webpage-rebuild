@@ -19,6 +19,7 @@ export const floors = [
 // Club confirmed five group fitness studios (Dec 2026). The former Spin Studio is now SHIFT; the fifth name is unconfirmed.
 export const studios = ["Mind Body Studio", "SHIFT Cycle + Strength Studio", "Pilates Reformer Studio", "Cardio/Strength Studio", "[TBD]"];
 
+/** Class formats on the Winter 2027 schedule (effective January 11, 2027). */
 export const classFormats = [
   "Aqua Fitness",
   "Barre Burn",
@@ -27,34 +28,35 @@ export const classFormats = [
   "BodyBalance™",
   "BodyPump™",
   "Boxing Remix",
-  "Cardio Sculpt",
   "BUILT",
+  "Cardio Sculpt",
   "HIIT 45",
   "Interval Boot Camp",
   "Mindful Motion",
-  "UPLIFT",
-  "Peak Performance",
   "Pilates Mat",
   "Pilates Sculpt",
-  "Shape & Sculpt",
   "Stages Cycling",
   "Step & Sculpt",
   "Strength & Stretch",
-  "Strictly Strength",
   "Swim Fit",
   "The Barre Workout",
   "Total Body Burn",
+  "UPLIFT",
 ];
 
+/** Heated yoga program (marked ** in the Winter 2027 class descriptions). */
 export const heatedClasses = [
-  "Warm BodyBalance",
-  "Warm Body Bells & Bands",
+  "Warm Bells & Bands",
   "Warm Flow Yoga",
   "Gentle Yoga",
   "Hot Flow Yoga",
   "Hot Pilates Sculpt",
   "Warm & Hot Total Body Fusion",
 ];
+
+/** Downloadable printed schedule (club PDF, Winter 2027). */
+export const groupFitnessSchedulePdf = "/schedules/group-fitness-schedule-winter-2027.pdf";
+export const fitnessInstagram = { handle: "@StoneCreek.Fitness", href: "https://www.instagram.com/stonecreek.fitness/" };
 
 export type Rate = { label: string; member: string; nonMember?: string };
 

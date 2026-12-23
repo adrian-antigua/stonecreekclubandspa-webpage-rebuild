@@ -1,12 +1,13 @@
 {
-  "_source": "Stone Creek Group Fitness Schedule, Fall 2026, effective November 2, 2026 (stonecreekclubandspa.com/group-fitness, 'Nov 2026 GF Schedule Front.png'). Transcribed 2026-12-11. Lengths only where the printed schedule gives one.",
-  "effective": "November 2, 2026",
+  "_source": "Stone Creek Group Fitness Schedule, Winter 2027, effective January 11, 2027 (club PDF 'WINTER_2027_Group_X.pdf', also served at /schedules/group-fitness-schedule-winter-2027.pdf). Transcribed 2026-12-23. Lengths only where the printed schedule gives one; isNew where it prints a NEW badge.",
+  "effective": "January 11, 2027",
+  "season": "Winter 2027",
   "classes": [
     {
       "day": "Monday",
       "time": "5:15 AM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
       "instructor": "Rotation",
       "category": "Cycling"
@@ -22,6 +23,16 @@
     },
     {
       "day": "Monday",
+      "time": "7:15 AM",
+      "name": "BodyPump™",
+      "studio": "Studio I",
+      "minutes": 45,
+      "instructor": "Nicole",
+      "category": "Strength",
+      "isNew": true
+    },
+    {
+      "day": "Monday",
       "time": "7:30 AM",
       "name": "Swim Fit",
       "studio": "Pool",
@@ -33,10 +44,11 @@
       "day": "Monday",
       "time": "8:30 AM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
-      "instructor": "Berly",
-      "category": "Cycling"
+      "instructor": "Shannon",
+      "category": "Cycling",
+      "isNew": true
     },
     {
       "day": "Monday",
@@ -45,8 +57,7 @@
       "studio": "Studio III",
       "minutes": 45,
       "instructor": "Stephanie",
-      "category": "Mind Body",
-      "isNew": true
+      "category": "Mind Body"
     },
     {
       "day": "Monday",
@@ -78,11 +89,12 @@
     {
       "day": "Monday",
       "time": "9:30 AM",
-      "name": "Interval Boot Camp",
+      "name": "Total Body Burn",
       "studio": "Studio I",
       "minutes": 45,
-      "instructor": "Elise",
-      "category": "Cardio"
+      "instructor": "Courtney",
+      "category": "Cardio",
+      "isNew": true
     },
     {
       "day": "Monday",
@@ -106,7 +118,7 @@
       "day": "Monday",
       "time": "12:00 PM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
       "instructor": "Anne",
       "category": "Cycling"
@@ -127,8 +139,7 @@
       "studio": "Studio I",
       "minutes": 45,
       "instructor": "Elise",
-      "category": "Cardio",
-      "isNew": true
+      "category": "Cardio"
     },
     {
       "day": "Monday",
@@ -154,8 +165,9 @@
       "name": "BodyPump™",
       "studio": "Studio I",
       "minutes": null,
-      "instructor": "Nicole",
-      "category": "Strength"
+      "instructor": "Mindy",
+      "category": "Strength",
+      "isNew": true
     },
     {
       "day": "Tuesday",
@@ -278,19 +290,11 @@
       "day": "Wednesday",
       "time": "5:15 AM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
-      "instructor": "Judith",
-      "category": "Cycling"
-    },
-    {
-      "day": "Wednesday",
-      "time": "6:00 AM",
-      "name": "Interval Boot Camp",
-      "studio": "Studio I",
-      "minutes": 30,
-      "instructor": "Nicole",
-      "category": "Cardio"
+      "instructor": "Judith/Stefanie",
+      "category": "Cycling",
+      "isNew": true
     },
     {
       "day": "Wednesday",
@@ -331,8 +335,8 @@
     {
       "day": "Wednesday",
       "time": "9:30 AM",
-      "name": "Stages Cycling+",
-      "studio": "Studio II",
+      "name": "Stages Cycling",
+      "studio": "SHIFT Studio",
       "minutes": 45,
       "instructor": "Becca",
       "category": "Cycling"
@@ -440,7 +444,7 @@
       "day": "Thursday",
       "time": "8:30 AM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
       "instructor": "Kara",
       "category": "Cycling"
@@ -511,21 +515,22 @@
     },
     {
       "day": "Thursday",
+      "time": "5:15 PM",
+      "name": "The Barre Workout",
+      "studio": "Studio III",
+      "minutes": null,
+      "instructor": "Maddy",
+      "category": "Mind Body",
+      "isNew": true
+    },
+    {
+      "day": "Thursday",
       "time": "5:30 PM",
       "name": "UPLIFT",
       "studio": "Studio I",
       "minutes": null,
       "instructor": "Jen",
       "category": "Cardio"
-    },
-    {
-      "day": "Thursday",
-      "time": "5:45 PM",
-      "name": "The Barre Workout",
-      "studio": "Studio III",
-      "minutes": null,
-      "instructor": "Maddy",
-      "category": "Mind Body"
     },
     {
       "day": "Friday",
@@ -595,7 +600,7 @@
       "day": "Friday",
       "time": "12:00 PM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
       "instructor": "Nicole",
       "category": "Cycling"
@@ -621,11 +626,12 @@
     {
       "day": "Saturday",
       "time": "8:30 AM",
-      "name": "BodyCombat™",
+      "name": "UPLIFT",
       "studio": "Studio I",
       "minutes": null,
-      "instructor": "Jessie & Rotation",
-      "category": "Cardio"
+      "instructor": "Jen/Halie",
+      "category": "Cardio",
+      "isNew": true
     },
     {
       "day": "Saturday",
@@ -649,10 +655,11 @@
       "day": "Saturday",
       "time": "9:00 AM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
-      "instructor": "Rotation",
-      "category": "Cycling"
+      "instructor": "Stefanie",
+      "category": "Cycling",
+      "isNew": true
     },
     {
       "day": "Saturday",
@@ -683,9 +690,19 @@
     },
     {
       "day": "Sunday",
+      "time": "8:45 AM",
+      "name": "Stages Cycling",
+      "studio": "SHIFT Studio",
+      "minutes": 30,
+      "instructor": "Berly",
+      "category": "Cycling",
+      "isNew": true
+    },
+    {
+      "day": "Sunday",
       "time": "9:30 AM",
       "name": "Stages Cycling",
-      "studio": "Studio II",
+      "studio": "SHIFT Studio",
       "minutes": 45,
       "instructor": "Berly",
       "category": "Cycling"

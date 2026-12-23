@@ -45,7 +45,7 @@ const experience = [
   {
     title: "Fitness & Group Classes",
     description: "80+ complimentary classes every week across 5 studios, plus Pilates, FITCORE and personal training.",
-    href: "/fitness",
+    href: "/group-fitness",
   },
   {
     title: "The Spa at Stone Creek",

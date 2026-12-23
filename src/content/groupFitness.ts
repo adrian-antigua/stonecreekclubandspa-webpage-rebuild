@@ -1,7 +1,7 @@
 /**
  * Group fitness class descriptions and the SHIFT Studio — verbatim from reference/content.md
- * (site /group-fitness "Group Fitness Class Descriptions" and the Oct 16, 2026 blog post
- * "New SHIFT Studio", plus the SHIFT schedule effective November 9, 2026).
+ * (descriptions from page 2 of the club's Winter 2027 Group Fitness Schedule PDF; SHIFT from the
+ * Oct 16, 2026 blog post "New SHIFT Studio" and the SHIFT schedule effective Jan. 4).
  */
 
 export type ClassDescription = {
@@ -27,77 +27,66 @@ const descriptions = {
     text: "A unique blend of exercises using resistance bands and BELLS (kettlebells, dumbbells & barbells) to accomplish a full body strength, conditioning & core workout. Tone, burn & sweat it out in 45 minutes flat! A baseline of fitness is needed to perform properly. This workout is intermediate to advanced.",
   },
   "BodyCombat™": {
-    text: "Become unleashed in this empowering cardio workout that is inspired by martial arts and draws from a wide array of disciplines such as Karate, Boxing, Tae Kwon Do, Tai Chi, and Muay Tai.",
+    text: "Become totally unleashed in this empowering cardio workout that is inspired by martial arts and draws from a wide array of disciplines such as Karate, Boxing, Taekwondo, Tai Chi, and Muay Thai. All levels welcome.",
   },
   "BodyBalance™": {
-    text: "(Formerly Bodyflow) An athletic blend of yoga, Pilates, and Tai chi. This workout builds strength and flexibility and leaves you calm and centered.",
+    text: "An athletic blend of yoga, Pilates, and Tai chi. This workout builds strength and flexibility, leaving you calm and centered.",
   },
   "BodyPump™": {
-    text: "“Real Results Real Fast”! Designed for participants of all ages and fitness levels, this resistance training class is designed to make the most of your workout time. Build strength, burn fat, and have fun.",
+    text: "“Real Results Real Fast”! Designed for participants of all ages and fitness levels, this resistance training class is guaranteed to give you maximum results in the shortest time. Build strength, burn fat, and have fun.",
   },
   "Boxing Remix": {
-    text: "This mixture of bodyweight exercises, cardio intervals, and boxing moves with the heavy bag will leave you feeling accomplished and ready for more! All levels are welcome!",
-  },
-  "Cardio Sculpt": {
-    text: "Cardio intervals combined with strength training segments. A variety of equipment is used for a total body, high-energy workout.",
+    text: "This mixture of bodyweight exercises, cardio intervals, and boxing moves with the heavy bag will leave you feeling accomplished and ready for more! All levels welcome!",
   },
   BUILT: {
-    text: "Get BUILT with a unique blend of strength training exercises using varying bodybuilding techniques & NO choreography - in this class, you will be encouraged to perfect lifting form, push to your limits, and sculpt the body like a pro! Body part focus will change from week to week: First week of the month: Legs/Glutes; 2nd Week: Shoulders/Chest/Triceps; 3rd Week: Back/Biceps; 4th Week: Legs/Quads; 5th Week (if applicable): Core. Appropriate for all fitness levels.",
+    text: "Get BUILT with a unique blend of strength training exercises using varying bodybuilding techniques & NO choreography - in this class, you will be encouraged to work on lifting form, push to your own individual limits and sculpt the body like a pro! This class will focus on progressive overload and tempo training to enhance muscle growth. Body part focus will change from week to week: First week of the month: Legs/Glutes; 2nd Week: Shoulders/Chest/Triceps; 3rd Week: Legs/Quads; 4th Week: Back/Biceps/Core; 5th Week (if applicable): Core/Full Body",
+  },
+  "Cardio Sculpt": {
+    text: "Cardio intervals combined with strength training segments. Variety of equipment used for a total body, high-energy workout.",
   },
   "HIIT 45": {
     text: "This exhilarating workout will leave you breathless and sweaty. Cardio intervals of plyometrics, dumbbell work and calisthenics will be followed by short periods of rest to keep your heart rate elevated and blood pumping. Bring a mat! This workout is advanced.",
   },
   "Interval Boot Camp": {
-    text: "Are you ready to push yourself outside your comfort zone? This workout consists of a warm-up, various rounds of high-intensity intervals followed by short rest periods, abdominal work, and cool down. A base level of fitness is needed to perform properly. This workout is intermediate to advanced.",
+    text: "Are you ready to push yourself outside your comfort zone? This workout consists of a warm-up, various rounds of high intensity intervals followed with short rest periods, abdominal work and cool down. A base level of fitness needed to perform properly. This workout is intermediate to advanced.",
   },
   "Mindful Motion": {
     text: "Reconnect the mind and body in this 45-minute fusion class that combines Tai Chi, yoga, breathwork, and movement. Relieve stress and improve balance/flexibility to realign yourself. Appropriate for all fitness levels.",
   },
+  "Pilates Mat": {
+    text: "Focus on the “powerhouse” (abdomen, lower back and glutes) of the body, breathing and alignment in this mind-body class based on the principles of Joseph H. Pilates. Improve strength, flexibility and posture with these strengthening and supportive exercises that stem from the core of the body. All levels welcome.",
+  },
+  "Pilates Sculpt": {
+    text: "This class not only strengthens and tones but stretches and lengthens areas the body. Focusing on postural alignment, strengthening and balancing muscles around the spine as well on focusing on core muscles.",
+  },
   UPLIFT: {
     text: "High energy, full-body workout set to hype music that keeps you motivated from start to finish. With a mix of cardio, strength, and mobility work, UPLIFT is designed for all fitness levels.",
   },
-  "Peak Performance": {
-    text: "This high-intensity metabolic conditioning and strength workout is designed to push your limits and build the power, stamina, and resilience needed for endurance-based activities or fitness races such as HYROX. Expect a challenging mix of strength training, functional movements, and conditioning circuits that improve muscular endurance and stamina. If you are looking for a group to challenge you and push you to your best, PEAK is for you! Workout format will vary week to week.",
-    note: "Registration required. Class will be canceled if there are no registrants 24 hours prior to class time.",
-  },
-  "Pilates Mat": {
-    text: "Focus on the “powerhouse” (abdomen, lower back, and glutes) of the body, breathing, and alignment in this mind-body class based on the principles of Joseph H. Pilates. Improve strength, flexibility, and posture with these strengthening and supportive exercises that stem from the core of the body. All levels are welcome.",
-  },
-  "Pilates Sculpt": {
-    text: "This class not only strengthens and tones but stretches and lengthens areas of the body. Focusing on postural alignment, strengthening and balancing muscles around the spine as well as focusing on core muscles.",
-  },
-  "Shape & Sculpt": {
-    text: "This class is a 45-minute, total body workout with an emphasis on full-body sculpting, tempo, and core training. Weights will be heavy to effectively increase muscle fatigue to shape the body. All levels are welcome!",
-  },
   "Stages Cycling": {
     text: "Stages flight is a dynamic multimedia fitness experience where entertainment meets training. This indoor cycling program features an interactive display system that allows each rider to work to their optimal training level individually, rewarding effort at any level!",
-    note: "Held in the SHIFT Studio. Reserve a bike in the Stages Studio+ app; reservations open 1 hour before class.",
+    note: "Held in the SHIFT Studio. Register on the Stages+ app; registration opens 1 hour before class.",
   },
   "Step & Sculpt": {
-    text: "Simple, heart-pumping step aerobics combined with strength training intervals to give you a complete cardio and weights workout. This is an excellent cross-training class for all skill and fitness levels.",
+    text: "Simple, heart-pumping step aerobics combined with strength training intervals to give you a complete cardio and weights workout. This is an excellent cross training class for all skill and fitness levels.",
   },
   "Strength & Stretch": {
     text: "Build power and flexibility in one balanced session! This 45-minute class begins with 30 minutes of low-impact strength training to improve muscle tone and endurance and ends with a gentle stretching segment to enhance flexibility, release tension, and promote recovery. Perfect for anyone looking to improve strength, balance, and coordination! Great for beginners or those looking for a low-impact strength option.",
   },
   "Strictly Strength": {
-    text: "A full-body strictly strength class that will leave you feeling stronger and confident. Progressive resistance intervals, which may utilize dumbbells, kettlebells, barbells, benches, and BOSU. All levels welcome.",
+    text: "A full body strictly strength class that will leave you feeling stronger and confident. Progressive resistance intervals which may utilize dumbbells, kettlebells, barbells, benches, and BOSU. All levels welcome.",
   },
   "Swim Fit": {
-    text: "This workout-oriented swim class focuses on enhancing your technique and endurance in the water. Join us to simply improve stroke efficiency or to train for an upcoming event. All levels are welcome.",
+    text: "This workout-oriented swim class focuses on enhancing your technique and endurance in the water. Join us to simply improve stroke efficiency or to train for an upcoming event. All levels welcome.",
   },
   "The Barre Workout": {
-    text: "Barre focuses on engaging specific muscles until they reach fatigue, followed by stretching to create long, lean, and toned muscles.",
+    text: "Barre focuses on engaging specific muscles until they reach fatigue, followed by stretching to create long, lean and toned muscles.",
   },
   "Total Body Burn": {
     text: "Prepare to work every muscle in this fast and fun 45-minute class! This class will focus on compound movements for power and strength combined with isometric holds for a well-balanced, full body workout. TBB is recommended for all levels and modifications will be given to increase or lower intensity.",
   },
   // Heated yoga program — infrared heat.
-  "Warm BodyBalance™": {
-    text: "An athletic blend of yoga, Pilates, and Tai Chi focused on building strength and flexibility. The addition of infrared heat will increase circulation, calorie burn, and muscle elasticity.",
-    heat: WARM,
-  },
   "Warm Bells & Bands": {
-    text: "This class will incorporate the use of dumbbells and bands to strength train, build lean muscles, sculpt the body, and burn a lot of calories! The instructor will lead the class through various timed intervals in a controlled temperature studio between 80-84 degrees to increase heart rate and warm the muscles to move faster. The class will end with some glute and/or abdominal work! Come ready to sweat, build, and tone while blasting a lot of calories! SHOES REQUIRED and bring a MAT!",
+    text: "This class will incorporate the use of dumbbells and bands to strength train, build lean muscles and sculpt the body! Instructor will lead the class through various timed intervals in a controlled temperature studio between 80-84 degrees to increase heart rate and warm the muscles to move faster. Class will end with some glute and/or abdominal work! Come ready to sweat, build, and tone! SHOES REQUIRED and bring a MAT!",
     heat: "Infrared heat · Studio kept between 80–84 degrees. Shoes required; bring a mat.",
   },
   "Warm Flow Yoga": {
@@ -108,11 +97,11 @@ const descriptions = {
     text: "Gentle yoga takes a more restorative approach and combines Iyengar with Yoga therapy to focus on anatomical precision and alignment along with breath work. This class is designed to release areas of chronic tension thereby reducing mental and physical stress for all levels of participants.",
   },
   "Hot Flow Yoga": {
-    text: "This practice is a more vigorous flowing sequence of postures coordinated with breath. The addition of infrared heat will provide increased calorie burn and increased stamina. Class temperature will be between 95-105 degrees.",
+    text: "This practice is a more vigorous flowing sequence of postures coordinated with breath. The addition of infrared heat will provide increased calorie burn, increased stamina and detoxification. Class temperature will be between 95-105 degrees.",
     heat: HOT,
   },
   "Hot Pilates Sculpt": {
-    text: "Focus on the “powerhouse” (abdomen, lower back, and glutes) of the body, breathing, and alignment in this mind-body class based on the principles of Joseph H. Pilates. Improve strength, flexibility, and posture with these strengthening and supportive exercises that stem from the core of the body. All levels are welcome.",
+    text: "Focus on the “powerhouse” (abdomen, lower back and glutes) of the body, breathing and alignment in this mind-body class based on the principles of Joseph H. Pilates. Improve strength, flexibility and posture with these strengthening and supportive exercises that stem from the core of the body. All levels welcome.",
     heat: HOT,
   },
   "Warm & Hot Total Body Fusion": {
@@ -122,7 +111,6 @@ const descriptions = {
 
 /** Schedule names that share a description printed under another name. */
 const aliases: Record<string, keyof typeof descriptions> = {
-  "Stages Cycling+": "Stages Cycling",
   "Warm Gentle Yoga": "Gentle Yoga",
   "Warm Total Body Fusion": "Warm & Hot Total Body Fusion",
   "Hot Total Body Fusion": "Warm & Hot Total Body Fusion",
@@ -152,14 +140,18 @@ export const scheduleReminders = [
 /* ---------------------------------------------------------------- SHIFT Studio */
 
 export type ShiftType = "Cycling" | "Strength";
-export type ShiftClass = { time: string; type: ShiftType; coach: string };
+export type ShiftClass = { time: string; type: ShiftType; coach: string; minutes?: number };
 
 export const shiftIntro =
   "Stone Creek’s cycling studio is evolving into SHIFT Studio, a dynamic, multipurpose space that combines the rides you love with energizing small-group training experiences. More variety, more ways to train, and more opportunities to reach your goals.";
 
-export const shiftEffective = "November 9, 2026";
+/** As printed on the SHIFT schedule ("Effective Jan. 4th"). */
+export const shiftEffective = "January 4";
 
-/** SHIFT schedule, effective November 9, 2026 — all classes 45 minutes. */
+/** Downloadable copy of the printed SHIFT schedule. */
+export const shiftSchedulePdf = "/schedules/shift-schedule-jan-2027.pdf";
+
+/** SHIFT schedule, effective Jan. 4 — all SHIFT Strength classes 45 minutes. */
 export const shiftSchedule: { day: string; classes: ShiftClass[] }[] = [
   {
     day: "Monday",
@@ -169,45 +161,59 @@ export const shiftSchedule: { day: string; classes: ShiftClass[] }[] = [
       { time: "8:30 AM", type: "Cycling", coach: "Berly" },
       { time: "12:00 PM", type: "Cycling", coach: "Anne" },
       { time: "1:30 PM", type: "Strength", coach: "Cat" },
-      { time: "6:00 PM", type: "Strength", coach: "Robyn" },
+      { time: "3:00 PM", type: "Strength", coach: "Robyn" },
+      { time: "5:30 PM", type: "Strength", coach: "Robyn" },
     ],
   },
   {
     day: "Tuesday",
     classes: [
-      { time: "9:30 AM", type: "Strength", coach: "Nicole + Mindy" },
+      { time: "8:30 AM", type: "Strength", coach: "Nicole" },
       { time: "10:30 AM", type: "Strength", coach: "Cat" },
+      { time: "11:30 AM", type: "Strength", coach: "Mindy" },
+      { time: "1:00 PM", type: "Strength", coach: "Jan" },
+      { time: "4:00 PM", type: "Strength", coach: "Robyn" },
+      { time: "5:00 PM", type: "Strength", coach: "Robyn" },
     ],
   },
   {
     day: "Wednesday",
     classes: [
-      { time: "5:15 AM", type: "Cycling", coach: "Judith" },
+      { time: "5:15 AM", type: "Cycling", coach: "Judith/Stefanie" },
       { time: "6:15 AM", type: "Strength", coach: "Orquavian" },
       { time: "8:00 AM", type: "Strength", coach: "Robyn" },
       { time: "9:30 AM", type: "Cycling", coach: "Becca" },
       { time: "12:00 PM", type: "Strength", coach: "Jonathan" },
       { time: "1:30 PM", type: "Strength", coach: "Cat" },
-      { time: "6:00 PM", type: "Strength", coach: "Robyn" },
+      { time: "3:00 PM", type: "Strength", coach: "Robyn" },
+      { time: "5:30 PM", type: "Strength", coach: "Robyn" },
     ],
   },
   {
     day: "Thursday",
     classes: [
       { time: "8:30 AM", type: "Cycling", coach: "Kara" },
-      { time: "9:30 AM", type: "Strength", coach: "Elise + Mindy" },
       { time: "10:30 AM", type: "Strength", coach: "Cat" },
+      { time: "11:30 AM", type: "Strength", coach: "Mindy" },
     ],
   },
   {
     day: "Friday",
     classes: [
+      { time: "6:30 AM", type: "Strength", coach: "Jonathan" },
       { time: "8:00 AM", type: "Strength", coach: "Robyn" },
+      { time: "10:30 AM", type: "Strength", coach: "Cat" },
       { time: "12:00 PM", type: "Cycling", coach: "Nicole" },
     ],
   },
-  { day: "Saturday", classes: [{ time: "9:00 AM", type: "Cycling", coach: "Rotation" }] },
-  { day: "Sunday", classes: [{ time: "9:30 AM", type: "Cycling", coach: "Berly" }] },
+  { day: "Saturday", classes: [{ time: "9:00 AM", type: "Cycling", coach: "Stefanie" }] },
+  {
+    day: "Sunday",
+    classes: [
+      { time: "8:45 AM", type: "Cycling", coach: "Berly", minutes: 30 },
+      { time: "9:30 AM", type: "Cycling", coach: "Berly" },
+    ],
+  },
 ];
 
 export const shiftCycling = {
@@ -215,7 +221,7 @@ export const shiftCycling = {
   price: "Complimentary",
   lead: "Stages Cycling, part of the group fitness program.",
   points: [
-    "Reserve your bike in the Stages Studio+ app, connected to Stone Creek Club & Spa. Bike booking opens one hour before class.",
+    "Reserve your bike in the Stages+ app, connected to Stone Creek Club & Spa. Registration opens one hour before class.",
     "Can’t get a bike? You’re welcome to stand by — arrive at class time to see if any bikes become available.",
     "The studio opens 10 minutes before class and closes immediately afterward to prepare for upcoming programming.",
     "Want to keep the momentum going? Additional Stages bikes are available on the cardio floor for continued riding.",
