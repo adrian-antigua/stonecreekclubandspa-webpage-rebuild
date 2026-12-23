@@ -264,12 +264,12 @@ export type Benefit = { title: string; image?: { src: string; alt: string }; pla
 /**
  * New Member Benefits from /membership-rates; the FITCORE class is its own benefit (club, 2026-12-23).
  * Shown as five for now (2026-12-23): The Movement Science Center consultation is held back.
- * Club Consultation has no photo yet — wanted: a Member Services consultation at a desk with a new member.
+ * Club Consultation uses a clubhouse photo until the club has one of a consultation.
  */
 export const newMemberBenefits: Benefit[] = [
   {
     title: "Club Consultation",
-    placeholder: "a Member Services consultation at a desk with a new member",
+    image: { src: "/images/clubhouse-entrance.jpg", alt: "The Stone Creek clubhouse entrance" },
   },
   {
     title: "2 One Hour Personal Training Sessions",

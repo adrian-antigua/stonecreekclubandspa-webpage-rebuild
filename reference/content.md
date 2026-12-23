@@ -874,5 +874,5 @@ necessarily the person quoted.
   Movement Science Center consultation is held back. Personal Training uses the trainer +
   client photo from the Personal Training brochure PDF
   (`public/images/personal-training-bench-press.jpg`, 451 px wide — a larger original would
-  be sharper). Club Consultation photo `[TBD]`: wanted, someone at a desk with a client.
+  be sharper). Club Consultation shows the clubhouse entrance (no consultation photo exists; a desk-with-a-member photo would replace it).
 - **Menu:** Fascial Stretch Therapy (FST) sits under Training.
