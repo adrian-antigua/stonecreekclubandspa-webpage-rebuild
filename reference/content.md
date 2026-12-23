@@ -876,3 +876,24 @@ necessarily the person quoted.
   (`public/images/personal-training-bench-press.jpg`, 451 px wide — a larger original would
   be sharper). Club Consultation shows the clubhouse entrance (no consultation photo exists; a desk-with-a-member photo would replace it).
 - **Menu:** Fascial Stretch Therapy (FST) sits under Training.
+
+## Hosting, forms and privacy decisions — 2026-12-23 (third batch)
+
+- **Hosting:** moving off HubSpot CMS to Vercel Pro. The GitHub repo stays under Adrian for now.
+  Future page edits won't happen in HubSpot: content edits through Perch, PDFs and similar through Claude.
+- **Forms:** keep using HubSpot (portal 47960829) for now; the club plans to move away from it.
+  - Schedule a visit (Membership, Contact) → HubSpot "Request More Information About Memberships"
+    form `3c309c43-ca0d-4d7b-9c70-549ef93ad94b`. The Contact page's general-inquiry form is folded into it.
+  - Optional email box → also the homepage email signup form `ab67f617-5960-482e-a226-6ddf260d4c2a`.
+  - Employment → HubSpot's own form `ca294383-ece7-4721-95a0-19223b94fce6`, embedded (résumé upload).
+  - Court requests → no form; "Reserve a Court" goes to Club Automation.
+  - Text-message consent box hidden while forms go to HubSpot (nowhere to record it; SMS provider TBD).
+  - Success message (written for the site, for the club to approve): "Thank you. Your request was
+    sent, and we'll be in touch soon."
+- **What the live HubSpot site does today (checked 2026-12-23):** no privacy, cookie or terms page;
+  HubSpot's cookie banner script loads but no banner shows. Loaded without consent: GA4
+  `G-KQHD1J7841`, Google Tag Manager `GTM-5MFSC8K`, Google Ads `AW-413354941`, Meta pixel
+  `932287269099001` (via HubSpot ads), HubSpot analytics and collected-forms, and a script from
+  insiderdata360online.com (unidentified; the club should find out who added it).
+- **Tracking on the new site:** GA4 only, reusing `G-KQHD1J7841`, loaded only after "Accept" in
+  the cookie banner. No ad pixels, Tag Manager or HubSpot tracking.

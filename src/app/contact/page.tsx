@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/content/seo";
-import { DemoForm, type FormField } from "@/components/ui/DemoForm";
+import { DemoForm } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
@@ -28,20 +28,6 @@ const directory = [
   { label: "Café To-Go Orders", display: site.phones.cafe.display, tel: site.phones.cafe.tel },
   { label: "Catering", display: "985.801.7105", tel: "+19858017105" },
   { label: "The Movement Science Center", display: "985.801.7145", tel: "+19858017145" },
-];
-
-const contactFields: FormField[] = [
-  { type: "text", name: "name", label: "Name", required: true, half: true, autoComplete: "name" },
-  { type: "email", name: "email", label: "Email", required: true, half: true, autoComplete: "email" },
-  { type: "tel", name: "phone", label: "Phone number", half: true, autoComplete: "tel" },
-  {
-    type: "select",
-    name: "topic",
-    label: "Topic",
-    options: ["Membership", "Tennis & Pickleball", "Fitness", "The Spa", "Kids & Pebble Creek", "The Café & Catering", "Facility Rentals", "Other"],
-    half: true,
-  },
-  { type: "textarea", name: "message", label: "Message", required: true, rows: 5 },
 ];
 
 export default function ContactPage() {
@@ -131,32 +117,32 @@ export default function ContactPage() {
       </section>
 
       {/* Forms */}
-      <section className="tone-stone section-y" aria-label="Contact forms">
-        <div className="container-site grid gap-20 lg:grid-cols-2 lg:gap-16">
-          <div id="message" className="flex scroll-mt-8 flex-col gap-10">
-            <div className="flex flex-col gap-6">
-              <Eyebrow>Send a Message</Eyebrow>
-              <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
-              General <em className="headline-em">Inquiries</em>
-            </h2>
-            </div>
-            <DemoForm emailOptIn title="General inquiry" fields={contactFields} submitLabel="Send Message" />
-          </div>
-          <div id="visit" className="flex scroll-mt-8 flex-col gap-10 lg:border-l lg:border-line lg:pl-16">
-            <div className="flex flex-col gap-6">
-              <Eyebrow>Schedule a Visit</Eyebrow>
-              <h2 className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+      {/* One form: general questions use the membership interest form (club decision 2026-12-23). */}
+      <section id="visit" className="tone-stone section-y scroll-mt-8" aria-labelledby="visit-title">
+        <span id="message" aria-hidden className="block scroll-mt-8" />
+        <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
+          <div className="flex flex-col gap-6 lg:col-span-4">
+            <Eyebrow>Schedule a Visit</Eyebrow>
+            <h2 id="visit-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
               Tour the <em className="headline-em">Club</em>
             </h2>
-              <p className="text-body text-fg-muted">
-                Meet with our Member Services team to have all your questions answered — or call{" "}
-                <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-em underline underline-offset-4">
-                  {site.phones.membership.display}
-                </a>
-                .
-              </p>
-            </div>
-            <DemoForm emailOptIn title="Schedule a visit" fields={visitFormFields} submitLabel="Request a Tour" />
+            <p className="text-body text-fg-muted">
+              Meet with our Member Services team to have all your questions answered — or call{" "}
+              <a href={`tel:${site.phones.membership.tel}`} className="tabular-nums text-em underline underline-offset-4">
+                {site.phones.membership.display}
+              </a>
+              .
+            </p>
+            <p className="text-body text-fg-muted">
+              Other questions:{" "}
+              <a href={`mailto:${site.email}`} className="text-em underline underline-offset-4">
+                {site.email}
+              </a>
+              .
+            </p>
+          </div>
+          <div className="lg:col-span-7 lg:col-start-6">
+            <DemoForm emailOptIn form="interest" title="Schedule a visit" fields={visitFormFields} submitLabel="Request a Tour" />
           </div>
         </div>
       </section>

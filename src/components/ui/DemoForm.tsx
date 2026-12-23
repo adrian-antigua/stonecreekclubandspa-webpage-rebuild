@@ -3,10 +3,14 @@
 import { useId, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
+import { formsLive, smsOptIn, type SiteFormKey } from "@/content/forms";
+import { site } from "@/content/site";
 import { Button } from "./Button";
 import { useToast } from "./Toast";
 
 export const DEMO_MESSAGE = "Demo mode: this form isn't connected yet.";
+const SENT_MESSAGE = "Thank you. Your request was sent, and we’ll be in touch soon.";
+const FAILED_MESSAGE = `Sorry, your request didn’t go through. Please try again or call ${site.phones.main.display}.`;
 
 type BaseField = { name: string; label: string; required?: boolean; half?: boolean };
 
@@ -28,6 +32,11 @@ type DemoFormProps = {
   className?: string;
   /** Adds an optional, unchecked "email me updates" box (marketing consent is never assumed). */
   emailOptIn?: boolean;
+  /**
+   * Which form this is, for /api/forms (which forwards it to HubSpot once forms are live).
+   * Leave out for a form that is only a demo; it then sends nothing.
+   */
+  form?: SiteFormKey;
 };
 
 const EMAIL_OPT_IN: FormField = {
@@ -51,8 +60,9 @@ const SMS_OPT_IN: FormField = {
 const inputClass =
   "w-full rounded-[2px] border border-line bg-bg px-4 py-3 text-body text-fg transition-colors placeholder:text-fg-muted/70 hover:border-fg/50 focus-visible:border-em aria-[invalid=true]:border-error";
 
-export function DemoForm({ fields: baseFields, submitLabel, title, className, emailOptIn = false }: DemoFormProps) {
-  const hasPhone = baseFields.some((f) => f.type === "tel");
+export function DemoForm({ fields: baseFields, submitLabel, title, className, emailOptIn = false, form: formKey }: DemoFormProps) {
+  const live = formsLive && Boolean(formKey);
+  const hasPhone = smsOptIn && baseFields.some((f) => f.type === "tel");
   const fields = [...baseFields, ...(emailOptIn ? [EMAIL_OPT_IN] : []), ...(hasPhone ? [SMS_OPT_IN] : [])];
   const { showToast } = useToast();
   const formId = useId();
@@ -82,20 +92,42 @@ export function DemoForm({ fields: baseFields, submitLabel, title, className, em
       return;
     }
 
+    if (!formKey) {
+      showToast(DEMO_MESSAGE);
+      return;
+    }
     setSubmitting(true);
+    let message = FAILED_MESSAGE;
     try {
       const data = new FormData(form);
-      // Demo only: never upload attached files, even to the local stub.
+      // Our route never takes files; a form with an upload is embedded from its provider instead.
       for (const f of fields) if (f.type === "file") data.delete(f.name);
-      await fetch("/api/demo", { method: "POST", body: data });
+      data.set("_form", formKey);
+      data.set("_page", window.location.pathname);
+      data.set("_title", document.title);
+      const res = await fetch("/api/forms", { method: "POST", body: data });
+      const body = (await res.json().catch(() => ({}))) as { ok?: boolean; demo?: boolean; error?: string };
+      if (body.ok) {
+        message = body.demo ? DEMO_MESSAGE : SENT_MESSAGE;
+        if (!body.demo) form.reset();
+      } else if (body.error) message = body.error;
+    } catch {
+      // Network failure: keep FAILED_MESSAGE.
     } finally {
       setSubmitting(false);
-      showToast(DEMO_MESSAGE);
+      showToast(message);
     }
   }
 
   return (
     <form noValidate onSubmit={onSubmit} aria-label={title} className={cn("grid gap-6 sm:grid-cols-2", className)}>
+      {/* Spam trap: hidden from people and assistive tech; bots that fill it are ignored. */}
+      <div aria-hidden className="absolute -left-[10000px] size-px overflow-hidden">
+        <label>
+          Company
+          <input type="text" name="_company" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       {fields.map((field) => {
         const id = `${formId}-${field.name}`;
         const errorId = `${id}-error`;
@@ -222,7 +254,7 @@ export function DemoForm({ fields: baseFields, submitLabel, title, className, em
             </Link>
             .
           </p>
-          <p>Demo site — submissions aren’t sent anywhere.</p>
+          {!live && <p>Demo site — submissions aren’t sent anywhere.</p>}
         </div>
         <Button type="submit" disabled={submitting}>
           {submitting ? "Sending…" : submitLabel}

@@ -2,8 +2,19 @@
 
 A fully designed proof-of-concept redesign of [stonecreekclubandspa.com](https://www.stonecreekclubandspa.com)
 for Stone Creek Club & Spa, "The Northshore Sports Resort" in Covington, Louisiana. It shows
-ownership what a site that matches the property could look like. **It is not production** —
-forms are mocked and nothing is connected to the club's systems.
+ownership what a site that matches the property could look like. **It is not production yet.**
+Forms are wired to the club's HubSpot account but stay in demo mode until launch (see below).
+
+## Launch settings (Vercel environment variables)
+
+| Variable | Value | Effect |
+|---|---|---|
+| `NEXT_PUBLIC_FORMS_LIVE` | `true` | Forms send to HubSpot and the employment page embeds HubSpot's application. Unset: demo mode. |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | `G-KQHD1J7841` (the club's existing GA4 property) | Shows the cookie banner; GA4 loads only after "Accept". Unset: no banner, no analytics. |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.stonecreekclubandspa.com` | Canonical URLs and sitemap (this is also the default). |
+
+Set them for Production only, at cutover, so test visits and submissions never reach the club's
+real data.
 
 ## Run it
 
@@ -29,7 +40,7 @@ No component libraries — all primitives live in `src/components/ui`.
 | `/kids` | Pebble Creek childcare (hours, fees, director), programs, Parent's Night Out, birthday packages, youth access policy, swim lessons |
 | `/cafe` | Philosophy, hours, menu highlights, smoothies, Tower Bar, catering, facility rentals |
 | `/about` | Story, mission, vision, five values, awards, community partners & donations, full hours, map |
-| `/contact` | Address, map, phone directory, all hours, general-inquiry and schedule-a-visit forms |
+| `/contact` | Address, map, phone directory, all hours, schedule-a-visit form |
 | `/styleguide` | Design tokens and every component rendered with real content |
 
 ## Where things live
@@ -45,9 +56,13 @@ No component libraries — all primitives live in `src/components/ui`.
 
 ## What's mocked
 
-- **Every form** (schedule a visit, contact, spa booking, court request) posts to a local stub,
-  `src/app/api/demo/route.ts`, which stores and sends nothing. The visitor sees a toast:
-  "Demo mode: this form isn't connected yet."
+- **Forms, until launch.** The schedule-a-visit form (Membership and Contact; general questions use
+  it too) posts to `src/app/api/forms/route.ts`, which validates it and, once
+  `NEXT_PUBLIC_FORMS_LIVE=true`, forwards it to HubSpot's "Request More Information" form (ticking
+  the email box also adds the visitor to the email signup form). Until then it shows "Demo mode:
+  this form isn't connected yet." Only that route knows about HubSpot, so moving off HubSpot later
+  changes one file. The employment application embeds HubSpot's own form when live, because only
+  it can take a résumé upload. Court reservations link to Club Automation; there is no court form.
 - **Group fitness schedule** — real class names and studios from the club's materials, with
   illustrative days and times. It's labeled "Sample data" on the page. The real Fall 2026 schedule
   is `reference/brand/pdfs/class-schedule-fall-2026.pdf`.
@@ -68,7 +83,7 @@ No component libraries — all primitives live in `src/components/ui`.
   Parent's Night Out dates (Oct 23, Nov 20), the 2026 tennis calendar.
 - **Still `[TBD]`**: café director (hiring), Ryan Lewis's photo, Brennan Blossman's title, email
   and photo, a Movement Science Center photo, the fifth studio's name, Nicole
-  Richard's specializations and email, the GA4 measurement ID, the SMS provider. By the club's
+  Richard's specializations and email, the SMS provider. By the club's
   choice, owners stay unnamed and some prices are not published (see `reference/content.md`,
   "Club answers — 2026-12-23").
 - **Watermarked aerials** in `reference/brand/` (Cloud X Photography) are deliberately unused.

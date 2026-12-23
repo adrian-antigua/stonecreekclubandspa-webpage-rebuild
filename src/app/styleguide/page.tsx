@@ -377,7 +377,7 @@ export default function StyleguidePage() {
         </div>
       </GuideSection>
 
-      <GuideSection id="visit" index="12" title="DemoForm & Toast" note="Posts to a local stub, then shows the demo toast. Nothing is sent anywhere." className="bg-stone-100">
+      <GuideSection id="visit" index="12" title="DemoForm & Toast" note="Without a form key it sends nothing and shows the demo toast. With one, it posts to /api/forms." className="bg-stone-100">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <SectionHeading

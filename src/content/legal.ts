@@ -1,10 +1,14 @@
 /**
  * Privacy, Terms, Cookies and Accessibility: DRAFTS for Stone Creek Club & Spa and its
  * counsel to review. Statements about how this website works are facts about this build
- * (forms, embeds, consent-based analytics). Business and legal decisions are left as [TBD: …] and
+ * (forms sent to HubSpot, Vercel hosting, embeds, consent-based analytics). Reviewed 2026-12-23
+ * against the live HubSpot site, which had no privacy or cookie policy and loaded analytics, ad
+ * and HubSpot tracking without asking; the rebuild loads only GA4, and only after consent.
+ * Business and legal decisions are left as [TBD: …] and
  * render highlighted, so nothing is published as the club's position until it says so.
  */
 import { analytics } from "./analytics";
+import { smsOptIn } from "./forms";
 import { fullAddress, site } from "./site";
 
 export type LegalBlock = string | { list: string[] };
@@ -43,13 +47,12 @@ export const privacyPolicy: LegalDoc = {
         "We collect only what you choose to send through the forms on this site:",
         {
           list: [
-            "Tour and membership inquiries: name, email, phone number, your interests and how you heard about us.",
-            "General inquiries: name, email, phone number, topic and your message.",
-            "Spa appointment and court requests: name, contact details, the service or court you want and your preferred times.",
-            "Employment applications: contact details, address, work history, references, education, availability, desired salary, answers to eligibility questions (including age, U.S. citizenship and criminal history) and an optional résumé.",
+            "Tour, membership and general inquiries: name, email, phone number, your interests and how you heard about us.",
+            "Employment applications: contact details, address, work history, references, education, availability, desired salary, answers to eligibility questions (including age, U.S. citizenship and criminal history) and a résumé if you attach one.",
             "Email updates, only if you tick the optional box on a form.",
           ],
         },
+        "Court reservations, Member Login, spa bookings and spa group inquiries happen on our providers’ own sites (Club Automation, Mindbody and Microsoft Forms), not through forms on this website.",
         "Please do not send health, payment or other sensitive information through website forms.",
       ],
     },
@@ -57,8 +60,9 @@ export const privacyPolicy: LegalDoc = {
       heading: "Information collected automatically",
       blocks: [
         analytics.enabled
-          ? "If you accept analytics cookies in the banner, we use Google Analytics to measure how visitors use this website (for example pages viewed, time on page, device type and approximate location). Google Analytics is not loaded and sets no cookies unless you accept, and you can withdraw consent at any time under “Cookie settings”. We do not use advertising cookies. Your consent choice is stored in your browser. Like any website,"
-          : "This website does not use analytics, advertising or tracking cookies; it stores nothing in your browser except, if analytics is offered, your cookie choice. Like any website, our hosting provider records basic technical information (such as IP address, browser type and the pages requested) in server logs to deliver and protect the site. [TBD: name the hosting provider and its log retention period.]",
+          ? "If you accept analytics cookies in the banner, we use Google Analytics to measure how visitors use this website (for example pages viewed, time on page, device type and approximate location). Google Analytics is not loaded and sets no cookies unless you accept, and you can withdraw consent at any time under “Cookie settings”. We do not use advertising cookies. Your consent choice is stored in your browser."
+          : "This website does not use analytics, advertising or tracking cookies.",
+        "Like any website, our hosting provider, Vercel, records basic technical information (such as IP address, browser type and the pages requested) in server logs to deliver and protect the site. [TBD: log retention period.]",
         "Some pages include content from other companies. See our Cookie Policy for how those services work.",
       ],
     },
@@ -79,18 +83,31 @@ export const privacyPolicy: LegalDoc = {
     {
       heading: "How we share information",
       blocks: [
-        "We share information only with service providers that help us run the club and this website, and only for that purpose. [TBD: list providers, e.g. member management (Club Automation), spa booking (Mindbody), email and form tools.] We may also disclose information when required by law or to protect our members, staff and property.",
+        "We share information only with service providers that help us run the club and this website, and only for that purpose. For this website they are:",
+        {
+          list: [
+            "HubSpot, which receives the forms on this site, keeps our contact records and our email list.",
+            "Vercel, which hosts this website.",
+            "Google, for Google Analytics if you accept analytics cookies, and for the embedded map and videos.",
+            "Club Automation (Member Login and court reservations), Mindbody (spa booking and gift cards) and Microsoft Forms (spa group booking inquiries), on their own sites when you follow a link there.",
+          ],
+        },
+        "[TBD: club to add any other providers that receive this information.] We may also disclose information when required by law or to protect our members, staff and property.",
         "[TBD: club to confirm] We do not sell your personal information and do not share it for targeted advertising.",
       ],
     },
     {
       heading: "Text messages",
       id: "text-messages",
-      blocks: [
-        "If you check the text-message box on a form, you agree that Stone Creek Club & Spa may send recurring automated text messages to the mobile number you gave, including replies to your request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies, and message and data rates may apply.",
-        "Reply STOP to any message to stop receiving texts, or HELP for help. You can also contact us below.",
-        "We do not sell, rent or share your mobile number or your text-message consent with third parties or affiliates for their own marketing. We share it only with the messaging provider that sends texts for us. [TBD: name the SMS provider; counsel to confirm wording.]",
-      ],
+      blocks: smsOptIn
+        ? [
+            "If you check the text-message box on a form, you agree that Stone Creek Club & Spa may send recurring automated text messages to the mobile number you gave, including replies to your request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies, and message and data rates may apply.",
+            "Reply STOP to any message to stop receiving texts, or HELP for help. You can also contact us below.",
+            "We do not sell, rent or share your mobile number or your text-message consent with third parties or affiliates for their own marketing. We share it only with the messaging provider that sends texts for us. [TBD: name the SMS provider; counsel to confirm wording.]",
+          ]
+        : [
+            "Forms on this website do not sign you up for text messages. If we offer text messages, we will ask for your consent separately and update this section first.",
+          ],
     },
     {
       heading: "How long we keep it",
@@ -167,13 +184,15 @@ export const termsOfUse: LegalDoc = {
       heading: "Text messages",
       id: "text-messages",
       blocks: [
-        "Text messages are sent only to people who opt in on a form. By opting in you agree to receive recurring automated texts from Stone Creek Club & Spa about your request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel and HELP for help. Carriers are not liable for delayed or undelivered messages. See our Privacy Policy for how we handle your number. [TBD: counsel to confirm.]",
+        smsOptIn
+          ? "Text messages are sent only to people who opt in on a form. By opting in you agree to receive recurring automated texts from Stone Creek Club & Spa about your request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel and HELP for help. Carriers are not liable for delayed or undelivered messages. See our Privacy Policy for how we handle your number. [TBD: counsel to confirm.]"
+          : "Forms on this website do not sign you up for marketing text messages. See our Privacy Policy.",
       ],
     },
     {
       heading: "Other websites",
       blocks: [
-        "Links to Member Login (Club Automation), spa booking, social media, maps and video services take you to sites we do not control. Their own terms and privacy policies apply.",
+        "Links to Member Login and court reservations (Club Automation), spa booking (Mindbody), social media, maps and video services take you to sites we do not control. Their own terms and privacy policies apply.",
       ],
     },
     {
@@ -227,6 +246,7 @@ export const cookiePolicy: LegalDoc = {
           list: [
             "Videos are embedded with YouTube’s privacy-enhanced mode (youtube-nocookie.com). YouTube does not store cookies for a video until you choose to play it. Once you press play, Google’s privacy policy applies.",
             "The map on the About and Contact pages is provided by Google Maps, which may set cookies when the map loads. Google’s privacy policy applies.",
+            "The employment application is HubSpot’s own form, loaded from HubSpot when you open the Employment page. HubSpot may set cookies it needs to deliver and protect the form, and HubSpot’s privacy policy applies. The other forms on this site are sent from our own server and set no cookies.",
           ],
         },
       ],
@@ -234,7 +254,7 @@ export const cookiePolicy: LegalDoc = {
     {
       heading: "Sites we link to",
       blocks: [
-        "Member Login, spa booking, Instagram, Facebook and LinkedIn are separate websites with their own cookie practices, which apply once you follow a link there.",
+        "Member Login and court reservations (Club Automation), spa booking (Mindbody), Instagram, Facebook and LinkedIn are separate websites with their own cookie practices, which apply once you follow a link there.",
       ],
     },
     {

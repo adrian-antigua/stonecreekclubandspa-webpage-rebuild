@@ -395,3 +395,145 @@ body:has([data-nav-hero]) .site-header:not([data-scrolled="true"]) .nav-link::af
 body:has([data-nav-hero]) .site-header:not([data-scrolled="true"]) :focus-visible {
   outline-color: var(--color-sky-300);
 }
+
+/*
+ * HubSpot embedded forms (HubSpotForm, rendered with HubSpot's own CSS turned off).
+ * Mirrors DemoForm's fields so the employment application matches the rest of the site.
+ */
+.hs-embed form {
+  display: grid;
+  gap: 1.5rem;
+}
+.hs-embed fieldset {
+  max-width: none !important;
+  display: grid;
+  gap: 1.5rem;
+}
+@media (width >= 40rem) {
+  .hs-embed fieldset.form-columns-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.hs-embed .hs-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: auto !important;
+  float: none !important;
+}
+.hs-embed .hs-form-field > label {
+  font-size: var(--text-eyebrow);
+  line-height: var(--text-eyebrow--line-height);
+  letter-spacing: var(--text-eyebrow--letter-spacing);
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--t-muted);
+}
+.hs-embed .hs-form-required {
+  color: var(--t-em);
+  margin-left: 0.25em;
+}
+.hs-embed .input {
+  margin: 0 !important;
+}
+.hs-embed input.hs-input:not([type="checkbox"], [type="radio"], [type="file"]),
+.hs-embed select.hs-input,
+.hs-embed textarea.hs-input {
+  /* !important: HubSpot injects the account's form styles with very specific selectors. */
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 2px !important;
+  border: 1px solid var(--t-line) !important;
+  background-color: var(--t-bg) !important;
+  padding: 0.75rem 1rem !important;
+  font-family: var(--font-sans) !important;
+  font-size: var(--text-body) !important;
+  line-height: 1.5 !important;
+  color: var(--t-fg) !important;
+  box-shadow: none !important;
+  transition: border-color 0.2s;
+}
+.hs-embed textarea.hs-input {
+  min-height: 7rem;
+}
+.hs-embed .hs-input:hover {
+  border-color: color-mix(in srgb, var(--t-fg) 50%, transparent) !important;
+}
+.hs-embed .hs-input:focus-visible {
+  border-color: var(--t-em) !important;
+}
+.hs-embed .hs-input.invalid.error {
+  border-color: var(--color-error) !important;
+}
+.hs-embed input[type="file"].hs-input {
+  font-size: var(--text-small);
+  color: var(--t-fg);
+}
+.hs-embed .inputs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.hs-embed .inputs-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: var(--text-body);
+  color: var(--t-fg);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.hs-embed .hs-fieldtype-booleancheckbox .inputs-list label {
+  font-size: var(--text-small);
+  color: var(--t-muted);
+}
+.hs-embed input[type="checkbox"],
+.hs-embed input[type="radio"] {
+  margin-top: 0.3em;
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  accent-color: var(--t-em);
+}
+.hs-embed .legal-consent-container,
+.hs-embed .hs-richtext,
+.hs-embed .hs-field-desc {
+  font-size: var(--text-small);
+  color: var(--t-muted);
+}
+.hs-embed .hs-error-msgs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.hs-embed .hs-error-msg,
+.hs-embed .hs-main-font-element {
+  font-size: var(--text-small);
+  color: var(--color-error);
+}
+.hs-embed .hs-submit .actions {
+  padding: 0;
+}
+.hs-embed .hs-button {
+  cursor: pointer;
+  border: 1px solid var(--t-accent);
+  background-color: var(--t-accent);
+  color: var(--t-on-accent);
+  padding: 1rem 1.75rem;
+  font-size: var(--text-eyebrow);
+  letter-spacing: var(--text-eyebrow--letter-spacing);
+  font-weight: 500;
+  text-transform: uppercase;
+  transition: background-color 0.5s, color 0.5s;
+}
+.hs-embed .hs-button:hover {
+  background-color: transparent;
+  color: var(--t-accent);
+}
+.hs-embed .submitted-message {
+  font-size: var(--text-body);
+  color: var(--t-fg);
+}

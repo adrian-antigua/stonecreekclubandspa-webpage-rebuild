@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
-import { DemoForm, type FormField } from "@/components/ui/DemoForm";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { ImageTextSection } from "@/components/ui/ImageTextSection";
@@ -29,21 +28,6 @@ export const metadata: Metadata = pageMeta({
   imageAlt: "Aerial view of the tennis courts at Stone Creek Club & Spa in Covington, Louisiana",
 });
 
-const reserveFields: FormField[] = [
-  { type: "text", name: "name", label: "Name", required: true, half: true, autoComplete: "name" },
-  { type: "email", name: "email", label: "Email", required: true, half: true, autoComplete: "email" },
-  { type: "tel", name: "phone", label: "Phone number", half: true, autoComplete: "tel" },
-  {
-    type: "select",
-    name: "court",
-    label: "Court",
-    options: ["Clay Hydro-Court", "Hard court", "Pickleball court"],
-    half: true,
-  },
-  { type: "text", name: "when", label: "Preferred day & time", required: true },
-  { type: "textarea", name: "notes", label: "Notes", rows: 3 },
-];
-
 export default function TennisPage() {
   return (
     <>
@@ -57,7 +41,7 @@ export default function TennisPage() {
           alt: "Blue and green hard courts lined with Stone Creek windscreens, light poles and tall pines",
         }}
         videoSrc="/videos/site-tennis-header-loop.mp4"
-        cta={{ label: "Reserve a Court", href: "#reserve" }}
+        cta={{ label: "Reserve a Court", href: courtReservationUrl }}
       />
 
       {/* Intro */}
@@ -154,7 +138,7 @@ export default function TennisPage() {
           src: "/images/pickleball-doubles-play.jpg",
           alt: "A doubles pickleball match on the blue courts, Stone Creek windscreen behind",
         }}
-        cta={{ label: "Reserve a Court", href: "#reserve" }}
+        cta={{ label: "Reserve a Court", href: courtReservationUrl }}
       >
         <p>
           Pickleball is one of the fastest-growing sports in the country. It’s a fun, social game designed to appeal to
@@ -261,12 +245,14 @@ export default function TennisPage() {
 
       {/* Reserve */}
       <section id="reserve" className="tone-sand section-y" aria-labelledby="reserve-title">
-        <div className="container-site grid gap-12 lg:grid-cols-12">
-          <div className="flex flex-col gap-6 lg:col-span-4">
+        <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="flex flex-col gap-6 lg:col-span-5">
             <Eyebrow number="07">Reserve a Court</Eyebrow>
             <h2 id="reserve-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
               Book Your Court <em className="headline-em">Time</em>
             </h2>
+          </div>
+          <div className="flex flex-col gap-6 lg:col-span-6 lg:col-start-7 lg:pt-12">
             <p className="text-body text-fg-muted">
               Members reserve courts through Club Automation — online through the Member Portal, in the Stone Creek Member
               App, or by calling the club at{" "}
@@ -278,14 +264,10 @@ export default function TennisPage() {
             <p className="text-small text-fg-muted">
               Prime time: Monday–Thursday 9 AM–12 PM &amp; 5–8 PM · Friday–Saturday 9 AM–12 PM.
             </p>
+            {/* Court requests go straight to Club Automation (club decision 2026-12-23); no site form. */}
             <div>
-              <Button variant="outline" href={courtReservationUrl}>
-                Member Login to Reserve
-              </Button>
+              <Button href={courtReservationUrl}>Reserve a Court</Button>
             </div>
-          </div>
-          <div className="lg:col-span-7 lg:col-start-6">
-            <DemoForm emailOptIn title="Request a court" fields={reserveFields} submitLabel="Request a Court" />
           </div>
         </div>
       </section>
