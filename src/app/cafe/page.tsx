@@ -11,7 +11,6 @@ import {
   cateringContact,
   cateringHighlights,
   menuHighlights,
-  rentalsContact,
   smoothies,
   venues,
 } from "@/content/cafe";
@@ -252,10 +251,7 @@ export default function CafePage() {
           <a href={`tel:${site.phones.main.tel}`} className={`tabular-nums ${linkClass}`}>
             {site.phones.main.display}
           </a>{" "}
-          for rental inquiries, or contact {rentalsContact.name} —{" "}
-          <a href={`mailto:${rentalsContact.email}`} className={`break-all ${linkClass}`}>
-            {rentalsContact.email}
-          </a>
+          for rental inquiries.
         </p>
       </ImageTextSection>
     </>

@@ -62,6 +62,14 @@ export function Button({ variant = "solid", size = "md", className, children, ..
         </a>
       );
     }
+    // Static files (PDFs) are plain links, not client-side routes.
+    if (/\.pdf$/i.test(href)) {
+      return (
+        <a href={href} className={classes} {...anchorProps}>
+          {inner}
+        </a>
+      );
+    }
     return (
       <Link href={href} className={classes} {...anchorProps}>
         {inner}

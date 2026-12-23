@@ -116,4 +116,3 @@ export const venues = [
   { name: "Focus Suite", detail: "Seats up to 5 — Zoom meetings, interviews and studying." },
 ];
 
-export const rentalsContact = { name: "Claudia Guidry", email: "ClaudiaG@StoneCreekClubandSpa.com" };

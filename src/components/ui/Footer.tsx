@@ -9,6 +9,13 @@ import { HoursTable } from "./HoursTable";
 // Static on purpose: Cache Components disallows `new Date()` in a prerendered shell.
 const COPYRIGHT_YEAR = 2026;
 
+/** Printed club documents, served from /public. */
+const downloads = [
+  { href: "/guides/stone-creek-member-guide-2026.pdf", label: "Member Guide (PDF)" },
+  { href: "/schedules/group-fitness-schedule-winter-2027.pdf", label: "Group Fitness Schedule (PDF)" },
+  { href: "/schedules/shift-schedule-jan-2027.pdf", label: "SHIFT Schedule (PDF)" },
+];
+
 const legalLinks = [
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },
@@ -42,6 +49,15 @@ export function Footer() {
                   <a href={s.href} target="_blank" rel="noopener noreferrer" className="eyebrow link-grow text-fg-muted hover:text-fg">
                     {s.label}
                     <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <ul aria-label="Downloads" className="flex flex-col gap-2 text-small">
+              {downloads.map((d) => (
+                <li key={d.href}>
+                  <a href={d.href} className="link-grow text-fg/85 hover:text-fg">
+                    {d.label}
                   </a>
                 </li>
               ))}

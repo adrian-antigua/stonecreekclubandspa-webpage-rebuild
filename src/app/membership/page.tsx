@@ -28,6 +28,8 @@ export const metadata: Metadata = pageMeta({
   imageAlt: "The clubhouse and saltwater lap pool at Stone Creek Club & Spa",
 });
 
+const MEMBER_GUIDE_PDF = "/guides/stone-creek-member-guide-2026.pdf";
+
 const policyNotes = [
   {
     title: "Membership Holds",
@@ -174,18 +176,34 @@ export default function MembershipPage() {
               of joining.
             </p>
           </div>
-          <ol className="grid border-t border-line sm:grid-cols-2 lg:grid-cols-5">
+          <ol className="grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8">
             {newMemberBenefits.map((benefit, i) => (
-              <Reveal
-                as="li"
-                key={benefit}
-                delay={i * 80}
-                className="flex flex-col gap-4 border-b border-line py-8 sm:pr-8 lg:border-b-0 lg:pl-6 lg:[&:not(:first-child)]:border-l lg:first:pl-0"
-              >
-                <span aria-hidden className="font-display text-h2 font-light text-em">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span className="text-body text-fg">{benefit}</span>
+              <Reveal as="li" key={benefit.title} delay={(i % 3) * 80} className="flex flex-col gap-5">
+                <div className="zoom-img relative aspect-[4/3] overflow-hidden bg-surface">
+                  {benefit.image ? (
+                    <Image
+                      src={benefit.image.src}
+                      alt={benefit.image.alt}
+                      fill
+                      sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
+                      className="object-cover"
+                    />
+                  ) : (
+                    <div
+                      role="img"
+                      aria-label={`Photo placeholder: ${benefit.title}`}
+                      className="flex h-full items-end p-5"
+                    >
+                      <span className="eyebrow text-fg-muted">Photo to come</span>
+                    </div>
+                  )}
+                </div>
+                <div className="grid grid-cols-[auto_1fr] items-baseline gap-5 border-t border-line pt-5">
+                  <span aria-hidden className="font-display text-h2 font-light tabular-nums text-em">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="text-body-lg text-fg">{benefit.title}</span>
+                </div>
               </Reveal>
             ))}
           </ol>
@@ -195,11 +213,19 @@ export default function MembershipPage() {
       {/* Policies */}
       <section id="policies" className="tone-stone section-y" aria-labelledby="policies-title">
         <div className="container-site flex flex-col gap-12">
-          <div className="flex flex-col gap-6">
-            <Eyebrow number="04">From the Member Guide</Eyebrow>
-            <h2 id="policies-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
-              Good to <em className="headline-em">Know</em>
-            </h2>
+          <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+            <div className="flex flex-col gap-6">
+              <Eyebrow number="04">From the Member Guide</Eyebrow>
+              <h2 id="policies-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05]">
+                Good to <em className="headline-em">Know</em>
+              </h2>
+            </div>
+            <div id="member-guide" className="flex scroll-mt-28 flex-col items-start gap-3 md:items-end">
+              <Button variant="outline" href={MEMBER_GUIDE_PDF}>
+                Download the Member Guide (PDF)
+              </Button>
+              <p className="text-small text-fg-muted">2026 Member Guide · PDF, 550 KB</p>
+            </div>
           </div>
           <div className="grid gap-12 md:grid-cols-2 md:gap-10 xl:grid-cols-4">
             {policyNotes.map((note, i) => (
@@ -237,9 +263,9 @@ export default function MembershipPage() {
               Meet with our Member Services team to have all your questions answered.
             </p>
           </div>
-          <ul className="grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3 md:gap-x-8 lg:grid-cols-4 lg:gap-x-6 xl:grid-cols-7">
+          <ul className="grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3 md:gap-x-8 lg:grid-cols-4 lg:gap-x-6 xl:grid-cols-6">
             {memberServicesTeam.map((person, i) => (
-              <Reveal as="li" key={person.email} delay={(i % 6) * 80} className="flex flex-col gap-4">
+              <Reveal as="li" key={person.name} delay={(i % 6) * 80} className="flex flex-col gap-4">
                 <div className="relative aspect-[4/5] overflow-hidden bg-surface">
                   {person.photo ? (
                     <Image
@@ -262,12 +288,14 @@ export default function MembershipPage() {
                 <div className="flex flex-col gap-1">
                   <h3 className="font-display text-h3 font-medium leading-tight">{person.name}</h3>
                   <p className="text-small text-fg-muted">{person.title}</p>
-                  <a
-                    href={`mailto:${person.email}`}
-                    className="mt-2 w-fit text-small text-em underline underline-offset-4 hover:text-fg"
-                  >
-                    Contact {person.name.split(" ")[0]}
-                  </a>
+                  {person.email && (
+                    <a
+                      href={`mailto:${person.email}`}
+                      className="mt-2 w-fit text-small text-em underline underline-offset-4 hover:text-fg"
+                    >
+                      Contact {person.name.split(" ")[0]}
+                    </a>
+                  )}
                 </div>
               </Reveal>
             ))}
