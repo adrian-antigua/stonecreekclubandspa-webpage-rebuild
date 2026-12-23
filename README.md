@@ -66,7 +66,8 @@ No component libraries — all primitives live in `src/components/ui`.
   Beyond", "The Northshore Sports Resort").
 - **Time-sensitive content** that will go stale: the SHIFT studio closure (Oct 26 – Nov 2, 2026),
   Parent's Night Out dates (Oct 23, Nov 20), the 2026 tennis calendar.
-- **Still `[TBD]`**: café director (hiring), Ryan Lewis's photo, the fifth studio's name, Nicole
+- **Still `[TBD]`**: café director (hiring), Ryan Lewis's photo, Brennan Blossman's title, email
+  and photo, a Movement Science Center photo, the fifth studio's name, Nicole
   Richard's specializations and email, the GA4 measurement ID, the SMS provider. By the club's
   choice, owners stay unnamed and some prices are not published (see `reference/content.md`,
   "Club answers — 2026-12-23").

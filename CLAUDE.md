@@ -52,8 +52,8 @@ luxury-hospitality system as the references, tuned for a Louisiana resort:
    photography. No pure black, no pure white, no SaaS blue.
 4. **Alternating image/text sections** — eyebrow → short headline → 2–3 sentences →
    text-link CTA, large photo alongside, left/right alternating, py-24 to py-40.
-5. **Minimal nav** — logo left, 6 links max (Membership, Fitness, Tennis, Spa, Kids,
-   Café), one solid CTA ("Schedule a Visit"), phone visible on desktop. Transparent over
+5. **Minimal nav** — logo left, 7 links (Membership, Training, Group Fitness, Tennis, Spa,
+   Kids, Café — the club asked for separate Training and Group Fitness tabs), one solid CTA ("Schedule a Visit"), phone visible on desktop. Transparent over
    hero, solid on scroll. Full-screen overlay menu on mobile. "Member Login" as a quiet
    text link, not a button.
 6. **Subtle motion** — fade-up scroll reveal, slow hero zoom. Nothing bouncy.
@@ -78,7 +78,7 @@ luxury-hospitality system as the references, tuned for a Louisiana resort:
 - Primitives: `NumberedList` (hairline rows), `PhotoBand` (full-bleed photo, text bottom-left),
   `FilmBlock` (poster + round play button → video dialog), `ClosingBand` (above every footer),
   `Hero` (bottom-anchored, eyebrow, emphasis, subline, CTA + secondary link, hairline scroll cue).
-- Nav: logo, six links at xl, Member Login, "Schedule a Visit", and a **Menu** button that opens
+- Nav: logo, seven links at xl, Member Login, "Schedule a Visit", and a **Menu** button that opens
   a numbered full-screen menu (`menuGroups` in `src/content/site.ts`) at every breakpoint.
 
 What NOT to do: icon bento grids, gradient buttons, SaaS pricing tables, emoji, stock
@@ -92,9 +92,10 @@ dumbbell photos, HubSpot-style stacked full-width color bands.
   cards with real rates and enrollment fees; New Member Benefits list; month-to-month
   promise; Member Services team grid (6 people, photos as placeholders unless provided);
   TrainAway passport note; schedule-a-visit DemoForm.
-- `/fitness` — floor description (two-story windows, pine ceilings, equipment brands),
-  Group Fitness (80+ classes, 5 studios), FITCORE/Pilates, Fascial Stretch Therapy,
-  Personal Training. Schedule as filterable table from static JSON, labeled sample.
+- `/training` — Personal Training, SHIFT Studio (logo, reel, schedule + PDF), Fascial Stretch
+  Therapy (own menu entry), Pilates/FITCORE. `/fitness` redirects here.
+- `/group-fitness` — 80+ classes, 5 studios, heated program, the Winter 2027 schedule as a
+  filterable table from static JSON with a PDF download, fitness floor, adult-only hours.
 - `/tennis` — "Where Tennis Thrives": 9 clay Hydro-Courts, 5 hard courts, 4 pickleball,
   practice court, 12,000W lighting; Adult / Junior / Pickleball / Meet Our Pros sections;
   awards.

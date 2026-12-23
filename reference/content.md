@@ -87,13 +87,13 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 - **Couple** — one adult 18+ plus one other household member (adult or child).
   **$272/month plus tax.** Enrollment $800.
 - **Family** — up to two adults 18+ in the same household plus all dependents under 21
-  (under 24 if full-time student). **$339/month plus tax.** Enrollment $1,150.
+  (under 24 if full-time student). **$339/month plus tax.** Enrollment $1,100 *(club, 2026-12-23; was $1,150)*.
 - Enrollment fees are plus tax, due on joining, and non-refundable *(Member Guide PDF)*.
 - All memberships are **month-to-month** — no term commitment.
 - "It is our goal to protect the value of our memberships and treat our members with
   respect by ensuring fair and consistent pricing across our membership base."
-- **New Member Benefits:** Club Consultation · 2 one-hour Personal Training sessions (or
-  FITCORE class) · Tennis or Pickleball Assessment · Complimentary enhancement on first
+- **New Member Benefits:** Club Consultation · 2 one-hour Personal Training sessions · One
+  complimentary FITCORE class *(its own benefit, club 2026-12-23)* · Tennis or Pickleball Assessment · Complimentary enhancement on first
   Spa service · Consultation at The Movement Science Center. (Package doubled for Couple
   and Family.) Benefits expire — use within 60 days of joining *(Member Guide PDF)*.
 - **TrainAway / HFA Passport:** members get discounted guest access at partner clubs when
@@ -135,9 +135,9 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 
 ### Member Services team (/membership, current page — each has headshot + email)
 - Julie Rideau — Member Services Representative — JulieR@stonecreekclubandspa.com
-- Michelle Gaudet — Member Services Representative — Michelleg@stonecreekclubandspa.com
-- Claudia Guidry — Marketing Coordinator — ClaudiaG@stonecreekclubandspa.com (also
-  handles facility rentals)
+- ~~Michelle Gaudet~~ and ~~Claudia Guidry~~ — removed by the club 2026-12-23 (Claudia was
+  also the facility rentals contact; rentals now say to call 985.801.7100).
+- Brennan Blossman — added by the club 2026-12-23 — title, email and photo `[TBD]`.
 - Robyn Ferguson — Member Services Representative — RobynF@stonecreekclubandspa.com
   (also a Level 2 personal trainer — see Fitness)
 - Ava Smith — Member Services Representative — AvaS@stonecreekclubandspa.com (also
@@ -839,3 +839,36 @@ necessarily the person quoted.
 - "What Guests Say" → "Reviews".
 - Booking: no request form — Book Online (Mindbody, link as published on the old /spa) or
   call 985.801.7120. Gift cards: Mindbody online gift card link.
+
+## Club answers — 2026-12-23 (second batch)
+- **Family enrollment:** $1,100. **New Member Benefits:** the complimentary FITCORE class is
+  its own benefit, not an alternative to the 2 personal training sessions.
+- **Member Services team:** remove Michelle Gaudet and Claudia Guidry; add Brennan Blossman
+  (photo coming; title and email `[TBD]`).
+- **Site structure:** a **Training** page (`/training`) with Personal Training first, SHIFT
+  second, Fascial Stretch Therapy third (FST also gets its own entry in the menu), then
+  Pilates. A separate **Group Fitness** page (`/group-fitness`) holds the classes and the
+  schedules. The old `/fitness` URL redirects to `/training`.
+- **Group Fitness Schedule, Winter 2027, effective January 11, 2027** — club PDF, transcribed
+  into `src/data/schedule.json` (80 classes; NEW badges as printed) and downloadable at
+  `/schedules/group-fitness-schedule-winter-2027.pdf`. Class descriptions now follow page 2
+  of that PDF. Studios on it: Studio I, Studio III, SHIFT Studio, Pool, Basketball Court.
+  Fitness Instagram: @StoneCreek.Fitness.
+- **SHIFT schedule, "Effective Jan. 4th"** — "All SHIFT Strength 45-minute classes"; Sunday
+  8:45 AM Stages Cycling is 30 min. SHIFT Strength $30 per class, register on the Stone Creek
+  App (opens 15 days before; at least 2 registered 2 hours prior or canceled; 6:15 AM
+  registration closes 8:15 PM the night prior). Stages Cycling complimentary, register on the
+  Stages+ App (opens 1 hour before). Supplied as an image; served as
+  `/schedules/shift-schedule-jan-2027.pdf` (converted from that image — replace with the
+  club's original PDF if they have one).
+  - Conflict: Monday 8:30 AM Stages Cycling is **Berly** on the SHIFT sheet and **Shannon**
+    (NEW) on the Group Fitness PDF. Each is shown as printed — confirm which is right.
+- **SHIFT logo** replaces the word "SHIFT" in the section heading
+  (`public/images/shift-studio-logo-on-dark.png`, cut from the club's logo file).
+- **SHIFT footage:** Google Drive folder "SHIFT Studio - Cleaned B-Roll" (14 vertical DJI
+  clips, 2026-11-10), cut into a 28-second silent loop `public/videos/shift-studio-reel.mp4`
+  with poster `public/images/shift-studio-reel-poster.jpg`.
+- **Member Guide download:** `public/guides/stone-creek-member-guide-2026.pdf`, linked from
+  Membership → "Good to Know" (`/membership#member-guide`), the menu and the footer.
+- **New Member Benefits photos** on /membership (club photos already on the site); The
+  Movement Science Center has no photo yet (placeholder).
