@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { AnalyticsConsent } from "@/components/ui/AnalyticsConsent";
 import { Footer } from "@/components/ui/Footer";
 import { Nav } from "@/components/ui/Nav";
 import { ToastProvider } from "@/components/ui/Toast";
@@ -86,6 +87,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             }}
           />
           <Footer />
+          <AnalyticsConsent />
         </ToastProvider>
       </body>
     </html>

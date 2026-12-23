@@ -72,31 +72,31 @@ export const spaMenu: SpaCategory[] = [
         name: "Stone Creek Signature",
         description:
           "Performed by our highly-skilled estheticians, this facial is fully tailored to you and your skincare goals. Equal parts pampering and results-oriented, enjoy a custom skin analysis and a divine blend of advanced skincare, tools, techniques, pure essential oils and focused massage, all based on your skin type and individual concerns. Personalize your experience further with home care recommendations hand-picked by your esthetician from our Spa exclusive professional skincare lines.",
-        options: [{ price: "$105" }],
+        options: [{ duration: "60 min", price: "$105" }],
       },
       {
         name: "Oncology Friendly",
         description:
           "Our gentle touch and soothing products help calm and restore inflamed skin. This treatment includes a cooling massage to reduce puffiness and promote relaxation. Inspired by delicate facial treatments, it’s suitable for all skin types, especially sensitive or compromised skin.",
-        options: [{ price: "$130" }],
+        options: [{ duration: "60 min", price: "$130" }],
       },
       {
         name: "Radiant Peel",
         description:
           "This multi-step treatment is designed to increase cell turnover and rejuvenate the skin. Consult with an esthetician about how this treatment can bring you closer to your skin goals. Please discontinue use of retinol 3 days prior to this service.",
-        options: [{ price: "$130" }],
+        options: [{ duration: "60 min", price: "$130" }],
       },
       {
         name: "Diamond Dermabrasion",
         description:
           "This service utilizes a diamond-tipped wand with adjustable suction to deeply exfoliate the top layer of skin and decrease visible signs of aging such as dullness, discoloration and fine lines. The result is glowing, more youthful skin.",
-        options: [{ price: "$130" }],
+        options: [{ duration: "60 min", price: "$130" }],
       },
       {
         name: "Dermaplaning",
         description:
           "Dermaplaning involves the gentle removal of dead skin cells and fine hair from the surface of skin via a steel blade. The result is brighter, smoothed skin and better product absorption.",
-        options: [{ price: "$135" }],
+        options: [{ duration: "60 min", price: "$135" }],
       },
       {
         name: "Face Lift",
@@ -108,13 +108,13 @@ export const spaMenu: SpaCategory[] = [
         name: "Osmosis Revitapen",
         description:
           "A no-needle alternative to microneedling. This treatment utilizes Nano technology to enhance product absorption while stimulating collagen production, without discomfort or inflammation of the skin. Using medical-grade skincare, this treatment is perfect for all skin types.",
-        options: [{ price: "$195" }],
+        options: [{ duration: "60 min", price: "$195" }],
       },
       {
         name: "Hydroglow",
         description:
           "Our deep cleansing hydro-dermabrasion is designed to refine pores, deliver nourishment deep into the skin and provide maximum results. Combined with a complimentary oxygen infusion, highly concentrated serums, and our signature pampering perks, this treatment is the ultimate reboot for your skin.",
-        options: [{ price: "$235" }],
+        options: [{ duration: "60 min", price: "$235" }],
       },
     ],
   },
@@ -126,9 +126,9 @@ export const spaMenu: SpaCategory[] = [
     services: [
       { name: "Dermaplaning", options: [{ duration: "30 min", price: "$85" }] },
       { name: "Diamond Dermabrasion", options: [{ duration: "30 min", price: "$80" }] },
-      { name: "Brow Tinting", options: [{ duration: "30 min", price: "$34" }] },
-      { name: "Lash Tinting", options: [{ duration: "30 min", price: "$40" }] },
-      { name: "Lash Lifting", options: [{ duration: "30 min", price: "$60" }] },
+      { name: "Brow Tinting", options: [{ price: "$34" }] },
+      { name: "Lash Tinting", options: [{ price: "$40" }] },
+      { name: "Lash Lifting", options: [{ price: "$60" }] },
     ],
   },
   {
@@ -145,13 +145,13 @@ export const spaMenu: SpaCategory[] = [
         name: "Pure Hydration Ritual",
         description:
           "This service is an elevated treatment that incorporates the unique sensory experience of a Vichy Shower for a lush treat that will leave you feeling fully transformed. Enjoy a revitalizing double exfoliation followed by a cascade of warm water from the Vichy Shower that gently massages as it pours, and end with an enriching body lotion to quench and seal your softened skin.",
-        options: [{ price: "$145" }],
+        options: [{ duration: "60 min", price: "$145" }],
       },
     ],
   },
   {
     id: "nails",
-    title: "Nails",
+    title: "Nail Services",
     services: [
       {
         name: "Northshore Manicure",
@@ -208,7 +208,8 @@ export const spaPackages = [
   },
   {
     name: "Creekside Renewal Ritual",
-    price: "$470",
+    /** The club asked (2026-12-23) not to publish this package's price; the Spa Menu PDF lists $470. */
+    price: "Call The Spa",
     includes: ["Facelift Facial", "Pure Hydration Ritual", "Stone Creek Pedicure"],
     image: {
       src: "/images/spa-whirlpool-robe.jpg",
@@ -233,7 +234,7 @@ export const spaAmenities = [
       "Breathe deeply and unwind in our eucalyptus-infused Wet Sauna, where relaxation meets rejuvenation for a truly calming experience.",
     image: {
       src: "/images/locker-room-wet-sauna.jpg",
-      alt: "The tiled wet sauna in the adult locker room, mosaic benches lit by warm wall sconces",
+      alt: "The tiled wet sauna in the adult locker room, with mosaic benches and wall sconces",
     },
   },
   {
@@ -267,5 +268,19 @@ export const spaReviews = [
     image: { src: "/images/spa-guest-robe-smoothie.jpg", alt: "A spa guest in a white robe sipping a smoothie beside the whirlpool" },
   },
 ];
+
+/** Online booking and gift cards (Mindbody), exactly as linked from the club's current /spa page. */
+export const spaLinks = {
+  book: "https://clients.mindbodyonline.com/ASP/su1.asp?studioid=594095&tg=&vt=&lvl=&stype=&view=&trn=0&page=&catid=&prodid=&date=12%2f30%2f2024&classid=0&prodGroupId=&sSU=&optForwardingLink=&qParam=&justloggedin=&nLgIn=&pMode=0&loc=1",
+  giftCards: "https://clients.mindbodyonline.com/ASP/main_shop.asp?studioid=594095&tg=&vt=&lvl=&stype=42&view=&trn=0&page=&catid=&prodid=&date=12%2f13%2f2024&classid=0&prodGroupId=&sSU=&optForwardingLink=&qParam=&justloggedin=&nLgIn=&pMode=2&loc=1",
+  /** Group booking inquiry form embedded on the club's current /spa_parties page (Microsoft Forms). */
+  groupInquiry: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=5cmaZfnGBEWTKF_iv4e82RHb_SkL9SVJl09jggCbyJ5UQ0c2MkFUSUpXVjNRODY4S041SkhQMFJMQi4u",
+};
+
+export const spaDirector = { name: "Amy Boothe", title: "Spa Director" };
+
+/** Cancellation policy, wording from the Spa Director (2026-12-23). */
+export const spaCancellationPolicy =
+  "Services canceled or modified within 24 hours of their scheduled service time are subject to being charged for the full service.";
 
 export const spaInstagram = { handle: "@thespaatstonecreek", href: "https://www.instagram.com/thespaatstonecreek/" };

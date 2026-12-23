@@ -1,13 +1,14 @@
 /**
  * Privacy, Terms, Cookies and Accessibility: DRAFTS for Stone Creek Club & Spa and its
  * counsel to review. Statements about how this website works are facts about this build
- * (forms, embeds, no analytics). Business and legal decisions are left as [TBD: …] and
+ * (forms, embeds, consent-based analytics). Business and legal decisions are left as [TBD: …] and
  * render highlighted, so nothing is published as the club's position until it says so.
  */
+import { analytics } from "./analytics";
 import { fullAddress, site } from "./site";
 
 export type LegalBlock = string | { list: string[] };
-export type LegalSection = { heading: string; blocks: LegalBlock[] };
+export type LegalSection = { heading: string; id?: string; blocks: LegalBlock[] };
 export type LegalDoc = {
   title: string;
   emphasis: string;
@@ -17,7 +18,7 @@ export type LegalDoc = {
   sections: LegalSection[];
 };
 
-const LAST_UPDATED = "December 12, 2026";
+const LAST_UPDATED = "December 23, 2026";
 const legalName = "Stone Creek Club & Spa, LLC";
 const contactLine = `${legalName}, ${fullAddress} · ${site.phones.main.display} · ${site.email}`;
 
@@ -55,7 +56,9 @@ export const privacyPolicy: LegalDoc = {
     {
       heading: "Information collected automatically",
       blocks: [
-        "This website does not use analytics, advertising or tracking cookies, and does not store anything in your browser. Like any website, our hosting provider records basic technical information (such as IP address, browser type and the pages requested) in server logs to deliver and protect the site. [TBD: name the hosting provider and its log retention period.]",
+        analytics.enabled
+          ? "If you accept analytics cookies in the banner, we use Google Analytics to measure how visitors use this website (for example pages viewed, time on page, device type and approximate location). Google Analytics is not loaded and sets no cookies unless you accept, and you can withdraw consent at any time under “Cookie settings”. We do not use advertising cookies. Your consent choice is stored in your browser. Like any website,"
+          : "This website does not use analytics, advertising or tracking cookies; it stores nothing in your browser except, if analytics is offered, your cookie choice. Like any website, our hosting provider records basic technical information (such as IP address, browser type and the pages requested) in server logs to deliver and protect the site. [TBD: name the hosting provider and its log retention period.]",
         "Some pages include content from other companies. See our Cookie Policy for how those services work.",
       ],
     },
@@ -67,6 +70,7 @@ export const privacyPolicy: LegalDoc = {
             "To answer your inquiry and schedule tours, appointments and court time.",
             "To review employment applications and contact applicants.",
             "To send email updates if you asked for them. You can unsubscribe at any time.",
+            "To send text messages if you agreed to receive them (see Text messages below).",
             "To operate, secure and improve the website, and to meet legal obligations.",
           ],
         },
@@ -77,6 +81,15 @@ export const privacyPolicy: LegalDoc = {
       blocks: [
         "We share information only with service providers that help us run the club and this website, and only for that purpose. [TBD: list providers, e.g. member management (Club Automation), spa booking (Mindbody), email and form tools.] We may also disclose information when required by law or to protect our members, staff and property.",
         "[TBD: club to confirm] We do not sell your personal information and do not share it for targeted advertising.",
+      ],
+    },
+    {
+      heading: "Text messages",
+      id: "text-messages",
+      blocks: [
+        "If you check the text-message box on a form, you agree that Stone Creek Club & Spa may send recurring automated text messages to the mobile number you gave, including replies to your request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies, and message and data rates may apply.",
+        "Reply STOP to any message to stop receiving texts, or HELP for help. You can also contact us below.",
+        "We do not sell, rent or share your mobile number or your text-message consent with third parties or affiliates for their own marketing. We share it only with the messaging provider that sends texts for us. [TBD: name the SMS provider; counsel to confirm wording.]",
       ],
     },
     {
@@ -151,6 +164,13 @@ export const termsOfUse: LegalDoc = {
       ],
     },
     {
+      heading: "Text messages",
+      id: "text-messages",
+      blocks: [
+        "Text messages are sent only to people who opt in on a form. By opting in you agree to receive recurring automated texts from Stone Creek Club & Spa about your request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel and HELP for help. Carriers are not liable for delayed or undelivered messages. See our Privacy Policy for how we handle your number. [TBD: counsel to confirm.]",
+      ],
+    },
+    {
       heading: "Other websites",
       blocks: [
         "Links to Member Login (Club Automation), spa booking, social media, maps and video services take you to sites we do not control. Their own terms and privacy policies apply.",
@@ -181,13 +201,23 @@ export const termsOfUse: LegalDoc = {
 export const cookiePolicy: LegalDoc = {
   title: "Cookie",
   emphasis: "Policy.",
-  summary: "This site sets no cookies of its own. Here is what the embedded video and map services do.",
+  summary: analytics.enabled
+    ? "With your consent, this site uses Google Analytics cookies. Here is what they do, and what the embedded video and map services do."
+    : "This site sets no cookies of its own. Here is what the embedded video and map services do.",
   updated: LAST_UPDATED,
   sections: [
     {
       heading: "Our own cookies",
       blocks: [
-        "This website does not set any cookies of its own and does not use analytics, advertising or social-media tracking. Because of that, we do not show a cookie banner.",
+        ...(analytics.enabled
+          ? [
+              "We use Google Analytics only if you choose “Accept” in the cookie banner. It then sets first-party cookies named _ga and _ga_<ID> that distinguish visitors and sessions; they last up to two years. If you choose “Decline”, Google Analytics is not loaded and these cookies are not set.",
+              "Your choice is stored in your browser’s local storage (not a cookie) so we don’t ask again. Change it any time with “Cookie settings” at the bottom of every page; withdrawing consent deletes the analytics cookies on this site.",
+              "We do not use advertising or social-media tracking cookies.",
+            ]
+          : [
+              "This website does not set any cookies of its own and does not use analytics, advertising or social-media tracking. Because of that, we do not show a cookie banner.",
+            ]),
       ],
     },
     {
@@ -216,7 +246,7 @@ export const cookiePolicy: LegalDoc = {
     {
       heading: "If this changes",
       blocks: [
-        "If we add analytics or advertising tools, we will update this policy first and ask for your consent where required. [TBD: club to decide whether analytics (for example Google Analytics, used on the current site) will be added at launch.]",
+        "If we add other analytics or advertising tools, we will update this policy first and ask for your consent where required.",
       ],
     },
   ],

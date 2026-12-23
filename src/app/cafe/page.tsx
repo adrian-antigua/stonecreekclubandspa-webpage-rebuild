@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/content/seo";
+import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
@@ -44,7 +45,8 @@ export default function CafePage() {
           src: "/images/cafe-dining-room.jpg",
           alt: "The café dining room with orange chairs and pendant lights",
         }}
-        cta={{ label: "See the Menu", href: "#menu" }}
+        cta={{ label: "Our Menu", href: "#menu" }}
+        secondary={{ label: "Catering", href: "#catering" }}
       />
 
       {/* Philosophy */}
@@ -100,12 +102,17 @@ export default function CafePage() {
       <section id="menu" className="tone-stone section-y" aria-labelledby="menu-title">
         <div className="container-site flex flex-col gap-16">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <SectionHeading number="03" eyebrow="Menu Highlights" id="menu-title"
+            <SectionHeading number="03" eyebrow="Our Menu" id="menu-title"
               title="From the Café"
               emphasis="Menu" />
-            <p className="max-w-sm text-small text-fg-muted">
-              Highlights from the 2025 Café menu. Daily specials rotate weekly.
-            </p>
+            <div className="flex max-w-sm flex-col items-start gap-4">
+              <Button variant="outline" href="/menus/stone-creek-cafe-menu.pdf">
+                Download the Café Menu (PDF)
+              </Button>
+              <p className="text-small text-fg-muted">
+                Highlights from the 2025 Café menu below. Daily specials rotate weekly.
+              </p>
+            </div>
           </div>
           <div className="columns-1 gap-16 md:columns-2 xl:columns-3">
             {menuHighlights.map((section) => (
@@ -154,31 +161,11 @@ export default function CafePage() {
         </div>
       </section>
 
-      {/* Tower Bar */}
-      <ImageTextSection number="04"
-        tone="sand"
-        eyebrow="Tower Bar"
-        title="Poolside, Between the Pools and the"
-        emphasis="Courts"
-        image={{
-          src: "/images/clubhouse-patio-outdoor-dining.jpg",
-          alt: "Members dining at shaded tables on the clubhouse patio on a summer evening",
-        }}
-      >
-        <p>
-          Open seasonally with the full café menu, sports on big-screen TVs, and poolside service available.
-        </p>
-        <p className="text-small">
-          No outside food or beverage, please — and glass is prohibited on the property.
-        </p>
-      </ImageTextSection>
-
       {/* Catering */}
       <section id="catering" className="tone-slate section-y" aria-labelledby="catering-title">
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="flex flex-col gap-8 lg:col-span-5">
-            <SectionHeading number="05"
-             
+            <SectionHeading number="04"
               eyebrow="Catering"
               id="catering-title"
               title="Let Stone Creek Make Your Next Meal"
@@ -195,6 +182,9 @@ export default function CafePage() {
                 {cateringContact.email}
               </a>
               <p className="mt-3 text-small">Orders are also taken in the café.</p>
+              <Button variant="outline" href="/menus/stone-creek-catering-menu.pdf" className="mt-6 self-start">
+                Download the Catering Menu (PDF)
+              </Button>
             </div>
           </div>
           <div className="flex flex-col gap-4 lg:col-span-6 lg:col-start-7 lg:pt-10">
@@ -218,6 +208,25 @@ export default function CafePage() {
         </div>
       </section>
 
+      {/* Tower Bar */}
+      <ImageTextSection number="05"
+        tone="sand"
+        eyebrow="Tower Bar"
+        title="Poolside, Between the Pools and the"
+        emphasis="Courts"
+        image={{
+          src: "/images/clubhouse-patio-outdoor-dining.jpg",
+          alt: "Members dining at shaded tables on the clubhouse patio on a summer evening",
+        }}
+      >
+        <p>
+          Open seasonally with the full café menu, sports on big-screen TVs, and poolside service available.
+        </p>
+        <p className="text-small">
+          No outside food or beverage, please — and glass is prohibited on the property.
+        </p>
+      </ImageTextSection>
+
       {/* Rentals */}
       <ImageTextSection number="06"
         id="rentals"
@@ -239,7 +248,11 @@ export default function CafePage() {
           ))}
         </ul>
         <p className="text-small">
-          Contact {rentalsContact.name} —{" "}
+          Call{" "}
+          <a href={`tel:${site.phones.main.tel}`} className={`tabular-nums ${linkClass}`}>
+            {site.phones.main.display}
+          </a>{" "}
+          for rental inquiries, or contact {rentalsContact.name} —{" "}
           <a href={`mailto:${rentalsContact.email}`} className={`break-all ${linkClass}`}>
             {rentalsContact.email}
           </a>

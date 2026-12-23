@@ -17,7 +17,7 @@ export type FormField =
   /** Several boxes sharing one name; "required" means at least one checked. */
   | (BaseField & { type: "checkboxes"; options: string[] })
   /** A single agreement box; the label is the statement being agreed to. */
-  | (BaseField & { type: "consent" })
+  | (BaseField & { type: "consent"; policyLinks?: boolean })
   | (BaseField & { type: "file"; accept?: string });
 
 type DemoFormProps = {
@@ -36,11 +36,24 @@ const EMAIL_OPT_IN: FormField = {
   label: "Yes, send me news, events and offers from Stone Creek by email. You can unsubscribe at any time.",
 };
 
+/**
+ * Text-message consent (TCPA): optional, unchecked, separate from every other box, and added to
+ * any form that asks for a phone number. Wording is a draft for the club's counsel to confirm.
+ */
+const SMS_OPT_IN: FormField = {
+  type: "consent",
+  name: "sms_consent",
+  policyLinks: true,
+  label:
+    "Yes, Stone Creek Club & Spa may send me recurring automated text messages at the mobile number above, including replies to this request and club news and offers. Consent is not a condition of membership or any purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel or HELP for help.",
+};
+
 const inputClass =
   "w-full rounded-[2px] border border-line bg-bg px-4 py-3 text-body text-fg transition-colors placeholder:text-fg-muted/70 hover:border-fg/50 focus-visible:border-em aria-[invalid=true]:border-error";
 
 export function DemoForm({ fields: baseFields, submitLabel, title, className, emailOptIn = false }: DemoFormProps) {
-  const fields = emailOptIn ? [...baseFields, EMAIL_OPT_IN] : baseFields;
+  const hasPhone = baseFields.some((f) => f.type === "tel");
+  const fields = [...baseFields, ...(emailOptIn ? [EMAIL_OPT_IN] : []), ...(hasPhone ? [SMS_OPT_IN] : [])];
   const { showToast } = useToast();
   const formId = useId();
   const [submitting, setSubmitting] = useState(false);
@@ -111,6 +124,19 @@ export function DemoForm({ fields: baseFields, submitLabel, title, className, em
                 />
                 <span>
                   {field.label}
+                  {field.policyLinks && (
+                    <>
+                      {" "}See our{" "}
+                      <Link href="/privacy#text-messages" className="text-em underline underline-offset-4 hover:text-fg">
+                        Privacy Policy
+                      </Link>{" "}
+                      and{" "}
+                      <Link href="/terms#text-messages" className="text-em underline underline-offset-4 hover:text-fg">
+                        Terms
+                      </Link>
+                      .
+                    </>
+                  )}
                   {field.required && (
                     <span aria-hidden className="text-em">
                       {" "}*

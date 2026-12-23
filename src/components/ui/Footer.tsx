@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CookieSettingsButton } from "./AnalyticsConsent";
 import { awardsLine, fullAddress, hours, menuGroups, site, social } from "@/content/site";
 import { ClosingBand } from "./ClosingBand";
 import { HomeLink } from "./HomeLink";
@@ -92,6 +93,9 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <CookieSettingsButton className="underline-offset-4 hover:text-fg hover:underline" />
+              </li>
             </ul>
             <p>Demo — proof-of-concept redesign. Not the official website.</p>
           </div>

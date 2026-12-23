@@ -42,7 +42,7 @@ export function LegalPage({ doc, path }: { doc: LegalDoc; path: string }) {
 
           <div className="flex flex-col gap-12 pt-4">
             {doc.sections.map((s) => (
-              <section key={s.heading} className="flex flex-col gap-4 border-t border-line pt-8">
+              <section key={s.heading} id={s.id} className="flex scroll-mt-32 flex-col gap-4 border-t border-line pt-8">
                 <h2 className="font-display text-h3 text-fg">{s.heading}</h2>
                 {s.blocks.map((b, i) =>
                   typeof b === "string" ? (

@@ -24,8 +24,8 @@
 - **Email:** info@stonecreekclubandspa.com
 - **General Manager:** Marvin Gresse *(Member Guide PDF welcome letter)*
 - **Opened:** 2009. Privately owned; owners originally built it for their own company's
-  employees, then expanded it into a public resort-style club (owner names not on site —
-  `[TBD]`). 2026 is the 17th anniversary (Events page).
+  employees, then expanded it into a public resort-style club. *Club, 2026-12-23: leave "Our
+  Story" as it is — owners are not named.* 2026 is the 17th anniversary (Events page).
 - **Limited enrollment** — a selling point they use
 - **Member platform:** Club Automation (stonecreek.clubautomation.com); spa booking via
   Mindbody (studio ID 594095); Daxko referenced in privacy policy
@@ -57,7 +57,7 @@
 **Holiday:** Closed Easter Sunday and Christmas Day. Modified hours: New Year's Day, Mardi
 Gras, Good Friday, Memorial Day, 4th of July, Labor Day, Halloween, Thanksgiving,
 Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
-**The Spa:** Mon–Tue 9–6 · Wed–Thu 9–7 · Fri 9–5 · Sat 9–4 · Sun closed
+**The Spa:** Mon 9–5 · Tue–Thu 9–7 · Fri 9–5 · Sat 9–4 · Sun closed *(Spa Director, 2026-12-23; replaces Mon–Tue 9–6 / Wed–Thu 9–7)*
 **Pebble Creek (childcare):** Mon–Thu 8–8 · Fri 8–6 · Sat 8–3 · Sun 9–2
 **The Café:** Mon–Thu 6 AM–8 PM · Fri 6 AM–7:30 PM · Sat counter 7–5 / kitchen 7:30–5 · Sun counter 8–5 / kitchen 8:30–5
 **Adult-only hours (18+, fitness floor / cardio / basketball court):** Mon–Fri 11:00 AM–1:00 PM
@@ -795,3 +795,47 @@ guests and children (Pebble Creek footage) `[TBD]`. Top Workplaces badges are En
 marks: confirm the club's license covers web use for 2020 and 2026 `[TBD]`. Testimonials
 are shown beside club scene photos; the Terms of Use states pictured people are not
 necessarily the person quoted.
+
+
+## Club answers — 2026-12-23
+- **Membership Director:** Ryan Lewis — ryanl@stonecreekclubandspa.com (photo `[TBD]`).
+- **Spa Director:** Amy Boothe. Other spa staff not listed.
+- **Café:** Director `[TBD]` — a new Director starts in the new year; a website rebrand of the
+  café is coming with them. The Café keeps its own tab with two categories, **Our Menu** and
+  **Catering**, and offers the menu as a PDF (as today). Served from
+  `public/menus/stone-creek-cafe-menu.pdf` (Café Menu 2025, 17 MB) and
+  `public/menus/stone-creek-catering-menu.pdf`. Smoothie prices: not published.
+- **Prices not published:** private rental lockers with laundry (no) · face, arm and leg waxing
+  (no) · Creekside Renewal Ritual (no — the Spa Menu PDF's $470 is not shown; the site says
+  "Call The Spa") · adult and junior tennis programs (call for inquiries) · facility rentals
+  (call for inquiries).
+- **Trainer specializations (Mindy Dahlstrom, John DeLucca):** club says "working on this".
+  The site shows the specializations supplied on 2026-12-22 — confirm they stand.
+- **YouTube channel:** https://www.youtube.com/@stonecreekclubandspa (footer social links).
+- **Analytics:** yes, with a cookie consent banner. Google Analytics 4, loaded only after
+  "Accept"; enabled by setting `NEXT_PUBLIC_GA_MEASUREMENT_ID` at launch (GA4 ID `[TBD]`).
+- **Text messages:** yes. Every form with a phone field has an optional, unchecked TCPA
+  text-message consent box; Privacy and Terms have "Text messages" sections (SMS provider
+  `[TBD]`, counsel to confirm wording).
+
+### Spa Director's notes (2026-12-23), applied to /spa
+- "Full-Service Day Spa"; "nail services" in the intro and "Nail Services" as the menu
+  category.
+- Garden courtyard without the fountain: "Indulge in a glass of champagne or herbal tea to
+  unwind."
+- Day-access band: "Spend the day with us" — "fitness amenities, resort pool, hot tub, cold
+  plunge, and wet sauna".
+- Retreats: complimentary glass of champagne included with all retreats.
+- Group bookings: link to the club's group inquiry form (Microsoft Forms, embedded on the old
+  /spa_parties page).
+- Facials: 60 min each, Face Lift 75 min. Brow and lash services: no durations. Pure
+  Hydration Ritual: 60 min.
+- Cancellation policy (verbatim, "with" read as "within"): "Services canceled or modified
+  within 24 hours of their scheduled service time are subject to being charged for the full
+  service."
+- Amenities heading: "Destress, Steam, and Soak". Wet sauna photo brightened.
+- Video poster: the dated courtyard photo is replaced with a frame of the courtyard loungers
+  from the club's spa footage (`spa-courtyard-loungers.jpg`).
+- "What Guests Say" → "Reviews".
+- Booking: no request form — Book Online (Mindbody, link as published on the old /spa) or
+  call 985.801.7120. Gift cards: Mindbody online gift card link.

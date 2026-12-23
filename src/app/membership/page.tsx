@@ -237,17 +237,27 @@ export default function MembershipPage() {
               Meet with our Member Services team to have all your questions answered.
             </p>
           </div>
-          <ul className="grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3 md:gap-x-8 lg:grid-cols-6 lg:gap-x-6">
+          <ul className="grid grid-cols-2 gap-x-5 gap-y-10 md:grid-cols-3 md:gap-x-8 lg:grid-cols-4 lg:gap-x-6 xl:grid-cols-7">
             {memberServicesTeam.map((person, i) => (
               <Reveal as="li" key={person.email} delay={(i % 6) * 80} className="flex flex-col gap-4">
                 <div className="relative aspect-[4/5] overflow-hidden bg-surface">
-                  <Image
-                    src={person.photo}
-                    alt={`Portrait of ${person.name}`}
-                    fill
-                    sizes="(min-width: 1024px) 16vw, (min-width: 768px) 30vw, 45vw"
-                    className="object-cover"
-                  />
+                  {person.photo ? (
+                    <Image
+                      src={person.photo}
+                      alt={`Portrait of ${person.name}`}
+                      fill
+                      sizes="(min-width: 1024px) 16vw, (min-width: 768px) 30vw, 45vw"
+                      className="object-cover"
+                    />
+                  ) : (
+                    <div
+                      role="img"
+                      aria-label={`Photo placeholder: portrait of ${person.name}, ${person.title}`}
+                      className="flex h-full items-end p-4"
+                    >
+                      <span className="eyebrow text-fg-muted">Photo to come</span>
+                    </div>
+                  )}
                 </div>
                 <div className="flex flex-col gap-1">
                   <h3 className="font-display text-h3 font-medium leading-tight">{person.name}</h3>

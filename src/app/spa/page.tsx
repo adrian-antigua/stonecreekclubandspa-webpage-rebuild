@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/content/seo";
 import Image from "next/image";
-import { DemoForm, type FormField } from "@/components/ui/DemoForm";
+import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Hero } from "@/components/ui/Hero";
 import { HoursTable } from "@/components/ui/HoursTable";
@@ -9,12 +9,21 @@ import { ImageTextSection } from "@/components/ui/ImageTextSection";
 import { FilmBlock } from "@/components/ui/FilmBlock";
 import { Reveal } from "@/components/ui/Reveal";
 import { hours, site } from "@/content/site";
-import { spaAmenities, spaInstagram, spaMenu, spaPackages, spaReviews } from "@/content/spa";
+import {
+  spaAmenities,
+  spaCancellationPolicy,
+  spaDirector,
+  spaInstagram,
+  spaLinks,
+  spaMenu,
+  spaPackages,
+  spaReviews,
+} from "@/content/spa";
 
 export const metadata: Metadata = pageMeta({
   title: "Day Spa & Massage in Covington, LA",
   description:
-    "The Spa at Stone Creek in Covington, LA: massages, facials, body treatments, nail care and Creekside Retreat packages, plus cold plunge and wet sauna.",
+    "The Spa at Stone Creek, a full-service day spa in Covington, LA: massages, facials, body treatments, nail services and Creekside Retreats. Book online.",
   path: "/spa",
   image: "/images/spa-relaxation-lounge.jpg",
   imageAlt: "The relaxation lounge at The Spa at Stone Creek in Covington, Louisiana",
@@ -22,21 +31,9 @@ export const metadata: Metadata = pageMeta({
 
 const spaHours = hours.filter((s) => s.id === "spa");
 
-const bookFields: FormField[] = [
-  { type: "text", name: "name", label: "Name", required: true, half: true, autoComplete: "name" },
-  { type: "email", name: "email", label: "Email", required: true, half: true, autoComplete: "email" },
-  { type: "tel", name: "phone", label: "Phone number", required: true, half: true, autoComplete: "tel" },
-  { type: "select", name: "member", label: "Are you a member?", options: ["Yes", "No"], half: true },
-  {
-    type: "select",
-    name: "service",
-    label: "Service",
-    options: [...spaPackages.map((p) => p.name), ...spaMenu.map((c) => c.title)],
-    half: true,
-  },
-  { type: "text", name: "when", label: "Preferred day & time", required: true, half: true },
-  { type: "textarea", name: "notes", label: "Notes for your therapist", rows: 3 },
-];
+const newTab = <span className="sr-only"> (opens in a new tab)</span>;
+
+const linkClass = "text-em underline underline-offset-4 hover:text-fg";
 
 export default function SpaPage() {
   return (
@@ -59,18 +56,18 @@ export default function SpaPage() {
       <section className="tone-stone section-y">
         <div className="container-site grid gap-10 lg:grid-cols-12 lg:gap-16">
           <Reveal className="flex flex-col gap-6 lg:col-span-5">
-            <Eyebrow number="01">Full-Service Spa</Eyebrow>
+            <Eyebrow number="01">Full-Service Day Spa</Eyebrow>
             <h2 className="font-display text-display-lg font-light text-balance">Escape to The Spa at Stone Creek</h2>
           </Reveal>
           <Reveal delay={120} className="flex flex-col gap-6 text-body-lg text-fg-muted lg:col-span-7 lg:pt-12">
             <p>
               Experience personalized pampering in the serene natural beauty of the Northshore. Our full-service spa
-              offers a range of luxurious treatments, including massages, facials, body therapies, nail care, and hair
-              removal.
+              offers a range of luxurious treatments, including massages, facials, body therapies, nail services, and
+              hair removal.
             </p>
             <p className="text-body">
-              Nine treatment rooms, a private relaxation lounge, and an outdoor garden courtyard with a fountain — with
-              complimentary handcrafted herbal tea while you unwind.
+              Nine treatment rooms, a private relaxation lounge, and an outdoor garden courtyard. Indulge in a glass of
+              champagne or herbal tea to unwind.
             </p>
           </Reveal>
         </div>
@@ -80,10 +77,10 @@ export default function SpaPage() {
       <section className="tone-slate py-16 md:py-20" aria-labelledby="day-access-title">
         <div className="container-site flex flex-col gap-6 md:flex-row md:items-center md:justify-between md:gap-16">
           <h2 id="day-access-title" className="eyebrow shrink-0 text-em">
-            Make a day of it
+            Spend the day with us
           </h2>
           <p className="max-w-3xl font-display text-h3 font-light italic text-fg md:text-right">
-            Spa guests enjoy full day access to the club — the outdoor pool, group classes, hot tub and wet sauna.
+            Spa guests enjoy full day access to the club — fitness amenities, resort pool, hot tub, cold plunge, and wet sauna.
           </p>
         </div>
       </section>
@@ -99,7 +96,7 @@ export default function SpaPage() {
             </h2>
             </div>
             <p className="max-w-md text-body text-fg-muted">
-              Each package includes a spa meal, with gratuities included.
+              Each retreat includes a spa meal and a complimentary glass of champagne, with gratuities included.
             </p>
           </div>
           <ul className="grid gap-14 md:grid-cols-2 md:gap-10">
@@ -110,7 +107,13 @@ export default function SpaPage() {
                 </div>
                 <div className="flex items-baseline justify-between gap-6 border-b border-fg pb-5">
                   <h3 className="font-display text-h3 font-medium">{pkg.name}</h3>
-                  <p className="font-display text-h2 font-light tabular-nums">{pkg.price}</p>
+                  {pkg.price.startsWith("$") ? (
+                    <p className="font-display text-h2 font-light tabular-nums">{pkg.price}</p>
+                  ) : (
+                    <a href={`tel:${site.phones.spa.tel}`} className="eyebrow shrink-0 text-em underline-offset-4 hover:underline">
+                      {pkg.price}
+                    </a>
+                  )}
                 </div>
                 <ul className="flex flex-wrap gap-x-3 gap-y-1 text-body text-fg-muted">
                   {pkg.includes.map((item, j) => (
@@ -129,7 +132,11 @@ export default function SpaPage() {
             <a href={`tel:${site.phones.spa.tel}`} className="tabular-nums text-em underline underline-offset-4">
               {site.phones.spa.display}
             </a>{" "}
-            to plan yours.
+            to plan yours, or{" "}
+            <a href={spaLinks.groupInquiry} target="_blank" rel="noopener noreferrer" className={linkClass}>
+              inquire about a group booking{newTab}
+            </a>
+            .
           </p>
         </div>
       </section>
@@ -158,7 +165,7 @@ export default function SpaPage() {
                 </ul>
               </nav>
               <p className="hidden text-small text-fg-muted lg:block">
-                24-hour cancellation policy; late cancellations and no-shows are charged in full.
+                {spaCancellationPolicy}
               </p>
             </div>
           </div>
@@ -203,7 +210,7 @@ export default function SpaPage() {
               </section>
             ))}
             <p className="text-small text-fg-muted lg:hidden">
-              24-hour cancellation policy; late cancellations and no-shows are charged in full.
+              {spaCancellationPolicy}
             </p>
           </div>
         </div>
@@ -215,7 +222,7 @@ export default function SpaPage() {
           <div className="flex flex-col gap-6">
             <Eyebrow number="04">Spa Amenities</Eyebrow>
             <h2 id="amenities-title" className="max-w-2xl font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
-              Plunge, Steam &amp; <em className="headline-em">Soak</em>
+              Destress, Steam, and <em className="headline-em">Soak</em>
             </h2>
           </div>
           <ul className="grid gap-12 md:grid-cols-3 md:gap-8">
@@ -242,8 +249,8 @@ export default function SpaPage() {
               id="OjdnYDQkyE0"
               title="The Spa at Stone Creek"
               poster={{
-                src: "/images/spa-courtyard-fountain.jpg",
-                alt: "The Spa at Stone Creek's courtyard with its bronze fountain, lounge chairs and gardens",
+                src: "/images/spa-courtyard-loungers.jpg",
+                alt: "Cushioned loungers along the covered walkway of The Spa's garden courtyard",
               }}
             />
           </Reveal>
@@ -254,7 +261,7 @@ export default function SpaPage() {
       <section className="tone-slate section-y" aria-labelledby="reviews-title">
         <div className="container-site flex flex-col gap-16">
           <h2 id="reviews-title" className="eyebrow text-center text-em">
-            What Guests Say
+            Reviews
           </h2>
           <ul className="grid gap-14 lg:grid-cols-3 lg:gap-12">
             {spaReviews.map((r, i) => (
@@ -286,13 +293,15 @@ export default function SpaPage() {
           src: "/images/spa-pedicure-service.jpg",
           alt: "Friends in robes laughing together during pedicures at The Spa",
         }}
-        cta={{ label: "Plan a Spa Party", href: "#book" }}
+        cta={{ label: "Inquire About a Group Booking", href: spaLinks.groupInquiry }}
       >
         <p>
-          The Spa is the perfect place for a variety of parties, and each one is customized. Spa gift cards are available
-          too — call The Spa at{" "}
-          <a href={`tel:${site.phones.spa.tel}`} className="tabular-nums text-em underline underline-offset-4">
-            {site.phones.spa.display}
+          The Spa is the perfect place for a variety of parties, and each one is customized.
+        </p>
+        <p>
+          Give the gift of a getaway:{" "}
+          <a href={spaLinks.giftCards} target="_blank" rel="noopener noreferrer" className={linkClass}>
+            buy a spa gift card online{newTab}
           </a>
           .
         </p>
@@ -314,24 +323,49 @@ export default function SpaPage() {
       {/* Book */}
       <section id="book" className="tone-sand section-y" aria-labelledby="book-title">
         <div className="container-site grid gap-12 lg:grid-cols-12">
-          <div className="flex flex-col gap-8 lg:col-span-4">
+          <div className="flex flex-col gap-8 lg:col-span-6">
             <div className="flex flex-col gap-6">
               <Eyebrow number="06">Book an Appointment</Eyebrow>
               <h2 id="book-title" className="font-display text-[2.25rem] sm:text-[3.125rem] lg:text-[3.75rem] leading-[1.05] text-balance">
-              Reserve Your <em className="headline-em">Time</em>
-            </h2>
-              <p className="text-body text-fg-muted">
-                Request an appointment below, or call The Spa at{" "}
+                Reserve Your <em className="headline-em">Time</em>
+              </h2>
+              <p className="text-body-lg text-fg-muted">
+                Book online, or call The Spa at{" "}
                 <a href={`tel:${site.phones.spa.tel}`} className="tabular-nums text-em underline underline-offset-4">
                   {site.phones.spa.display}
                 </a>
-                . Please note: no phone calls in the spa.
+                .
               </p>
             </div>
-            <HoursTable schedules={spaHours} columns={1} />
+            <div className="flex flex-wrap gap-4">
+              <Button href={spaLinks.book}>
+                Book Online{newTab}
+              </Button>
+              <Button variant="outline" href={`tel:${site.phones.spa.tel}`}>
+                Call {site.phones.spa.display}
+              </Button>
+            </div>
+            <ul className="flex flex-col gap-3 border-t border-line pt-6 text-body text-fg-muted">
+              <li>
+                <a href={spaLinks.giftCards} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                  Buy a gift card online{newTab}
+                </a>
+              </li>
+              <li>
+                <a href={spaLinks.groupInquiry} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                  Inquire about a group booking{newTab}
+                </a>
+              </li>
+            </ul>
+            <p className="text-small text-fg-muted">
+              {spaCancellationPolicy} Please note: no phone calls in the spa.
+            </p>
+            <p className="text-small text-fg-muted">
+              <span className="text-fg">{spaDirector.name}</span>, {spaDirector.title}
+            </p>
           </div>
-          <div className="lg:col-span-7 lg:col-start-6">
-            <DemoForm emailOptIn title="Book a spa appointment" fields={bookFields} submitLabel="Request an Appointment" />
+          <div className="lg:col-span-5 lg:col-start-8">
+            <HoursTable schedules={spaHours} columns={1} />
           </div>
         </div>
       </section>

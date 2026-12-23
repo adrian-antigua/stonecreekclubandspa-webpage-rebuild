@@ -50,6 +50,7 @@ export const social = [
   { label: "Facebook", href: "https://www.facebook.com/stonecreekclubspa/" },
   { label: "Instagram", href: "https://www.instagram.com/stonecreekclubandspa/" },
   { label: "LinkedIn", href: "https://www.linkedin.com/company/stone-creek-club-and-spa/" },
+  { label: "YouTube", href: "https://www.youtube.com/@stonecreekclubandspa" },
 ];
 
 export const awardsLine =
@@ -74,13 +75,13 @@ export const hours: HoursSchedule[] = [
     id: "spa",
     venue: "The Spa",
     rows: [
-      { days: "Monday & Tuesday", hours: "9:00 AM – 6:00 PM" },
-      { days: "Wednesday & Thursday", hours: "9:00 AM – 7:00 PM" },
+      { days: "Monday", hours: "9:00 AM – 5:00 PM" },
+      { days: "Tuesday – Thursday", hours: "9:00 AM – 7:00 PM" },
       { days: "Friday", hours: "9:00 AM – 5:00 PM" },
       { days: "Saturday", hours: "9:00 AM – 4:00 PM" },
       { days: "Sunday", hours: "Closed" },
     ],
-    condensed: "Mon–Tue 9a–6p · Wed–Thu 9a–7p · Fri 9a–5p · Sat 9a–4p · Sun closed",
+    condensed: "Mon 9a–5p · Tue–Thu 9a–7p · Fri 9a–5p · Sat 9a–4p · Sun closed",
   },
   {
     id: "pebble-creek",
@@ -243,10 +244,11 @@ export const memberships: Membership[] = [
 export const directionsUrl =
   "https://www.google.com/maps/search/?api=1&query=Stone+Creek+Club+and+Spa%2C+1201+Ochsner+Blvd%2C+Covington%2C+LA+70433";
 
-export type TeamMember = { name: string; title: string; email: string; photo: string };
+export type TeamMember = { name: string; title: string; email: string; photo?: string };
 
-/** Member Services team as listed on /membership (6 people as of 2026-10-15). */
+/** Member Services team as listed on /membership (2026-10-15), plus the Membership Director named by the club 2026-12-23 (photo to come). */
 export const memberServicesTeam: TeamMember[] = [
+  { name: "Ryan Lewis", title: "Membership Director", email: "ryanl@stonecreekclubandspa.com" },
   { name: "Julie Rideau", title: "Member Services Representative", email: "JulieR@stonecreekclubandspa.com", photo: "/images/staff/julie-rideau.jpg" },
   { name: "Michelle Gaudet", title: "Member Services Representative", email: "Michelleg@stonecreekclubandspa.com", photo: "/images/staff/michelle-gaudet.jpg" },
   { name: "Claudia Guidry", title: "Marketing Coordinator", email: "ClaudiaG@stonecreekclubandspa.com", photo: "/images/staff/claudia-guidry.jpg" },
@@ -324,10 +326,18 @@ export const menuGroups: MenuGroup[] = [
     ],
   },
   {
+    label: "The Café",
+    href: "/cafe",
+    links: [
+      { label: "Our Menu", href: "/cafe#menu" },
+      { label: "Catering", href: "/cafe#catering" },
+      { label: "Facility Rentals", href: "/cafe#rentals" },
+    ],
+  },
+  {
     label: "The Club",
     href: "/about",
     links: [
-      { label: "The Café", href: "/cafe" },
       { label: "Our Story", href: "/about" },
       { label: "Hours", href: "/about#hours" },
       { label: "Employment", href: "/employment" },
