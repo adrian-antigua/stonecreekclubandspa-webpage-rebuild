@@ -12,9 +12,14 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
 
 ## Phase 1: Access and decisions (start now)
 
-- [ ] **Club**: find out who controls the domain registrar and DNS for stonecreekclubandspa.com
-      (GoDaddy, Network Solutions, Cloudflare, an IT vendor…). Get a login or a person who can edit
-      records on cutover day. Nothing else can launch without this.
+- [ ] **Club**: find who holds the login for the domain account. Public records (checked
+      2026-12-28) show the domain is registered at **Domain.com** (Network Solutions), with DNS on
+      **Dotster** name servers (Dotster is part of Domain.com). HubSpot doesn't host the DNS; it
+      only has records pointing at it. Get the login, or a person who can edit records on cutover
+      day. Nothing else can launch without this.
+- [ ] **Club**: **renew the domain now**. It expires **2027-01-18**. Turn on auto-renew, and confirm
+      the account's contact email still reaches someone at the club.
+- [ ] **Note:** club email runs through Barracuda (the MX records). Leave those records untouched.
 - [ ] **Adrian + Club**: decide who pays for Vercel Pro (about $20 per seat per month plus usage).
       Either upgrade Adrian's existing account or create a Pro team and move the project into it.
       The GitHub repo stays with Adrian either way.
