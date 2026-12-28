@@ -16,8 +16,8 @@ export const floors = [
   },
 ];
 
-// Club confirmed five group fitness studios (Dec 2026). The former Spin Studio is now SHIFT; the fifth name is unconfirmed.
-export const studios = ["Mind Body Studio", "SHIFT Cycle + Strength Studio", "Pilates Reformer Studio", "Cardio/Strength Studio", "[TBD]"];
+// Club confirmed five group fitness studios (Dec 2026). The former Spin Studio is now SHIFT; InMotion is the strength circuit area.
+export const studios = ["Mind Body Studio", "SHIFT Cycle + Strength Studio", "Pilates Reformer Studio", "Cardio/Strength Studio", "InMotion Studio"];
 
 /** Class formats on the Winter 2027 schedule (effective January 11, 2027). */
 export const classFormats = [
@@ -101,7 +101,7 @@ export const trainers: Trainer[] = [
   { name: "Jay LaFrance", credentials: "Level 2 CPT · NASM-CPT, Corrective Exercise Specialist, NASM Stretching & Flexibility Coach", focus: "Strength Training, Active Aging, Functional Movement", photo: "/images/trainers/jay-lafrance.jpg" },
   { name: "Jonathan Hernandez", credentials: "Level 3 CPT · NASM-CES, FMS, ACSM-EP · Fascial Stretch Therapist Level 3", focus: "Mobility & Stretching, Strength & Conditioning, Functional Movement, Active Aging", photo: "/images/trainers/jonathan-hernandez.jpg", email: "jonathanh@stonecreekclubandspa.com" },
   { name: "Mallory Masson", credentials: "Level 3 CPT · NASM-CES, FMS, ACSM-EP · B.S. Kinesiology · FST Level 3 · Rock Tape Specialist", focus: "Strength, Injury Prevention & Recovery, Functional Movement, Active Aging", photo: "/images/trainers/mallory-masson.jpg", email: "mallorym@stonecreekclubandspa.com" },
-  { name: "Nicole Richard", title: "Fitness Coordinator", credentials: "Level 2 CPT · ACE-CPT", focus: "", photo: "/images/trainers/nicole-richard.jpg" },
+  { name: "Nicole Richard", title: "Fitness Coordinator", credentials: "Level 2 CPT · ACE-CPT", focus: "Strength & Conditioning, Functional Training, Active Aging", photo: "/images/trainers/nicole-richard.jpg", email: "nicoler@stonecreekclubandspa.com" },
   { name: "Orquavian “Q” Randolph", credentials: "Level 3 CPT · NASM-CPT, FMS", focus: "Strength & Conditioning, Functional Movement, Speed & Agility, Sports Performance", photo: "/images/trainers/orquavian-randolph.jpg", email: "Orquavianr@stonecreekclubandspa.com" },
   { name: "Robyn Ferguson", credentials: "Level 2 CPT · NASM-CPT, FMS, FITCORE Certified · FST Level 2 · TRX", focus: "Strength, Mobility & Stretching, Active Aging", photo: "/images/trainers/robyn-ferguson.jpg", email: "robynf@stonecreekclubandspa.com" },
   { name: "Tristan Martin", credentials: "Level 3 CPT · NASM-CPT · B.S. Education", focus: "Functional Movement, Strength & Conditioning, Mobility, Endurance", photo: "/images/trainers/tristan-martin.jpg", email: "tristanm@stonecreekclubandspa.com" },

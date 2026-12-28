@@ -206,7 +206,7 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
 ### Group Fitness (/group-fitness)
 - Use **over 80 complimentary classes each week** (club, 2026-12-22).
 - **Five studios** (club, 2026-12-22): Mind Body Studio · SHIFT Cycle + Strength Studio (the renovated
-  Spin Studio) · Pilates Reformer Studio · Cardio/Strength Studio · fifth name `[TBD]`. Classes complimentary for members 14+.
+  Spin Studio) · Pilates Reformer Studio · Cardio/Strength Studio · InMotion Studio (strength circuit area; club, 2026-12-28). Classes complimentary for members 14+.
 - **Class formats:** Aqua Fitness · Barre Burn · Bells & Bands · BodyCombat™ ·
   BodyBalance™ · BodyPump™ · Boxing Remix · Cardio Sculpt · BUILT · HIIT 45 · Interval
   Boot Camp · Mindful Motion · UPLIFT · Peak Performance (registration required; HYROX-style)
@@ -310,8 +310,9 @@ Christmas Eve, New Year's Eve. Changes posted at least two weeks in advance.
   - Mindy Dahlstrom — Level 1 CPT, NASM-CPT — Pre/Post-Partum Wellness, Strength Training,
     Active Aging *(club, 2026-12-22)*
   - John DeLucca — Level 1 CPT, NASM-CPT — Strength Training, Active Aging *(club, 2026-12-22)*
-  - Nicole Richard — Fitness Coordinator — Level 2 CPT, ACE-CPT — specializations `[TBD]`;
-    email `[TBD]` *(added by the club 2026-12-22; full-size headshot supplied,
+  - Nicole Richard — Fitness Coordinator — Level 2 CPT, ACE-CPT — Strength & Conditioning,
+    Functional Training, Active Aging; nicoler@stonecreekclubandspa.com *(specializations and
+    email from the club 2026-12-28; added by the club 2026-12-22; full-size headshot supplied,
     cropped square to 800×800 as `public/images/trainers/nicole-richard.jpg`)*
   - Tyler Green — Level 1 CPT, NASM-CPT, FMS; FST Level 1; Firefighter — Strength
     Training, Active Aging
