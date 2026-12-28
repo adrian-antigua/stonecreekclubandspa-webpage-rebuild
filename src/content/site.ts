@@ -376,6 +376,7 @@ export const menuGroups: MenuGroup[] = [
     links: [
       { label: "Our Story", href: "/about" },
       { label: "Hours", href: "/about#hours" },
+      { label: "Events", href: "/events" },
       { label: "Employment", href: "/employment" },
       { label: "Contact", href: "/contact" },
     ],

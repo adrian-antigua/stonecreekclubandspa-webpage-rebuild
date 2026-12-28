@@ -174,6 +174,7 @@ export const sitemapPages: { path: string; priority: number }[] = [
   { path: "/kids", priority: 0.8 },
   { path: "/cafe", priority: 0.7 },
   { path: "/about", priority: 0.6 },
+  { path: "/events", priority: 0.6 },
   { path: "/contact", priority: 0.7 },
   { path: "/employment", priority: 0.4 },
   { path: "/accessibility", priority: 0.3 },

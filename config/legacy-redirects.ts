@@ -15,7 +15,6 @@ const map: Record<string, string> = {
   "/community_partners": "/about#community",
   "/donation_inquiries": "/about#community",
   "/sponsorships": "/about#community",
-  "/events": "/about",
   "/updates": "/about#awards",
 
   // Membership

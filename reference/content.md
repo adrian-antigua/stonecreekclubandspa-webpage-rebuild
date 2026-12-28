@@ -905,3 +905,6 @@ necessarily the person quoted.
 - Staff recipient addresses: `[TBD: club to name]` for visit requests and for applications.
 - The club says Perch already has a form submission tracker in its websites section. How (or
   whether) the site should also send submissions there: `[TBD]`.
+- **Events:** staff manage events in Perch (app.perchteams.com, org `stone-creek-club-spa`). The
+  site's `/events` page reads Perch's public feed and shows it in the site's design (no iframe).
+  The old `/events` URL now lands on that page instead of redirecting to About.

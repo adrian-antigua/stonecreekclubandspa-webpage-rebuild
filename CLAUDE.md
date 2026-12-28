@@ -114,6 +114,8 @@ dumbbell photos, HubSpot-style stacked full-width color bands.
   opened 2009), Mission, Vision, Values (five, verbatim), awards, community partners,
   hours page content, map.
 - `/contact` — address, map embed, phone, all hours, schedule-a-visit form (also takes general questions).
+- `/events` — upcoming events read from Perch's public feed (`src/content/events.ts`), rendered in
+  the site's design and refreshed every few minutes. Staff manage events in Perch, not in code.
 
 ## Reference folder
 - `/reference/content.md` — content source of truth

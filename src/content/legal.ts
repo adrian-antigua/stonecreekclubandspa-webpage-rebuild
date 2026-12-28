@@ -88,6 +88,7 @@ export const privacyPolicy: LegalDoc = {
         {
           list: [
             "Resend, which delivers the forms on this site to our staff by email.",
+            "Perch, where we manage our events calendar. The Events page shows events and images from Perch; your browser doesn’t connect to Perch unless you follow a link to it.",
             "[TBD: club to name its email provider, where staff receive and keep form submissions.]",
             "Vercel, which hosts this website.",
             "Google, for Google Analytics if you accept analytics cookies, and for the embedded map and videos.",
@@ -256,7 +257,7 @@ export const cookiePolicy: LegalDoc = {
     {
       heading: "Sites we link to",
       blocks: [
-        "Member Login and court reservations (Club Automation), spa booking (Mindbody), Instagram, Facebook and LinkedIn are separate websites with their own cookie practices, which apply once you follow a link there.",
+        "Member Login and court reservations (Club Automation), spa booking (Mindbody), event RSVPs and calendars (Perch, Microsoft Forms, Google Calendar), Instagram, Facebook and LinkedIn are separate websites with their own cookie practices, which apply once you follow a link there.",
       ],
     },
     {
