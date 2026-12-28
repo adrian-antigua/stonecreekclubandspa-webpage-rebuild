@@ -82,9 +82,9 @@ export function Nav() {
             <Image src="/brand/logo-horizontal-white.png" alt="" fill sizes="190px" className="logo-on-dark object-contain object-left" preload />
           </HomeLink>
 
-          <div className="flex items-center gap-6 xl:gap-8">
+          <div className="flex items-center gap-5 2xl:gap-6">
             <nav aria-label="Primary" className="hidden xl:block">
-              <ul className="flex items-center gap-6 xl:gap-8">
+              <ul className="flex items-center gap-4 2xl:gap-6">
                 {primaryNav.map((item) => {
                   const active = pathname === item.href;
                   return (
@@ -93,7 +93,7 @@ export function Nav() {
                         href={item.href}
                         aria-current={active ? "page" : undefined}
                         className={cn(
-                          "nav-link eyebrow relative py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:transition-transform after:duration-500 hover:after:scale-x-100",
+                          "nav-link eyebrow relative whitespace-nowrap py-2 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:transition-transform after:duration-500 hover:after:scale-x-100",
                           active && "after:scale-x-100",
                         )}
                       >
@@ -104,20 +104,20 @@ export function Nav() {
                 })}
               </ul>
             </nav>
-            <a href={`tel:${site.phones.main.tel}`} className="hidden text-small tabular-nums 2xl:block">
+            <a href={`tel:${site.phones.main.tel}`} className="hidden whitespace-nowrap text-small tabular-nums 2xl:block">
               {site.phones.main.display}
             </a>
             <a
               href={site.memberLoginUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="nav-quiet hidden text-small underline-offset-4 hover:underline sm:block"
+              className="nav-quiet hidden whitespace-nowrap text-small underline-offset-4 hover:underline sm:block"
             >
               Member Login<span className="sr-only"> (opens in a new tab)</span>
             </a>
             <Link
               href={VISIT_HREF}
-              className="nav-cta eyebrow hidden items-center px-5 py-3 transition-colors duration-500 sm:inline-flex"
+              className="nav-cta eyebrow hidden items-center whitespace-nowrap px-5 py-3 transition-colors duration-500 sm:inline-flex"
             >
               Schedule a Visit
             </Link>
