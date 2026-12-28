@@ -20,9 +20,10 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
 - [ ] **Club**: **renew the domain now**. It expires **2027-01-18**. Turn on auto-renew, and confirm
       the account's contact email still reaches someone at the club.
 - [ ] **Note:** club email runs through Barracuda (the MX records). Leave those records untouched.
-- [ ] **Adrian + Club**: decide who pays for Vercel Pro (about $20 per seat per month plus usage).
-      Either upgrade Adrian's existing account or create a Pro team and move the project into it.
-      The GitHub repo stays with Adrian either way.
+- [ ] **Club**: create a **Vercel** Pro team (vercel.com, about $20 per seat per month plus usage)
+      and a **Resend** account (resend.com, for the form emails; the free plan should cover them).
+      Use a shared club address such as an office or admin email, not a personal one. Invite
+      Adrian to both. The club owns the accounts and the billing. The GitHub repo stays with Adrian.
 - [ ] **Club**: confirm who has admin access to the Google Analytics property G-KQHD1J7841, and add
       Adrian.
 - [ ] **Club**: find out who added the insiderdata360online.com script to the current site, and
@@ -67,11 +68,12 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
 
 ## Phase 4: Get Vercel ready (about a week before)
 
-- [ ] **Adrian**: upgrade to Vercel Pro (or move the project to the club's Pro team).
+- [ ] **Adrian**: move the Vercel project into the club's Pro team (Project → Settings → Transfer),
+      and make sure Vercel's GitHub app can still reach the repo.
 - [ ] **Adrian**: in the Vercel project, Settings → Domains, add `www.stonecreekclubandspa.com` as
       primary and `stonecreekclubandspa.com` set to redirect to www. Note the DNS values Vercel shows.
       Don't change DNS yet.
-- [ ] **Adrian**: create a Resend account (resend.com; its free plan should cover the club's volume) and add the
+- [ ] **Adrian**: in the club's Resend account, add the
       domain `stonecreekclubandspa.com`. Resend shows a few DNS records (on a `send.` subdomain
       plus a `resend._domainkey` record). **DNS owner** adds them at Domain.com/Dotster. They don't
       touch the club's existing email records. Wait for Resend to show the domain as verified.
