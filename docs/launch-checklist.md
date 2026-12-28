@@ -5,7 +5,7 @@ controls the domain) or **Claude** (code changes in this repo). Work top to bott
 finished before the next one starts.
 
 Already done in the repo: the new site, redirects for every old URL in HubSpot's sitemap
-(`config/legacy-redirects.ts`), forms wired to HubSpot behind a switch, Club Automation court
+(`config/legacy-redirects.ts`), forms emailed to staff behind a switch (no HubSpot), Club Automation court
 links, the GA4 cookie banner, and the privacy, cookie and terms pages.
 
 ---
@@ -53,11 +53,13 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
 - [ ] List the File Manager files people link to (PDFs, menus, schedules at
       `stonecreekclubandspa.com/hubfs/...`). Those links break when the domain moves. **Claude**
       either copies them into the site or redirects `/hubfs/` to HubSpot's file address.
-- [ ] For the three forms the site uses (Request More Information `3c309c43…`, email signup
-      `ab67f617…`, employment `ca294383…`), note who gets the notification emails and which
-      workflows they trigger. These keep working because the new site submits to the same forms.
-      **Don't rename, delete or change the fields of these forms**: the site sends to
-      `firstname`, `lastname`, `email`, `phone`, `interest_form` and `howd_you_hear_about_us`.
+- [ ] For the three HubSpot forms (Request More Information, email signup, employment), note who
+      gets the notification emails today. **Club** confirms those people (or new ones) as the staff
+      addresses for website requests and for job applications.
+- [ ] Note any HubSpot workflows (automatic follow-up emails) that run after a form. They stop at
+      launch; the club decides whether staff follow up by hand instead.
+- [ ] **Export everything before HubSpot is cancelled**: contacts, the email-updates list, past
+      form submissions and job applications (with résumés).
 - [ ] Settings → Domains & URLs: write down which domains are connected and what each is for
       (website or email sending). Note the email-sending DNS records HubSpot lists. Those stay.
 - [ ] Check HubSpot marketing emails, templates and CTAs for links to site pages that the
@@ -69,6 +71,11 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
 - [ ] **Adrian**: in the Vercel project, Settings → Domains, add `www.stonecreekclubandspa.com` as
       primary and `stonecreekclubandspa.com` set to redirect to www. Note the DNS values Vercel shows.
       Don't change DNS yet.
+- [ ] **Adrian**: create a Resend account (resend.com; its free plan should cover the club's volume) and add the
+      domain `stonecreekclubandspa.com`. Resend shows a few DNS records (on a `send.` subdomain
+      plus a `resend._domainkey` record). **DNS owner** adds them at Domain.com/Dotster. They don't
+      touch the club's existing email records. Wait for Resend to show the domain as verified.
+- [ ] **Adrian**: create a Resend API key (sending access only).
 - [ ] **Claude**: handle the `/hubfs/` files and any extra redirects from Phase 3.
 - [ ] **Claude**: run a redirect test of every old URL against the Vercel copy. Each should return
       the page, or a permanent redirect to the right page.
@@ -85,6 +92,10 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
       - `NEXT_PUBLIC_FORMS_LIVE` = `true`
       - `NEXT_PUBLIC_GA_MEASUREMENT_ID` = `G-KQHD1J7841`
       - `NEXT_PUBLIC_SITE_URL` = `https://www.stonecreekclubandspa.com`
+      - `RESEND_API_KEY` = the key from Resend (mark it Sensitive)
+      - `FORMS_FROM` = `Stone Creek Website <forms@stonecreekclubandspa.com>`
+      - `FORMS_TO_INTEREST` = the staff address(es) for visit requests
+      - `FORMS_TO_EMPLOYMENT` = the staff address(es) for job applications
 
       Then redeploy production. These settings only take effect at build time.
 - [ ] **DNS owner**: change only the website records to the values Vercel showed:
@@ -99,11 +110,10 @@ links, the GA4 cookie banner, and the privacy, cookie and terms pages.
       - [ ] The home page and all nav pages load, on a phone and on a computer.
       - [ ] A handful of old URLs redirect correctly (`/about-us`, `/membership-rates`, `/hours`).
       - [ ] Schedule PDFs and menus open.
-      - [ ] Submit **one** real test of the Schedule a Visit form, with the email box ticked.
-            Confirm the contact appears in HubSpot, the notification email arrives and the
-            email-list signup is recorded. Then delete the test contact.
-      - [ ] The employment form loads, and a test application with a résumé reaches HubSpot. Delete
-            it afterwards.
+      - [ ] Submit **one** test of the Schedule a Visit form, with the email box ticked. Confirm
+            staff receive the email (check spam too) and that Reply goes to the visitor's address.
+      - [ ] Submit one test employment application with a PDF résumé. Confirm it arrives with the
+            résumé attached.
       - [ ] The cookie banner: Decline sets no `_ga` cookies. After Accept, the visit shows in GA4 →
             Realtime.
       - [ ] Reserve a Court opens Club Automation, and Member Login and spa booking links work.
@@ -127,13 +137,15 @@ HubSpot pages for 30 days.
 - [ ] **Club**: update links in social bios, Yelp, TripAdvisor, the member app, HubSpot email
       footers and printed QR codes. Redirects cover old links, but direct links are cleaner.
 - [ ] **DNS owner**: raise the TTL back to 3600 once things are stable.
-- [ ] **Club**: review the HubSpot subscription. The website (CMS) part is no longer used; forms and
-      contacts still are. Check the renewal date before changing anything.
+- [ ] **Club**: cancel HubSpot once the exports are saved and HubSpot sends no club emails. Check the
+      renewal date first. After cancelling, the DNS owner can remove HubSpot's `hs1-`/`hs2-`
+      email records.
 
 ## Later (not needed for launch)
 
-- [ ] **Club**: choose a replacement for HubSpot forms. **Claude** then changes
-      `src/app/api/forms/route.ts` and the employment form, and updates the privacy policy.
+- [ ] **Club**: if submissions should also land in Perch's form submission tracker, share how Perch
+      accepts them. **Claude** adds it in `src/app/api/forms/route.ts`.
+- [ ] **Club**: choose a tool for the email-updates list (staff add people by hand until then).
 - [ ] **Club**: choose an SMS provider, if wanted. **Claude** turns the text-message consent box
       back on and restores the SMS sections of the privacy and terms pages.
 - [ ] **Club + Claude**: set up content editing (Perch, or an alternative that works with this site).

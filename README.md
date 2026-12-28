@@ -3,13 +3,17 @@
 A fully designed proof-of-concept redesign of [stonecreekclubandspa.com](https://www.stonecreekclubandspa.com)
 for Stone Creek Club & Spa, "The Northshore Sports Resort" in Covington, Louisiana. It shows
 ownership what a site that matches the property could look like. **It is not production yet.**
-Forms are wired to the club's HubSpot account but stay in demo mode until launch (see below).
+Forms are emailed to club staff, but stay in demo mode until launch (see below).
 
 ## Launch settings (Vercel environment variables)
 
 | Variable | Value | Effect |
 |---|---|---|
-| `NEXT_PUBLIC_FORMS_LIVE` | `true` | Forms send to HubSpot and the employment page embeds HubSpot's application. Unset: demo mode. |
+| `NEXT_PUBLIC_FORMS_LIVE` | `true` | Forms are emailed to staff. Unset: demo mode, nothing is sent. |
+| `RESEND_API_KEY` | key from resend.com (secret) | The email service that sends form submissions. |
+| `FORMS_FROM` | e.g. `Stone Creek Website <forms@stonecreekclubandspa.com>` | Sender. Its domain must be verified in Resend (DNS records at Domain.com/Dotster). |
+| `FORMS_TO_INTEREST` | staff address(es), comma-separated | Who receives Schedule a Visit requests. `[TBD: club to name]` |
+| `FORMS_TO_EMPLOYMENT` | staff address(es), comma-separated | Who receives employment applications, with the résumé attached. `[TBD: club to name]` |
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | `G-KQHD1J7841` (the club's existing GA4 property) | Shows the cookie banner; GA4 loads only after "Accept". Unset: no banner, no analytics. |
 | `NEXT_PUBLIC_SITE_URL` | `https://www.stonecreekclubandspa.com` | Canonical URLs and sitemap (this is also the default). |
 
@@ -57,12 +61,12 @@ No component libraries — all primitives live in `src/components/ui`.
 ## What's mocked
 
 - **Forms, until launch.** The schedule-a-visit form (Membership and Contact; general questions use
-  it too) posts to `src/app/api/forms/route.ts`, which validates it and, once
-  `NEXT_PUBLIC_FORMS_LIVE=true`, forwards it to HubSpot's "Request More Information" form (ticking
-  the email box also adds the visitor to the email signup form). Until then it shows "Demo mode:
-  this form isn't connected yet." Only that route knows about HubSpot, so moving off HubSpot later
-  changes one file. The employment application embeds HubSpot's own form when live, because only
-  it can take a résumé upload. Court reservations link to Club Automation; there is no court form.
+  it too) and the employment application post to `src/app/api/forms/route.ts`. It checks each
+  submission against the form's field list and, once `NEXT_PUBLIC_FORMS_LIVE=true`, emails it to
+  staff through Resend: reply-to is the visitor, and a résumé (PDF or Word, 4 MB max) is attached.
+  A ticked "email updates" box shows in the email; staff add the person to the club's list. Until
+  launch the forms show "Demo mode: this form isn't connected yet." Only that route knows how
+  submissions are delivered. Court reservations link to Club Automation; there is no court form.
 - **Group fitness schedule** — real class names and studios from the club's materials, with
   illustrative days and times. It's labeled "Sample data" on the page. The real Fall 2026 schedule
   is `reference/brand/pdfs/class-schedule-fall-2026.pdf`.

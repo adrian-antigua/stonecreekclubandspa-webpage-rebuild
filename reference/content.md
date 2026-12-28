@@ -897,3 +897,11 @@ necessarily the person quoted.
   insiderdata360online.com (unidentified; the club should find out who added it).
 - **Tracking on the new site:** GA4 only, reusing `G-KQHD1J7841`, loaded only after "Accept" in
   the cookie banner. No ad pixels, Tag Manager or HubSpot tracking.
+
+## Forms decision — 2026-12-28
+
+- The club is stopping HubSpot altogether. Website forms (Schedule a Visit, employment application
+  with résumé) are emailed to staff through Resend instead. No form data goes to HubSpot.
+- Staff recipient addresses: `[TBD: club to name]` for visit requests and for applications.
+- The club says Perch already has a form submission tracker in its websites section. How (or
+  whether) the site should also send submissions there: `[TBD]`.

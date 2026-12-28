@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/content/seo";
 import Image from "next/image";
 import { DemoForm } from "@/components/ui/DemoForm";
-import { HubSpotForm } from "@/components/ui/HubSpotForm";
-import { formsLive, hubspot } from "@/content/forms";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Headline } from "@/components/ui/Headline";
 import { Hero } from "@/components/ui/Hero";
@@ -177,11 +175,12 @@ export default function EmploymentPage() {
             <p className="border-t border-line pt-6 text-small text-fg-muted">{eeoStatement}</p>
           </Reveal>
           <div className="lg:col-span-8">
-            {formsLive ? (
-              <HubSpotForm formId={hubspot.forms.employment} title="Employment application" />
-            ) : (
-              <DemoForm title="Employment application" fields={applicationFields} submitLabel="Submit Application" />
-            )}
+            <DemoForm
+              title="Employment application"
+              fields={applicationFields}
+              submitLabel="Submit Application"
+              form="employment"
+            />
           </div>
         </div>
       </section>

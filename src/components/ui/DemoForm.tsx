@@ -3,7 +3,7 @@
 import { useId, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
-import { formsLive, smsOptIn, type SiteFormKey } from "@/content/forms";
+import { RESUME_MAX_BYTES, formsLive, smsOptIn, type SiteFormKey } from "@/content/forms";
 import { site } from "@/content/site";
 import { Button } from "./Button";
 import { useToast } from "./Toast";
@@ -33,7 +33,7 @@ type DemoFormProps = {
   /** Adds an optional, unchecked "email me updates" box (marketing consent is never assumed). */
   emailOptIn?: boolean;
   /**
-   * Which form this is, for /api/forms (which forwards it to HubSpot once forms are live).
+   * Which form this is, for /api/forms (which emails it to club staff once forms are live).
    * Leave out for a form that is only a demo; it then sends nothing.
    */
   form?: SiteFormKey;
@@ -82,6 +82,12 @@ export function DemoForm({ fields: baseFields, submitLabel, title, className, em
       }
       const el = form.elements.namedItem(field.name) as HTMLInputElement | null;
       if (!el) continue;
+      if (field.type === "file") {
+        const file = el.files?.[0];
+        if (field.required && !file) nextErrors[field.name] = `${field.label} is required.`;
+        else if (file && file.size > RESUME_MAX_BYTES) nextErrors[field.name] = "Please attach a file of 4 MB or less.";
+        continue;
+      }
       if (field.required && !el.value.trim()) nextErrors[field.name] = `${field.label} is required.`;
       else if (field.type === "email" && el.value && !el.validity.valid) nextErrors[field.name] = "Enter a valid email address.";
     }
@@ -100,8 +106,6 @@ export function DemoForm({ fields: baseFields, submitLabel, title, className, em
     let message = FAILED_MESSAGE;
     try {
       const data = new FormData(form);
-      // Our route never takes files; a form with an upload is embedded from its provider instead.
-      for (const f of fields) if (f.type === "file") data.delete(f.name);
       data.set("_form", formKey);
       data.set("_page", window.location.pathname);
       data.set("_title", document.title);

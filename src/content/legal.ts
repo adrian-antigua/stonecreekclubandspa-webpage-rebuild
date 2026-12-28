@@ -1,9 +1,10 @@
 /**
  * Privacy, Terms, Cookies and Accessibility: DRAFTS for Stone Creek Club & Spa and its
  * counsel to review. Statements about how this website works are facts about this build
- * (forms sent to HubSpot, Vercel hosting, embeds, consent-based analytics). Reviewed 2026-12-23
+ * (forms emailed to staff through Resend, Vercel hosting, embeds, consent-based analytics). Reviewed 2026-12-23
  * against the live HubSpot site, which had no privacy or cookie policy and loaded analytics, ad
  * and HubSpot tracking without asking; the rebuild loads only GA4, and only after consent.
+ * Updated 2026-12-28 when the club chose to stop using HubSpot: forms now go to staff by email.
  * Business and legal decisions are left as [TBD: …] and
  * render highlighted, so nothing is published as the club's position until it says so.
  */
@@ -22,7 +23,7 @@ export type LegalDoc = {
   sections: LegalSection[];
 };
 
-const LAST_UPDATED = "December 23, 2026";
+const LAST_UPDATED = "December 28, 2026";
 const legalName = "Stone Creek Club & Spa, LLC";
 const contactLine = `${legalName}, ${fullAddress} · ${site.phones.main.display} · ${site.email}`;
 
@@ -86,7 +87,8 @@ export const privacyPolicy: LegalDoc = {
         "We share information only with service providers that help us run the club and this website, and only for that purpose. For this website they are:",
         {
           list: [
-            "HubSpot, which receives the forms on this site, keeps our contact records and our email list.",
+            "Resend, which delivers the forms on this site to our staff by email.",
+            "[TBD: club to name its email provider, where staff receive and keep form submissions.]",
             "Vercel, which hosts this website.",
             "Google, for Google Analytics if you accept analytics cookies, and for the embedded map and videos.",
             "Club Automation (Member Login and court reservations), Mindbody (spa booking and gift cards) and Microsoft Forms (spa group booking inquiries), on their own sites when you follow a link there.",
@@ -246,7 +248,7 @@ export const cookiePolicy: LegalDoc = {
           list: [
             "Videos are embedded with YouTube’s privacy-enhanced mode (youtube-nocookie.com). YouTube does not store cookies for a video until you choose to play it. Once you press play, Google’s privacy policy applies.",
             "The map on the About and Contact pages is provided by Google Maps, which may set cookies when the map loads. Google’s privacy policy applies.",
-            "The employment application is HubSpot’s own form, loaded from HubSpot when you open the Employment page. HubSpot may set cookies it needs to deliver and protect the form, and HubSpot’s privacy policy applies. The other forms on this site are sent from our own server and set no cookies.",
+            "The forms on this site, including the employment application, are sent from our own server and set no cookies.",
           ],
         },
       ],

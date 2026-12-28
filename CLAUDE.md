@@ -4,7 +4,7 @@
 A fully designed proof-of-concept redesign of https://www.stonecreekclubandspa.com for
 Stone Creek Club & Spa — "The Northshore Sports Resort" — a privately owned, limited-
 enrollment club in Covington, LA (Northshore of Lake Pontchartrain), open since 2009.
-It is NOT production yet. Forms go to HubSpot once `NEXT_PUBLIC_FORMS_LIVE=true` (demo mode until launch). The goal is to show ownership what a site that
+It is NOT production yet. Forms are emailed to staff once `NEXT_PUBLIC_FORMS_LIVE=true` (demo mode until launch). The goal is to show ownership what a site that
 matches the property could look like.
 
 The current site is a HubSpot template: stock blocks, a logo that's a 350px PNG, class
@@ -30,10 +30,10 @@ turning onto the property.
 - All imagery in `/public`. Never hotlink from stonecreekclubandspa.com. Where no photo is
   available, use a labeled placeholder block with alt text describing the shot.
 - YouTube: embed by ID via `<iframe src="https://www.youtube.com/embed/{id}">`. No API.
-- Forms: site forms post to `/api/forms`, the only code that knows the provider (HubSpot for now;
-  the club plans to move off it). Until `NEXT_PUBLIC_FORMS_LIVE=true` they show the toast "Demo
-  mode: this form isn't connected yet." The employment application embeds HubSpot's form when live
-  (résumé upload). Court reservations link to Club Automation. Never fake a real submission.
+- Forms: site forms (including the employment application and résumé) post to `/api/forms`, the
+  only code that knows how they're delivered: emailed to staff through Resend (the club left
+  HubSpot). Until `NEXT_PUBLIC_FORMS_LIVE=true` they show the toast "Demo mode: this form isn't
+  connected yet." Court reservations link to Club Automation. Never fake a real submission.
 - Content: pull ALL copy, prices, hours, staff names, and addresses from
   `/reference/content.md`. If missing there, write `[TBD]`. Never invent.
 - Accessibility: semantic HTML, alt text everywhere, visible focus, AA contrast.
